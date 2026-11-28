@@ -3937,30 +3937,30 @@
     "source": "winget"
   },
   "pdf24": {
-    "version": "11.36.0",
+    "version": "11.36.1",
     "released": "",
     "verified": "2026-11-28",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "pdf24-creator-11.36.0-x64.exe",
+        "file": "pdf24-creator-11.36.1-x64.exe",
         "size": null,
-        "sha256": "c6f05b58732ef1c676b16c0bc0f3a6be31f024045a0ba0f4581abffca6d1b87b",
-        "official": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.exe",
+        "sha256": "c48920497e28f076db43bb40f1f6029fb10c59faf8c7403a210aaf67e69f826a",
+        "official": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 企业部署 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "pdf24-creator-11.36.0-x64.msi",
+        "file": "pdf24-creator-11.36.1-x64.msi",
         "size": null,
-        "sha256": "dda88091641ffad60048caeb1f7582bbd63b6233064b95d390de1e99d9f56056",
-        "official": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.msi",
+        "sha256": "1ac000e030e8a2dcd56e3f23a905c3b3ffdee18d1a0187472013e3d6eecb5622",
+        "official": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi",
         "mirrors": []
       }
     ],
