@@ -260,20 +260,20 @@
     "mirrored": false
   },
   "ventoy": {
-    "version": "1.1.18",
-    "released": "2026-10-09",
+    "version": "1.1.19",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
-    "changelog": "**Changelog**\r\n1. Experimental support for SteamOS recovery images. (#3712 #2875 #1815)\r\n2. Improve the Linux remount feature to make the ISO partition mountable out of the box on mainstream desktop distros. ([Notes](https://www.ventoy.net/en/doc_linux_remount.html))\r\n3. Suppress the duplicate disk icons in the sidebar on some Linux desktop distros.\r\n4. Change the ISO partition dm name to stable /dev/mapper/VentoyPart, please refer [Notes](https://www.ventoy.net/en/doc_linux_remount.html)\r\n5. Make the ISO partition mountable for CloneZilla. (#3274)\r\n6. Fix Fedora 45 beta boot issue.\r\n7. Fix the Windows/WinPE secure boot version check failed issue.\r\n8. Fix Persistence intermittently fails on Ubuntu desktop. (#3718)\r\n9. Fix the boot issue for Grml 2026.09. (#3751)\r\n10. Add support for custom Syslinux-based ISO. (#3760)\r\n11. Improvement for latest LinuxConsole release. (#3745)\r\n12. Add check for Boot Conf Replace entries in VentoyPlugson. (#3727 #3593)\r\n       \r\n\r\n**SHA256**\r\n```\r\nd86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54  ventoy-1.1.18-linux.tar.gz\r\nee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5  ventoy-1.1.18-livecd.iso\r\n082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9  ventoy-1.1.18-windows.zip\r\n```\r\n\r\n<br><br><br><br>\r\n------------------------------------------------------------------------------------------------------------------------\r\nWana boot and install OS through network (PXE/HTTPBoot)? Welcome to my new project iVentoy.\r\n\r\nAbout iVentoy https://www.iventoy.com/\r\niVentoy is an enhanced version of the PXE/HTTPBoot server with .\r\nExtremely easy to use, Many advanced features.\r\nx86 Legacy BIOS, IA32 UEFI, x86_64 UEFI (Secure Boot), ARM64 UEFI and LoongArch64 UEFI mode supported\r\n110+ common types of OS supported (Windows/WinPE/Linux/Unix/VMware)\r\nTurn any PC, laptop, server, NAS, or Raspberry Pi into a PXE/HTTPBoot server instantly!\r\n......\r\n\r\n\n\n[![Download Ventoy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/ventoy/files/v1.1.18/)",
+    "release_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+    "changelog": "**Changelog**\r\n1. Fix the grub2 mode regression introduced in 1.1.18. (#3772 #3817)\r\n2. Fix the storage probe issue for Ubuntu Server 2204/2404/2604 (#3810)\r\n3. Fix the data sync issue in Ventoy2Disk.sh (#3806)\r\n4. Add a cleanup service for VentoyPart udev rules files.\r\n5. Fix the boot issue for nixos 2605+. (#3813)\r\n6. Fix the boot issue for latest coreos. (#3797)\r\n7. Fix the plugson check for conf replace setting. (#3793)\r\n\r\n\r\n\r\n\r\n\r\n**SHA256**\r\n```\r\n7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9  ventoy-1.1.19-linux.tar.gz\r\n3ef9d79c62c266f1eaadcd992b7c60fd77f2ec317e47a1fe1ad5359eb8685cc3  ventoy-1.1.19-livecd.iso\r\n08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00  ventoy-1.1.19-windows.zip\r\n```\r\n\r\n\r\n<br><br>\r\n------------------------------------------------------------------------------------------------------------------------\r\nWana boot and install OS through network? Welcome to my new project iVentoy.\r\n\r\nAbout iVentoy https://www.iventoy.com/\r\niVentoy is an enhanced PXE/HTTP(s) Boot server software with **IPv4/IPv6 dual-stack** support.\r\nExtremely easy to use, Many advanced features.\r\nx86 Legacy BIOS, IA32 UEFI, x86_64 UEFI (Secure Boot), ARM64 UEFI (Secure Boot) and LoongArch64 UEFI mode supported.\r\n120+ common types of OS supported (Windows/WinPE/Linux/Unix/VMware)\r\nTurn any PC, laptop, server, NAS, or Raspberry Pi into a IPv4/IPv6 PXE/HTTP(s) Boot server instantly!\r\n......\r\n\n\n[![Download Ventoy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/ventoy/files/v1.1.19/)",
     "downloads": [
       {
         "label": "Windows · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "ventoy-1.1.18-windows.zip",
-        "size": 16680699,
-        "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9",
-        "official": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+        "file": "ventoy-1.1.19-windows.zip",
+        "size": 16644654,
+        "sha256": "08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00",
+        "official": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
         "mirrors": []
       }
     ],
@@ -652,30 +652,30 @@
     "source": "winget"
   },
   "telegram": {
-    "version": "7.4.7",
-    "released": "2026-11-26",
+    "version": "7.5.1",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.4.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "td-portable-win-x64-7.4.7.zip",
+        "file": "td-portable-win-x64-7.5.1.zip",
         "size": null,
-        "sha256": "4e3b268ed94305106cdb41c021674c1ea978ae5e69546047d0fd01ade79c2230",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
+        "sha256": "2d8ff4aa4f798beec6999daf41e1220b4fee3e824ac18b767dc5401cdb5d820e",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-portable-win-x64-7.5.1.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "td-setup-win-x64-7.4.7.exe",
+        "file": "td-setup-win-x64-7.5.1.exe",
         "size": null,
-        "sha256": "8a58bbbfc1eb6497e5c1fd62d1b7c9e6856de1533aba6f72790a5b057612a378",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
+        "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
         "mirrors": []
       }
     ],
@@ -2024,20 +2024,20 @@
     "mirrored": false
   },
   "logseq": {
-    "version": "2.0.3",
-    "released": "2026-12-03",
+    "version": "2.0.4",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.3",
-    "changelog": "Logseq 2.0.3 Beta adds import previews for DB graphs, graph-scoped REST API tokens, and support for larger synced attachments.\r\n\r\n## Features\r\n\r\n- **Preview a DB graph import.** Import a Logseq file graph or a plain Markdown folder. Check the expected page, journal, and block counts before confirming, then download a report of skipped items.\r\n- **Create graph-scoped personal access tokens.** Manage tokens for the Logseq REST API in Settings, including for end-to-end encrypted graphs.\r\n- **Sync larger attachments.** DB graph sync now supports assets up to 200 MiB.\r\n\r\n## Enhancements\r\n\r\n- **Find pages and slash commands faster.** Search ranks page-title prefix matches more reliably. Slash-command search also matches command groups, and Tab completes the selected command.\r\n- **Write the desktop Markdown mirror more efficiently.** Editing a block updates the affected parts of the mirrored page.\r\n\r\n## Fixes\r\n\r\n- **Open local graphs, links, and files.** Add an existing local DB graph from desktop, open graph links at startup, and open or preview local file links. PDF annotation references open the PDF at the highlight.\r\n- **Preserve edits and block structure.** Fix rapid paste and Backspace cases, retain the order of selected blocks through EDN export and import, and keep descendants attached when converting a page to a block.\r\n- **Keep repeating tasks and journal links consistent.** Clearing a task date with the trash button preserves its repeat rule. Custom journal date formats preserve journal identity.\r\n- **Keep tables and queries usable.** Table search stays open as data refreshes, grouped and query tables scroll horizontally again, and a query error no longer prevents other blocks from rendering.\r\n- **Improve graph and asset sync.** Download snapshots from the configured self-hosted server, show graph download failures, and preserve recovered references when replaying sync changes.\r\n- **Fix publishing.** Render LaTeX on published pages, exclude private blocks when exporting with all pages set to public, and use the stored URL when unpublishing.\r\n\r\n## Thanks\r\n\r\nThanks to [@btw04](https://github.com/btw04), [@DandelionSprout](https://github.com/DandelionSprout), [@Durbatuluk1701](https://github.com/Durbatuluk1701), [@ivan-danilov](https://github.com/ivan-danilov), [@LZong-tw](https://github.com/LZong-tw), [@pimarti](https://github.com/pimarti), [@PlunderStruck](https://github.com/PlunderStruck), [@RaphaelFakhri](https://github.com/RaphaelFakhri), [@Sanilas-ai](https://github.com/Sanilas-ai), [@SiddheshP2709](https://github.com/SiddheshP2709), [@VictorVow](https://github.com/VictorVow), [@YusufBeratZengin](https://github.com/YusufBeratZengin), and [@yuxi-liu-wired](https://github.com/yuxi-liu-wired) for their fixes, translations, and reviews. Thanks also to everyone testing the DB beta and reporting issues, sharing reproduction steps, and retesting fixes.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.2...2.0.3)",
+    "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+    "changelog": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.\r\n- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.\r\n- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.\r\n\r\n## Fixes\r\n\r\n- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.\r\n- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.\r\n- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.\r\n- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.\r\n- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.\r\n- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.\r\n- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.\r\n- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.\r\n- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.\r\n\r\n## Thanks\r\n\r\nThanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.\r\n\r\n[Full changelog](https://github.com/logseq/logseq/compare/2.0.3...2.0.4)\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Logseq-darwin-x64-2.0.3.zip",
-        "size": 167748067,
-        "sha256": "9a61d7c682750f6f436a38a0efbc4734bf779f3ca3584d98e1e7922654c34304",
-        "official": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip",
+        "file": "Logseq-darwin-x64-2.0.4.zip",
+        "size": 167869591,
+        "sha256": "72c3cf2b97f53dd629c8e6b58898e75691057d2e29beb47d507cdfd31e3ec7b4",
+        "official": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.zip",
         "mirrors": []
       }
     ],
@@ -4400,10 +4400,10 @@
     "mirrored": false
   },
   "github-desktop": {
-    "version": "3.7.1",
-    "released": "2026-11-26",
+    "version": "3.7.2",
+    "released": "2026-12-04",
     "verified": "2026-12-04",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/3.7.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/3.7.2",
     "changelog": "",
     "downloads": [
       {
@@ -4412,8 +4412,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.exe",
         "size": null,
-        "sha256": "4d11c290f8d29c87849f48edd06e233254e924273b21c44829cfd9a05af9668f",
-        "official": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.exe",
+        "sha256": "2517a08167bc44b7965a82be6a78592523004b2a7e34d8a4e326fa24fe0abd3d",
+        "official": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.exe",
         "mirrors": []
       },
       {
@@ -4422,8 +4422,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.msi",
         "size": null,
-        "sha256": "75aa838ab0956a5c28e4f34a3bfee26d5e7eed115000146513766c2d1a2f06a1",
-        "official": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
+        "sha256": "0eff41bcee2223b921731dfccb3ab40ddfbcf3237976c40b9bc08c3081c72539",
+        "official": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
         "mirrors": []
       }
     ],
