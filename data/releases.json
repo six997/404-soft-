@@ -340,20 +340,20 @@
     "mirrored": false
   },
   "peazip": {
-    "version": "11.4.0",
-    "released": "2026-10-17",
+    "version": "11.5.0",
+    "released": "2026-12-05",
     "verified": "2026-12-05",
-    "release_url": "https://github.com/peazip/PeaZip/releases/tag/11.4.0",
-    "changelog": "PeaZip 11.4.0 continues the effort to strengthen security, with improved validation of input, extensive use of range check, removal of use of console for backend tasks.\r\n\r\nUsability is also improved with enhanced auto-refresh for file browser, and ability to browse .lnk files destination dirs on Windows (Ctrl+P).\r\n\r\nBackend are updated with Pea 1.34 and 7z/p7zip 26.04.\r\n\r\nSources are compiled with Lazarus 4.x, and are still compatible with Lazarus 3.x and 2.x.\r\n\r\nA total of 243 file extensions are now supported as archives by PeaZip.\r\n\r\n<img width=\"1080\" height=\"720\" alt=\"screen10 4\" src=\"https://github.com/user-attachments/assets/b566dfee-2010-449f-af47-f7c87dce0615\" />\r\n",
+    "release_url": "https://github.com/peazip/PeaZip/releases/tag/11.5.0",
+    "changelog": "PeaZip 11.5.0 introduces customizable navigation side bar where each one of Bookmarks, Filesystem, and History link groups can be hidden, to help focusing on the preferred group(s) of items and reduce visual clutter.\r\n\r\nAmongst other refinements and fixes, handling of passwords and advanced filters for archives is improved, and PeaUtils file utilities tool now supports more functions and is better integrated with the file browser.\r\n\r\nOn the security side, range checking is now fully enabled, and optional check of metacharacters is available as additional security layer and to enhance cross-platform interoperability.\r\n\r\nBackend are updated with 7z/p7zip 26.06, 7z-ZS 26.05, Brotli 1.2.1 and Pea 1.35.\r\n\r\nSources are compiled with Lazarus 4.x, and are still compatible with Lazarus 3.x and 2.x.\r\n\r\nA total of 244 file extensions are now supported as archives by PeaZip.\r\n\r\n<img width=\"1025\" height=\"629\" alt=\"11 5mac\" src=\"https://github.com/user-attachments/assets/64b51885-58fa-4796-be2d-356acc41ab7c\" />\r\n\r\nPeaZip on macOS, dark mode, with the navigation side bar set to display only History links",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "peazip_portable-11.4.0.WIN64.zip",
-        "size": 16490140,
-        "sha256": "892426473d70e88738c869b336dd06534f84b7eeec3374494514e7ee32b3b833",
-        "official": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip_portable-11.4.0.WIN64.zip",
+        "file": "peazip_portable-11.5.0.WIN64.zip",
+        "size": 16808637,
+        "sha256": "b9e438e3c1b252a57407fce4abc08d3b398b25c4ad8825fd09867ba9967d5c20",
+        "official": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_portable-11.5.0.WIN64.zip",
         "mirrors": []
       }
     ],
@@ -2219,20 +2219,20 @@
     "mirrored": false
   },
   "heidisql": {
-    "version": "12.22.0.7382",
-    "released": "2026-10-25",
+    "version": "12.23.0.7453",
+    "released": "2026-12-05",
     "verified": "2026-12-05",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HeidiSQL/HeidiSQL/12.22.0.7382",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HeidiSQL/HeidiSQL/12.23.0.7453",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "HeidiSQL_12.22.0.7382_Setup.exe",
+        "file": "HeidiSQL_12.23.0.7453_Setup.exe",
         "size": null,
-        "sha256": "468055814dcedc057821f2692d28cfdde181332265240538b9acb320cae49904",
-        "official": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe",
+        "sha256": "4304ea8a221e37685a2e9b0d000208cddab4c380ec0e316802ab6e247bdb28b8",
+        "official": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
         "mirrors": []
       }
     ],
@@ -3827,20 +3827,20 @@
     "mirrored": false
   },
   "croc": {
-    "version": "11.6.8",
-    "released": "2026-12-02",
+    "version": "11.6.9",
+    "released": "2026-12-05",
     "verified": "2026-12-05",
-    "release_url": "https://github.com/schollz/croc/releases/tag/v11.6.8",
-    "changelog": "## What's Changed\r\n* fix: restore Disco builds and expand temporary storage limits by @schollz in https://github.com/schollz/croc/pull/1461\r\n* feat: update web and word list by @schollz in https://github.com/schollz/croc/pull/1462\r\n* fix: accept symlink targets with leading .. inside the receive directory by @pcbeingused33 in https://github.com/schollz/croc/pull/1460\r\n* feat: improve symlinks #1459 by @schollz in https://github.com/schollz/croc/pull/1463\r\n* fix: make symlink creation failure test portable by @schollz in https://github.com/schollz/croc/pull/1468\r\n* fix: correct Windows symlink regression fixtures by @schollz in https://github.com/schollz/croc/pull/1469\r\n* fix: refine browser transfer layout and typography by @schollz in https://github.com/schollz/croc/pull/1470\r\n* feat: add sas by @schollz in https://github.com/schollz/croc/pull/1467\r\n* docs: clarify security guide and simplify blog bylines by @schollz in https://github.com/schollz/croc/pull/1471\r\n* fix: confirm relay admission before forwarding peer data by @schollz in https://github.com/schollz/croc/pull/1474\r\n* test: disable background update checks in stored SAS validation by @schollz in https://github.com/schollz/croc/pull/1475\r\n* symlink: accept absolute targets and carry symlinks through --zip by @Allen-ux-dev in https://github.com/schollz/croc/pull/1472\r\n* fix: restore remembered no-compress send option by @pcbeingused33 in https://github.com/schollz/croc/pull/1476\r\n* fix: ignore trailing start without count in ChunkRangesToChunks by @adityajai119 in https://github.com/schollz/croc/pull/1477\r\n* fix: restore remembered receive stdout, ask, confirm, and quiet by @pcbeingused33 in https://github.com/schollz/croc/pull/1479\r\n* fix: correct GetDiskFreeSpaceExW output order on Windows by @adityajai119 in https://github.com/schollz/croc/pull/1478\r\n* fix: name the --zip archive after the folder when sending . or .. by @imeerkhurram in https://github.com/schollz/croc/pull/1480\r\n* chore(deps): update Go dependencies by @schollz in https://github.com/schollz/croc/pull/1481\r\n\r\n## New Contributors\r\n* @Allen-ux-dev made their first contribution in https://github.com/schollz/croc/pull/1472\r\n* @adityajai119 made their first contribution in https://github.com/schollz/croc/pull/1477\r\n* @imeerkhurram made their first contribution in https://github.com/schollz/croc/pull/1480\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.6.7...v11.6.8",
+    "release_url": "https://github.com/schollz/croc/releases/tag/v11.6.9",
+    "changelog": "## What's Changed\r\n* chore: add fyra stack relay by @addidotlol in https://github.com/schollz/croc/pull/1482\r\n* fix: restore remembered zip option for sends by @pcbeingused33 in https://github.com/schollz/croc/pull/1483\r\n* fix: restore remembered upload limit for sends by @pcbeingused33 in https://github.com/schollz/croc/pull/1484\r\n* fix: update tests for current public relay pool by @schollz in https://github.com/schollz/croc/pull/1485\r\n* docs: document relay room and join limit options by @kayaal34 in https://github.com/schollz/croc/pull/1486\r\n* chore: update dependencies by @schollz in https://github.com/schollz/croc/pull/1488\r\n\r\n## New Contributors\r\n* @addidotlol made their first contribution in https://github.com/schollz/croc/pull/1482\r\n* @kayaal34 made their first contribution in https://github.com/schollz/croc/pull/1486\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.6.8...v11.6.9",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "croc_v11.6.8_Windows-64bit.zip",
-        "size": 13120017,
-        "sha256": "7611dcb49ee356181ff5bcbb5d41d15467f705b71abb556f365830cfed1f5f42",
-        "official": "https://github.com/schollz/croc/releases/download/v11.6.8/croc_v11.6.8_Windows-64bit.zip",
+        "file": "croc_v11.6.9_Windows-64bit.zip",
+        "size": 13120691,
+        "sha256": "cfa73df2037df4649190737febd60613321e1dc3186d01ce403f61f00afe11e3",
+        "official": "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Windows-64bit.zip",
         "mirrors": []
       }
     ],
@@ -5260,20 +5260,20 @@
     "mirrored": false
   },
   "zen-browser": {
-    "version": "1.25b",
-    "released": "2026-11-29",
+    "version": "1.25.1b",
+    "released": "2026-12-05",
     "verified": "2026-12-05",
-    "release_url": "https://github.com/zen-browser/desktop/releases/tag/1.25b",
-    "changelog": "# Zen Stable Release\n\n\n## Security\n- https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/\n\n## New Features\n- Updated to Firefox 161.0\n- Introducing Little Zen! A smaller, simpler Zen window, perfect for quick lookups and for links you only need for a moment.<br/><br/>Little Zen can be opened with a keyboard shortcut from any app, even while Zen isn't focused, and you can choose to have links from other apps open in it.\n- Zen now has its own settings window instead of using Firefox's preferences page.\n- Links can now be opened in a split view with Alt+click (Option+click on macOS), and in Little Zen with Ctrl+Alt+click (Cmd+Option+click on macOS).\n- Added support for importing from Dia on Windows.\n- Zen can now save and autofill credit card security codes (CVV/CVC). This is rolling out gradually.\n\n## Fixes\n- Improved recovery from session backups, so spaces, pinned tabs and Essentials are less likely to be lost if session data is damaged. ([#14276](https://github.com/zen-browser/desktop/issues/14276))\n- Fixed newly created spaces disappearing when switching away from them with the sidebar on the right side. ([#16630](https://github.com/zen-browser/desktop/issues/16630))\n- Cmd/Ctrl+1-9 now skip glance tabs, so the shortcuts match the tabs shown in the sidebar. ([#12890](https://github.com/zen-browser/desktop/issues/12890))\n- Fixed Cmd/Ctrl+T opening the floating URL bar instead of an extension's new tab page when an extension replaces it. ([#16692](https://github.com/zen-browser/desktop/issues/16692))\n- The zoom level toast now only appears when you change the zoom with a keyboard shortcut, not when visiting sites with a different zoom level. ([#16703](https://github.com/zen-browser/desktop/issues/16703))\n- Fixed the main window freezing when hovering the sidebar in compact mode with many tabs. ([#16727](https://github.com/zen-browser/desktop/issues/16727))\n- Switching spaces and opening, closing or moving tabs now does less work, making them smoother. ([#16793](https://github.com/zen-browser/desktop/issues/16793))\n- The playing media animation no longer uses resources while it is hidden or while the window is not focused. ([#16805](https://github.com/zen-browser/desktop/issues/16805))\n- Fixed several memory leaks after closing windows or the Boosts editor. ([#16763](https://github.com/zen-browser/desktop/issues/16763))\n- Kept the names of tabs renamed in Arc when importing from Arc. ([#16852](https://github.com/zen-browser/desktop/issues/16852))\n- Fixed the Windows taskbar staying visible over full-screen windows after switching back from another app.\n- Fixed Zen hanging on macOS 26 or later when opening Spotlight with many bookmarks.\n- Fixed low-resolution H.264 video being sent in WebRTC video calls with some services.\n- Fixed typing with an input method, such as Japanese or Korean, stopping after the first character in Canva Docs.\n- More bug fixes and improvements.\n\n## Changes\n- Glance now opens with Shift+click by default on new installs. Existing users keep their current shortcut, which can be changed in Settings.\n- On macOS, keyboard shortcuts assigned to Zen menu items in System Settings now replace the built-in shortcuts for those items.\n- Browsing history imported from Chrome now includes how often you visited each site, so your most visited sites rank higher in address bar suggestions.\n",
+    "release_url": "https://github.com/zen-browser/desktop/releases/tag/1.25.1b",
+    "changelog": "# Zen Stable Release\n\n\n## New Features\n- Updated to Firefox 161.0.1\n- Added a customizable shortcut to open settings on Windows and Linux (Ctrl+, by default).\n- Zen's interface on macOS now appears in your system language in system menus and dialogs.\n\n## Fixes\n- Fixed Little Zen's hidden helper window on macOS showing up on every space, which broke space switching with tools like yabai and Stage Manager. ([#16906](https://github.com/zen-browser/desktop/issues/16906))\n- Fixed the Little Zen address bar being clipped on some Linux setups, such as niri on Wayland. ([#16878](https://github.com/zen-browser/desktop/issues/16878))\n- Fixed Little Zen opening endlessly after clicking an email link in a PDF. ([#16999](https://github.com/zen-browser/desktop/issues/16999))\n- Inactive spaces are no longer visible to assistive technology. ([#16981](https://github.com/zen-browser/desktop/issues/16981))\n- Fixed Cmd/Ctrl+T opening a new page instead of the floating URL bar when an extension manages the new tab page. ([#16893](https://github.com/zen-browser/desktop/issues/16893))\n- Fixed some macOS updates that need an administrator password failing and leaving Zen closed.\n- Fixed WebGL failing on some older Macs, which stopped some games and sites from loading.\n- Fixed insecure requests not being upgraded to HTTPS on some sites.\n- Fixed distorted popup menus and a severe memory leak on some KDE Plasma systems using Wayland, mostly with AMD graphics.\n- More bug fixes and improvements.\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "zen.installer.exe",
-        "size": 119934136,
-        "sha256": "0807cb6f59860b8f827d49848b406e5b874116fa95985848bef8a4e8ad948732",
-        "official": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe",
+        "size": 119897824,
+        "sha256": "ac226b7cf93a8bd4fe428b478a30ef3bdf0885c441fe70f46a3641d3e490476a",
+        "official": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe",
         "mirrors": []
       }
     ],
