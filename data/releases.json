@@ -2977,20 +2977,20 @@
     "mirrored": false
   },
   "neovide": {
-    "version": "0.17.6",
-    "released": "2026-12-01",
+    "version": "0.17.7",
+    "released": "2026-12-06",
     "verified": "2026-12-06",
-    "release_url": "https://github.com/neovide/neovide/releases/tag/0.17.6",
-    "changelog": "## What's Changed\r\n\r\n* bump skia-safe 0.158.0 by @falcucci in https://github.com/neovide/neovide/pull/3659\r\n* fix: make startup message capture opt-in by @falcucci in https://github.com/neovide/neovide/pull/3660\r\n\r\n\r\nNeovide will always be free and open-source.\r\n\r\n[Sponsorship](https://github.com/sponsors/neovide) is highly appreciated.\r\n\r\n**Full Changelog**: https://github.com/neovide/neovide/compare/0.17.5...0.17.6",
+    "release_url": "https://github.com/neovide/neovide/releases/tag/0.17.7",
+    "changelog": "## What's Changed\r\n\r\n* fix: avoid stdin hanging on linux desktop launchers by @falcucci in https://github.com/neovide/neovide/pull/3666\r\n\r\nNeovide will always be free and open-source.\r\n\r\n[Sponsorship](https://github.com/sponsors/neovide) is highly appreciated.\r\n\r\n\r\n**Full Changelog**: https://github.com/neovide/neovide/compare/0.17.6...0.17.7",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "neovide-windows-x86_64.zip",
-        "size": 10064885,
-        "sha256": "56cd801a19490dc14d9f7def6551a5e86265fa55f319fbc8c7b96c6bbaca2589",
-        "official": "https://github.com/neovide/neovide/releases/download/0.17.6/neovide-windows-x86_64.zip",
+        "size": 10066234,
+        "sha256": "8197e69de0f667faad6fc56b18458bed2175e9217a8e88bd6551b170102fc615",
+        "official": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide-windows-x86_64.zip",
         "mirrors": []
       }
     ],
@@ -5722,20 +5722,20 @@
     "mirrored": false
   },
   "keepassdx": {
-    "version": "4.5.9",
-    "released": "2026-11-23",
+    "version": "4.6.0",
+    "released": "2026-12-06",
     "verified": "2026-12-06",
-    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.5.9",
-    "changelog": " * Fix PRF output #2708\r\n * Fix adding new tag #2808 #2811 (@abdul-karim-mia)\r\n * New setting to hide action messages (@wangkangmao)\r\n * Enforce biometric invalidation enrollment on certain devices #2805\r\n * Fix OTP progress bar #2798 #2804 (@rack0911)\r\n * Fix entry template UI #2782\r\n * Fix small bugs #2800 #2809 (@abdul-karim-mia) \r\n\r\nBuild Free\r\nMD5 : b4699531620bd72193d56f488b05ff63\r\nSHA1 : de35a96e40169af24822be03f760a7e201cc5640\r\nSHA256 : 5dd79941ab75e15e7b30d7b7b11068e97d51f60727794adcdc3b8dd4c85c8875\r\nCRC32 : be097504\r\n\r\nBuild Libre\r\nMD5 : 007ee152f0aed706128bbef77defbba0\r\nSHA1 : e5280b39eda9e68008324f82b52ead4f25f7398a\r\nSHA256 : 7f99ce824be52c070b43e7e29075a0460847598fcffbe251a71a7a03e0bd173d\r\nCRC32 : ecc12e1a",
+    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.0",
+    "changelog": " * Add PRF with prfAlreadyHashed for cross devices Passkeys #2815 #2816 (@hermannsorgel)\r\n * Add checks for application signatures and entries in the credential manager workflow (@xcyraxx)\r\n * Add visual feedback on the presence of signatures for applications and entries\r\n * Fix templates without index #2779 #2817 (@abdul-karim-mia)\r\n * Fix line breaks in multiline #2826 #2828 (@abdul-karim-mia) \r\n\r\nBuild Free\r\nMD5 : 7c1dedaabe06c8b1c32936146d594be7\r\nSHA1 : f6f8d3693d95a6c433fe99d619d1b51d675570de\r\nSHA256 : 0fb6f7cdfbda68563e7ee252a292b330e9b911383d8d34331c060d2a24cc2157\r\nCRC32 : db885ef8\r\n\r\nBuild Libre\r\nMD5 : 3165800ab4927927469441abed263744\r\nSHA1 : 966466c8a82c66672d4d3aaf0c9514ab0ae02723\r\nSHA256 : 6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef\r\nCRC32 : 645a1be2",
     "downloads": [
       {
         "label": "Android · Libre 版 APK",
         "platform": "Android",
         "portable": false,
-        "file": "KeePassDX-4.5.9-libre.apk",
-        "size": 16831506,
-        "sha256": "7f99ce824be52c070b43e7e29075a0460847598fcffbe251a71a7a03e0bd173d",
-        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.5.9/KeePassDX-4.5.9-libre.apk",
+        "file": "KeePassDX-4.6.0-libre.apk",
+        "size": 16919790,
+        "sha256": "6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
+        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.0/KeePassDX-4.6.0-libre.apk",
         "mirrors": []
       }
     ],
