@@ -3307,30 +3307,30 @@
     "mirrored": false
   },
   "etcher": {
-    "version": "2.1.9",
-    "released": "2026-10-22",
+    "version": "2.1.12",
+    "released": "2026-12-07",
     "verified": "2026-12-07",
-    "release_url": "https://github.com/balena-io/etcher/releases/tag/v2.1.9",
-    "changelog": "d78b091e (patch: Update Electron to 44.9.1 and etcher-util to Node.js 24, 2026-10-22)\r\nbc583991 (patch: Build native addons with upstream node-gyp on Windows, 2026-10-22)\r\n65b08091 (patch: Move Intel macOS CI to macos-26-large, 2026-10-22)\r\n84bb0506 (Test Linux on a 32-core GitHub-hosted larger runner, 2026-10-22)\r\ncdff2a0c (patch: Build etcher-util on Node.js 24.22.1 for the eMudhra CA fix, 2026-10-22)\r\n20c3024e (patch: Check etcher-util starts on Linux CI, 2026-10-22)",
+    "release_url": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+    "changelog": "Following the rebrand of Balena, this is the rebrand of Etcher.\r\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\r\n\r\nae3b7aff (naming, 2026-12-02)\r\n906befdd (styling, 2026-12-02)\r\n24270071 (font, 2026-12-02)\r\n5ac94f57 (styling, 2026-12-03)\r\n357e75a8 (styling adjustments, 2026-12-03)\r\nc56672fd (patch fix naming, 2026-12-03)\r\n488bbe94 (dmg background, 2026-12-03)\r\n0fba0e0f (icons, 2026-12-03)\r\nef389d7e (patch fix naming for linux, 2026-12-04)\r\nc112b7bd (fix flash another button, 2026-12-07)\r\n124b6401 (Merge pull request #4696 from balena-io/reskin, 2026-12-07)\r\n2eaed08b (v2.1.11, 2026-12-07)\r\nd6b6014d (patch: reskin following new bran, 2026-12-07)",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "balenaEtcher-win32-x64-2.1.9.zip",
-        "size": 284199765,
-        "sha256": "b87cf10ea10efe03346a057d4a549cc0e57874618fd4ebc030b4de8d97c4b94b",
-        "official": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-win32-x64-2.1.9.zip",
+        "file": "Etcher-win32-x64-2.1.12.zip",
+        "size": 284059842,
+        "sha256": "97c7f1b4cd1892d804e6e12cc833d35f1fddce114459ae3cf652e80461621738",
+        "official": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-win32-x64-2.1.12.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "balenaEtcher-2.1.9.Setup.exe",
-        "size": 274253464,
-        "sha256": "3fa63ea453e75c0338f8f1444b511f38decdd002e17922a910aec5e29b85b751",
-        "official": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
+        "file": "Etcher-2.1.12.Setup.exe",
+        "size": 273744536,
+        "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e",
+        "official": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
         "mirrors": []
       }
     ],
@@ -3989,20 +3989,20 @@
     "source": "winget"
   },
   "aria2-next": {
-    "version": "3.1.3",
-    "released": "2026-11-30",
+    "version": "3.1.4",
+    "released": "2026-12-07",
     "verified": "2026-12-07",
-    "release_url": "https://github.com/AnInsomniacy/aria2-next/releases/tag/v3.1.3",
-    "changelog": "## Summary\n\nAria2 Next 3.1.3 lists torrent and Metalink contents with `--show-files`, reports BitTorrent file priorities over RPC, stops requesting signed links after they expire, and keeps HLS downloads going through ad breaks that switch encodes. Release assets cover the same seven platforms.\n\n### Added\n\n- `-S, --show-files` prints the metadata and file list of a torrent or Metalink, given as `--torrent-file`, `--metalink-file` or a local file argument, and exits without downloading ([#96](https://github.com/AnInsomniacy/aria2-next/issues/96)).\n- `aria2.tellStatus` and the other status methods report each BitTorrent file's priority as `files[].priority`: `off`, `normal`, `high` or `top` ([rayburst#843](https://github.com/AnInsomniacy/rayburst/issues/843)).\n\n### Fixed\n\n- Signed links that carry their expiry time (`X-Amz-Date` with `X-Amz-Expires`, `X-Goog-Date` with `X-Goog-Expires`, or an `Expires` timestamp) are not requested again after they expire. Connections that are already transferring finish their ranges and are not replaced as slow. If the download still needs data, it fails with \"The download link expired at … UTC; add a new link to continue from the downloaded data\" instead of retrying into HTTP 403 responses ([rayburst#850](https://github.com/AnInsomniacy/rayburst/issues/850)).\n- An HLS or DASH period that continues the same H.264 or HEVC stream with new in-band parameter sets or a new resolution, as inserted ads often do, is now merged into the output instead of failing with \"codec parameters changed between periods\". AAC audio continues when the sample rate and channel count stay the same. A real codec or audio format change still stops the download, with a message that says so ([rayburst#851](https://github.com/AnInsomniacy/rayburst/issues/851)).\n\n### Changed\n\n- Media downloads that fail for reasons other than the network, such as an unsupported or protected source, report error code 1 with the engine's message instead of error code 6.\n\n### Downloads\n\n| Platform | Download |\n| --- | --- |\n| Linux x86_64 | `aria2-next-3.1.3-linux-x86_64` |\n| Linux ARM64 | `aria2-next-3.1.3-linux-aarch64` |\n| macOS Apple Silicon | `aria2-next-3.1.3-macos-arm64` |\n| macOS Intel | `aria2-next-3.1.3-macos-x86_64` |\n| Windows x86_64 | `aria2-next-3.1.3-windows-x86_64.exe` |\n| Windows ARM64 | `aria2-next-3.1.3-windows-arm64.exe` |\n| Android ARM64 | `aria2-next-3.1.3-android-arm64` |\n| Checksums | `aria2-next-3.1.3-checksums.sha256` |\n",
+    "release_url": "https://github.com/AnInsomniacy/aria2-next/releases/tag/v3.1.4",
+    "changelog": "## Summary\n\nAria2 Next 3.1.4 stops finished HTTP downloads from leaving resume records behind, which made a repeated download complete at once or pad a truncated file. It adds an `expected-length` task option for callers that verified a download's size, lets live recordings be saved after their source ends, and fixes native Windows builds under MSYS2. Release assets cover the same seven platforms.\n\n### Added\n\n- Task option `expected-length` (bytes, `0` for none). A source that sends another length is not used, and the task fails with \"The server sends N bytes instead of the M stated for this download\" when no source sends the verified length. Rayburst uses it so that a page served in place of the file is not saved under the file's name ([rayburst#871](https://github.com/AnInsomniacy/rayburst/issues/871)).\n\n### Fixed\n\n- A finished HTTP download no longer writes its resume record back after removing it. Downloading the same link again fetches it anew instead of completing immediately, and a truncated file is no longer padded with zeros and reported complete. Records left by earlier versions that cover the whole file, or that the file on disk no longer holds, are dropped ([#97](https://github.com/AnInsomniacy/aria2-next/issues/97)).\n- A live recording that failed, typically because the stream ended, can be finished with `aria2.finishMedia`. The engine publishes what it captured without contacting the source again. A live source that stops updating, or sends no new segment for five minutes, ends the recording the same way, and the task completes; it fails only when nothing was recorded. `aria2.retryMedia` accepts any failed media task ([rayburst#874](https://github.com/AnInsomniacy/rayburst/issues/874)).\n- Native Windows builds through MSYS2 configure OpenSSL with an absolute library directory. The previous `//lib` was read as a network path, and the build stopped with \"non-existent path build/include\".\n\n### Downloads\n\n| Platform | Download |\n| --- | --- |\n| Linux x86_64 | `aria2-next-3.1.4-linux-x86_64` |\n| Linux ARM64 | `aria2-next-3.1.4-linux-aarch64` |\n| macOS Apple Silicon | `aria2-next-3.1.4-macos-arm64` |\n| macOS Intel | `aria2-next-3.1.4-macos-x86_64` |\n| Windows x86_64 | `aria2-next-3.1.4-windows-x86_64.exe` |\n| Windows ARM64 | `aria2-next-3.1.4-windows-arm64.exe` |\n| Android ARM64 | `aria2-next-3.1.4-android-arm64` |\n| Checksums | `aria2-next-3.1.4-checksums.sha256` |\n",
     "downloads": [
       {
         "label": "Windows x64 · 单文件 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "aria2-next-3.1.3-windows-x86_64.exe",
-        "size": 18380800,
-        "sha256": "a60ba810e74d99af122a86b4cdd6b034f29bff791c2b39ef8101823a66aaafb6",
-        "official": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.3/aria2-next-3.1.3-windows-x86_64.exe",
+        "file": "aria2-next-3.1.4-windows-x86_64.exe",
+        "size": 18384384,
+        "sha256": "96807543d0e7661caa92b053e4713b74fd97fe02958b1061a49d568bd3209ea2",
+        "official": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.4/aria2-next-3.1.4-windows-x86_64.exe",
         "mirrors": []
       }
     ],
