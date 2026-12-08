@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.1.11",
-    "released": "2026-11-27",
+    "version": "4.2.1.52",
+    "released": "2026-12-08",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.11",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.52",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.1.exe",
         "size": null,
-        "sha256": "16110060d2d086070ffaccdc8cd276cdd90853c324a89653f738437fe9bad2af",
+        "sha256": "c4828ffdbd8451325689e9fedc33f62d8a1294aa0e4839088c77575a04968080",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
         "mirrors": []
       }
@@ -704,20 +704,20 @@
     "source": "winget"
   },
   "feishu": {
-    "version": "8.9.9",
-    "released": "2026-11-30",
+    "version": "8.10.10",
+    "released": "2026-12-07",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.9.9",
-    "changelog": "",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.10.10",
+    "changelog": "豆包工作 AI 同事\n- 豆包工作 AI 同事是常驻在飞书中的智能协作伙伴。你可以按需创建两类 AI 同事：团队成员有独立员工身份，面向团队、业务或项目，可以加入群聊、参加会议，操作云文档和日历，主动跟进并推动工作，多位同事都可布置任务、接力协作；个人助理专供你个人使用，权限与能力范围与你本人保持一致，可以在私聊和云文档中执行任务，并按约定提醒你。\n飞书问卷\n- 飞书问卷新增货币、邮箱、复选框、群组、条码和进度题型，覆盖更多填写与数据收集场景，问卷搭建与数据整理更高效。",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Feishu-win32_x64-8.9.9-signed.exe",
+        "file": "Feishu-win32_x64-8.10.10-signed.exe",
         "size": null,
-        "sha256": "79ebf687683a5278a83294be018f78195193baf462d874959882af119e1fbd21",
-        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/e4879986/Feishu-win32_x64-8.9.9-signed.exe",
+        "sha256": "2b47ab915ed170ae42119054a0f9b5add12abba715ce71c4c860462c2568156e",
+        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/377680a3/Feishu-win32_x64-8.10.10-signed.exe",
         "mirrors": []
       }
     ],
@@ -962,20 +962,20 @@
     "mirrored": false
   },
   "syncthing": {
-    "version": "2.1.7",
-    "released": "2026-10-21",
+    "version": "2.2.0",
+    "released": "2026-12-08",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7",
-    "changelog": "## What's Changed\r\n\r\nBuilt with Go 1.27.3.\r\n\r\n### Fixes\r\n* fix: handle missing max-sequence file entries by @calmh in https://github.com/syncthing/syncthing/pull/10912\r\n* fix(sqlite): avoid early garbage collection of deleted recv-enc files by @calmh in https://github.com/syncthing/syncthing/pull/10916\r\n* fix(sqlite): do not generate unbounded prepared statements (ref #10913) by @calmh in https://github.com/syncthing/syncthing/pull/10915\r\n* fix(discover): skip unnecessary identical global announce updates; obey retry-after by @calmh in https://github.com/syncthing/syncthing/pull/10918\r\n* fix(protocol): convert panics on bad data to protocol errors by @calmh in https://github.com/syncthing/syncthing/pull/10923\r\n* fix(model): verify local change before applying metadata shortcut (fixes #10924) by @calmh in https://github.com/syncthing/syncthing/pull/10925\r\n* fix(model): ensure parent ownership is copied properly (fixes #8399) by @calmh in https://github.com/syncthing/syncthing/pull/10926\r\n* fix(model): properly compare blocks when reconciling receive-only (fixes #10928) by @calmh in https://github.com/syncthing/syncthing/pull/10929\r\n### Other\r\n* build(deps): update dependencies by @calmh in https://github.com/syncthing/syncthing/pull/10917\r\n* chore(protocol): add protovalidate validation of incoming messages, reasonable limits by @calmh in https://github.com/syncthing/syncthing/pull/10838\r\n\r\n**Full Changelog**: https://github.com/syncthing/syncthing/compare/v2.1.6...v2.1.7",
+    "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+    "changelog": "## Security\n\nv2.2.0 contains a fix for a security issue. In earlier versions of\nSyncthing a trusted peer device could craft requests to receive block data\nrecently sent to a different peer and folder, thereby bypassing folder\nseparation.\n\nThis release is also available as:\n\n* APT repository: https://apt.syncthing.net/\n\n* Docker image: `docker.io/syncthing/syncthing:2.2.0` or `ghcr.io/syncthing/syncthing:2.2.0`\n  (`{docker,ghcr}.io/syncthing/syncthing:2` to follow just the major version)\n\n## What's Changed\n### Fixes\n* fix: invalid files on remote devices are not \"available\" (fixes #10943) by @calmh in https://github.com/syncthing/syncthing/pull/10944\n### Features\n* feat(api): magic token authentication from `syncthing browse` by @tbodt in https://github.com/syncthing/syncthing/pull/10810\n* feat: add max size config to trashcan and simple versioner (fixes #9581) by @calmh in https://github.com/syncthing/syncthing/pull/10930\n### Other\n* refactor(discover): simplify cache handling by moving to the cachedFinder by @calmh in https://github.com/syncthing/syncthing/pull/10956\n* chore(gui): remove empty translation files by @acolomb in https://github.com/syncthing/syncthing/pull/10959\n* build: add hash references to actions where it was missing by @calmh in https://github.com/syncthing/syncthing/pull/10962\n* build(deps): bump the dependencies group with 11 updates by @dependabot[bot] in https://github.com/syncthing/syncthing/pull/10963\n* build(deps): bump the actions group across 1 directory with 15 updates by @dependabot[bot] in https://github.com/syncthing/syncthing/pull/10964\n* build(deps): bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/syncthing/syncthing/pull/10973\n* build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the actions group by @dependabot[bot] in https://github.com/syncthing/syncthing/pull/10974\n\n**Full Changelog**: https://github.com/syncthing/syncthing/compare/v2.1.7...v2.2.0",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "syncthing-windows-amd64-v2.1.7.zip",
-        "size": 14281765,
-        "sha256": "3ce7da770f546a8d02b65b2e7ee31f2a3b8b7c3f990ede045590cca4172ecfe1",
-        "official": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
+        "file": "syncthing-windows-amd64-v2.2.0.zip",
+        "size": 14614412,
+        "sha256": "b1d231de3656f3f0160f0cac88c6652da8e568827971a7b418b2c07de3184315",
+        "official": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-amd64-v2.2.0.zip",
         "mirrors": []
       }
     ],
@@ -1849,20 +1849,20 @@
     "source": "winget"
   },
   "blender": {
-    "version": "5.3.0",
-    "released": "2026-11-10",
+    "version": "5.3.1",
+    "released": "2026-12-08",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BlenderFoundation/Blender/5.3.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BlenderFoundation/Blender/5.3.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "blender-5.3.0-windows-x64.msi",
+        "file": "blender-5.3.1-windows-x64.msi",
         "size": null,
-        "sha256": "3ff4ec8a488be1148aa2bdb2cb229be21b8050e75931da617934cac254dd726c",
-        "official": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi",
+        "sha256": "7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0",
+        "official": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.msi",
         "mirrors": []
       }
     ],
@@ -2413,20 +2413,20 @@
     "mirrored": false
   },
   "cherry-studio": {
-    "version": "2.2.6",
-    "released": "2026-11-30",
+    "version": "2.2.7",
+    "released": "2026-12-08",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.6",
-    "changelog": "## Downloads (v2.2.6)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.6 - Agent Goals, Background Archives, and a Unified Desktop Build\n\n✨ New Features\n- [Agent] Agent chats show live `/goal` status above the composer with native Pause, Resume, and Clear controls for Pi, Pi Durable, and goal-enabled Codex; Pi Durable keeps `/goal` and its subcommands discoverable on a new session and while a goal runs.\n- [Agent] Complete slash commands, subcommands, and Skills in the composer; commands such as `/compact` stay out of conversation history, while Skill invocations appear as user messages.\n- [Agent] Archiving an Agent Session completes immediately while its system workspace is compressed in the background with crash-safe retry, and undo restores workspaces immediately.\n- [Desktop] One desktop installer per platform and architecture; providers, models, and Mini Apps are available across regions, while your CherryAI account keeps its original region.\n- [Chat] Drag the left or right edge of the centered conversation column to resize it symmetrically; double-click resets it to the default width.\n- [Providers] Command Code is available as a built-in provider and only needs an API key.\n- [Diagnostics] New sandbox diagnostics under About & Feedback check the environment and run bounded JavaScript with networking disabled.\n\n🐛 Bug Fixes\n- [Agent] Claude Code plan mode now blocks mutating Bash and PowerShell commands; only provably read-only inspection commands are allowed.\n- [Agent] RTK exit-code-3 (Ask) command rewrites are applied automatically again and no longer require a separate approval.\n- [Agent] Claude Code mid-turn steering and runtime reminders keep their place through compatible gateway proxies and can reuse the earlier prompt cache, and Claude Code continues when a proxy explicitly rejects the developer role.\n- [Agent] Switching models from the conversation top bar also updates the Agent's default model.\n- [Agent] Pi Durable reports whether `/compact` changed the conversation.\n- [Agent] Interrupted scheduled tasks and background jobs keep their recovery strategy during shutdown without false failures or lost retries.\n- [Agent] System prompt variables preserve profile and model names that contain dollar signs or placeholder text.\n- [Agent] The caret stays at the deletion point during synchronous Agent prompt updates.\n- [Agent] Removed the Google Antigravity subscription quota from Session Details.\n- [Chat] Inputs that exceed the model maximum length show conversation-too-long guidance instead of a generic request failure.\n- [Chat] Explain why message deletion is unavailable while a reply is generating.\n- [Chat] The configured long-text paste threshold is honored in the composer.\n- [Chat] Confirming an IME candidate while renaming a conversation no longer leaves a stuck drag preview.\n- [Chat] Chat and Work automatically recover from supported OpenAI-compatible output-token field errors while keeping the requested token budget.\n- [Chat] Retry status is cleared when a retried stream is cancelled.\n- [Chat] DeepSeek chat follow-ups no longer fail when text appears between a tool call and its result.\n- [Chat] The close button on chat error cards shows on hover again.\n- [Gateway] Gemini gateway requests work when tool parameters or structured output contain nested alternatives.\n- [Gateway] API Gateway streams tool arguments as they arrive, so clients such as Claude Code show long tool calls while the model generates them.\n- [Gateway] Unavailable CherryAI models are hidden in Unified Gateway and local agent model lists.\n- [Gateway] The Spanish Launchpad gateway tile fits on one line, and a manually started OpenClaw gateway stays running after background agent checks finish.\n- [Providers] Custom OpenAI-compatible chat requests no longer fail on `stream_options.include_usage`; the provider toggle is respected and the request retries once without the field.\n- [Browser] Browser history search and address-bar suggestions find page titles with uppercase accented or non-Latin letters.\n- [Browser] Expanded IPv6 loopback addresses without a protocol default to HTTP.\n- [Browser] Confirming an IME candidate no longer saves an u",
+    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.7",
+    "changelog": "## Downloads (v2.2.7)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.7 - ACP Local Agents, Device Pairing, and Polished Settings\n\n✨ New Features\n- [Agent] ACP local agents support protocol v1: multi-step plans, subagent sessions, dedicated interactive question cards, terminal sign-in and logout, context compaction summaries, prompt variables, extra working directories, and a speed setting.\n- [Agent] Antigravity and Qwen Code stream subagent output, Codex shows native tools and clickable subagent views with account detection, and Qwen Code adds terminal re-login.\n- [Agent] AtomCode can be added as a built-in ACP local agent, and local Claude Code and Qwen Code offer native prompt suggestions.\n- [Agent] Codex adds an automatic approval option to the permission menu, with workspace restrictions enforced.\n- [Agent] Agent Session context menus can copy the task title, session ID, and working directory.\n- [Agent] A built-in Hermes Agent preset is available in the marketplace.\n- [Devices] Device pairing separates connection setup from QR scanning: choose the official Cherry Relay, LAN/VPN, or a self-hosted relay, then generate the code when ready; supported mobile clients upgrade relayed sessions to a direct connection.\n- [Devices] Remote clients can list and bind native CLI or eligible Cherry Gateway models for each desktop Local Agent session.\n- [Models] Added StepFun step-5 GA with five reasoning levels and tool/vision support.\n- [Models] Added MiniMax M4 with five reasoning levels, and MiniMax-H3-Image for image generation and editing.\n- [Chat] Each conversation reopens with the model it last used.\n- [Chat] Choose a compact (55K / 1M) or exact token display for the composer context indicator.\n- [Chat] Multi-model replies keep the model switcher visible while reading and show the active reply in the switcher.\n- [Chat] Automatic composer height is capped in conversations.\n- [Chat] When a free Cherry AI model reaches its daily limit, the composer explains the limit and suggests trying again tomorrow or switching to a subscription model.\n- [MCP] MCP servers can share a display name without import or creation conflicts, and JSON export keeps same-name servers under distinct keys.\n- [MCP] The chat toolbar shows the connection state of MCP servers.\n- [Knowledge] Knowledge-base selections in the composer are labeled as retrieval and stay before the prompt regardless of selection order.\n- [Agent] Linked knowledge-base lists in agent and assistant edit dialogs can be searched by name and sorted by link order, name, or creation time.\n- [Notifications] Official announcements render formatting and clickable links.\n- [Account] After signing in to Cherry AI on the web, the desktop app can return to the foreground.\n- [Windows] Windows silently downloads and configures a managed PowerShell 7 runtime when no system install exists.\n- [Upgrade] Long database upgrades show a compact startup progress panel in your theme and language; short upgrades skip it.\n\n🐛 Bug Fixes\n- [Agent] Shell commands that only mention package installs or mise in quoted text (commit messages, grep patterns, echo, heredocs) are no longer denied or sent for install approval.\n- [Agent] Claude Code sessions no longer stay marked busy after a rejected or failed message submission.\n- [Agent] Built-in prompt, task, and workflow slash commands keep their user message and clear the composer draft.\n- [Agent] Pi Durable non-forked subagents start with an isolated system prompt; set `subagent_context: \"inherit\"` to opt back in.\n- [Agent] Fixed duplicate message-part persistence failures in Agent sessions and no longer misreports local persistence errors as provider errors.\n- [Agent] Switching agents in an existing conversation no longer errors.\n- [Agent] ACP and ZCode conversations rebuild and continue automatically when a native session is missing or expired, and stopping a turn cancels running stdio MCP calls.\n- [Agent] Oversized file reads by ACP agents and the filesystem MCP server return a clear error asking the agent to read in parts, and relative ACP file paths resolve against the session workspace.\n- [Agent] Claude Code background subagent results are attribu",
     "downloads": [
       {
         "label": "Windows x64 · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Cherry-Studio-2.2.6-win-x64-portable.exe",
-        "size": 342571864,
-        "sha256": "9d0808716a53cd6a9ba9a525f042624e07f65501f5c95a5d9bf0e8f455315d54",
-        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-portable.exe",
+        "file": "Cherry-Studio-2.2.7-win-x64-portable.exe",
+        "size": 346197592,
+        "sha256": "d0247e463a8918bb2311dabdcaa9c2438d915f9029135d915a84cfa00f3f17bc",
+        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-win-x64-portable.exe",
         "mirrors": []
       }
     ],
@@ -5280,20 +5280,20 @@
     "mirrored": false
   },
   "librewolf": {
-    "version": "161.0-1",
-    "released": "2026-11-25",
+    "version": "161.0.1-1",
+    "released": "2026-12-02",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LibreWolf/LibreWolf/161.0-1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LibreWolf/LibreWolf/161.0.1-1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "librewolf-161.0-1-windows-x86_64-setup.exe",
+        "file": "librewolf-161.0.1-1-windows-x86_64-setup.exe",
         "size": null,
-        "sha256": "7507bffc68cbcc05fb66f46c8d6f9913193ee6bc7b871333cce6432742400df1",
-        "official": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe",
+        "sha256": "151d3b357610a583998d2514592dbcc06acfe826aee7f0e49e2cd2afb6dd7260",
+        "official": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-windows-x86_64-setup.exe",
         "mirrors": []
       }
     ],
@@ -5405,20 +5405,20 @@
     "source": "winget"
   },
   "baidu-pinyin": {
-    "version": "6.1.13.13",
-    "released": "2026-07-01",
+    "version": "6.2.1.14",
+    "released": "2026-12-08",
     "verified": "2026-12-08",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baidu/BaiduPinyin/6.1.13.13",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baidu/BaiduPinyin/6.2.1.14",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "BaiduPinyinSetup_6.1.13.13.exe",
+        "file": "BaiduPinyinSetup_6.2.1.14.exe",
         "size": null,
-        "sha256": "b0f41e399dc7d339c9a320ef362dd29ac4f52a7a2a449325facaf8bad93bb649",
-        "official": "https://imeres.baidu.com/imeres/imeres/ime-res/guanwang/dl/online/BaiduPinyinSetup_6.1.13.13.exe",
+        "sha256": "2c12847c843e64c072ca3e64044ef093ce8a921968163d42b8813cca5d6a4c8e",
+        "official": "https://imeres.baidu.com/imeres/imeres/ime-res/guanwang/dl/online/BaiduPinyinSetup_6.2.1.14.exe",
         "mirrors": []
       }
     ],
