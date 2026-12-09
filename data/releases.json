@@ -652,30 +652,30 @@
     "source": "winget"
   },
   "telegram": {
-    "version": "7.5.1",
-    "released": "2026-12-04",
+    "version": "7.5.2",
+    "released": "2026-12-08",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.2",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "td-portable-win-x64-7.5.1.zip",
+        "file": "td-portable-win-x64-7.5.2.zip",
         "size": null,
-        "sha256": "2d8ff4aa4f798beec6999daf41e1220b4fee3e824ac18b767dc5401cdb5d820e",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-portable-win-x64-7.5.1.zip",
+        "sha256": "12d30e921985fe59bf07d261bba0f50d26cf42b2512880290e58518349e453ef",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-portable-win-x64-7.5.2.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "td-setup-win-x64-7.5.1.exe",
+        "file": "td-setup-win-x64-7.5.2.exe",
         "size": null,
-        "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336",
-        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
+        "sha256": "9e8a7906fcdc01a058595f3dcf1733f428750a7f56f49173d6270640e6c61009",
+        "official": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-setup-win-x64-7.5.2.exe",
         "mirrors": []
       }
     ],
@@ -921,10 +921,10 @@
     "source": "winget"
   },
   "fdm": {
-    "version": "6.36.0.7128",
+    "version": "6.37.0.7199",
     "released": "2026-11-10",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.36.0.7128",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.37.0.7199",
     "changelog": "",
     "downloads": [
       {
@@ -1704,20 +1704,20 @@
     "source": "winget"
   },
   "netease-music": {
-    "version": "3.1.44.205670",
+    "version": "3.1.45.205680",
     "released": "",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NetEase/CloudMusic/3.1.44.205670",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NetEase/CloudMusic/3.1.45.205680",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "NeteaseCloudMusic_Music_official_3.1.44.205670_64.exe",
+        "file": "NeteaseCloudMusic_Music_official_3.1.45.205680_64.exe",
         "size": null,
-        "sha256": "33bca136782e4f442220f875df856cac06fba2031fbe741663da0d0a807cda03",
-        "official": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_64.exe",
+        "sha256": "9cb227292fdd99bcac2a46d00c64a822071fe46f3ce5f12e9de841a5d133c4e6",
+        "official": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.45.205680_64.exe",
         "mirrors": []
       }
     ],
@@ -2157,20 +2157,20 @@
     "source": "winget"
   },
   "nodejs": {
-    "version": "26.14.0",
-    "released": "2026-11-30",
+    "version": "26.15.0",
+    "released": "2026-12-07",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.14.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "node-v26.14.0-x64.msi",
+        "file": "node-v26.15.0-x64.msi",
         "size": null,
-        "sha256": "15733229f9d24a1f152926ec7fe0ecde91060df53f260eef24ddcb24767237c5",
-        "official": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
+        "sha256": "602cbdabc96eee5791ce5240c335d93932787ce746d35a48016ac16ddd734ca4",
+        "official": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
         "mirrors": []
       }
     ],
@@ -2240,20 +2240,20 @@
     "source": "winget"
   },
   "neovim": {
-    "version": "0.12.7",
-    "released": "2026-12-01",
+    "version": "0.13.0",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
-    "changelog": "```\nNVIM v0.12.7\nBuild type: Release\nLuaJIT 2.1.1774638290\n```\n\n## Release notes\n\n- [Changelog](https://github.com/neovim/neovim/commit/96097f57c767ade032da024a1be55686e8c4badd) (fixes + features)\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\n\n## Install\n\n### Windows\n\n#### Zip\n\n1. Download **nvim-win64.zip** (or **nvim-win-arm64.zip** for ARM)\n2. Extract the zip\n3. Run `nvim.exe` in your terminal\n\n#### MSI\n\n1. Download **nvim-win64.msi** (or **nvim-win-arm64.msi** for ARM)\n2. Run the MSI\n3. Run `nvim.exe` in your terminal\n\nNote: On Windows \"Server\" you may need to [install `vcruntime*.dll`](https://neovim.io/doc/install/#windows).\n\n### macOS (x86_64)\n\n1. Download **nvim-macos-x86_64.tar.gz**\n2. Run `xattr -c ./nvim-macos-x86_64.tar.gz` (to avoid \"unknown developer\" warning)\n3. Extract: `tar xzvf nvim-macos-x86_64.tar.gz`\n4. Run `./nvim-macos-x86_64/bin/nvim`\n\n### macOS (arm64)\n\n1. Download **nvim-macos-arm64.tar.gz**\n2. Run `xattr -c ./nvim-macos-arm64.tar.gz` (to avoid \"unknown developer\" warning)\n3. Extract: `tar xzvf nvim-macos-arm64.tar.gz`\n4. Run `./nvim-macos-arm64/bin/nvim`\n\n### Linux (x86_64)\n\nIf your system does not have the required glibc version, try the (unsupported) [builds for older glibc](https://github.com/neovim/neovim-releases).\n\n#### AppImage\n\n1. Download **nvim-linux-x86_64.appimage**\n2. Run `chmod u+x nvim-linux-x86_64.appimage && ./nvim-linux-x86_64.appimage`\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\n     ```bash\n     ./nvim-linux-x86_64.appimage --appimage-extract\n     ./squashfs-root/usr/bin/nvim\n     ```\n\n#### Tarball\n\n1. Download **nvim-linux-x86_64.tar.gz**\n2. Extract: `tar xzvf nvim-linux-x86_64.tar.gz`\n3. Run `./nvim-linux-x86_64/bin/nvim`\n\n### Linux (arm64)\n\n#### AppImage\n\n1. Download **nvim-linux-arm64.appimage**\n2. Run `chmod u+x nvim-linux-arm64.appimage && ./nvim-linux-arm64.appimage`\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\n     ```bash\n     ./nvim-linux-arm64.appimage --appimage-extract\n     ./squashfs-root/usr/bin/nvim\n     ```\n\n#### Tarball\n\n1. Download **nvim-linux-arm64.tar.gz**\n2. Extract: `tar xzvf nvim-linux-arm64.tar.gz`\n3. Run `./nvim-linux-arm64/bin/nvim`\n\n### Other\n\n- Install by [package manager](https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package)\n",
+    "release_url": "https://github.com/neovim/neovim/releases/tag/v0.13.0",
+    "changelog": "```\r\nNVIM v0.13.0\r\nBuild type: Release\r\nLuaJIT 2.1.1795877850\r\n```\r\n\r\n## Release notes\r\n\r\n- [Changelog](https://github.com/neovim/neovim/commit/16d7f0183c8213197910de9c444f7e918d30cf30) (fixes + features)\r\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\r\n\r\n## Install\r\n\r\n### Windows\r\n\r\n#### Zip\r\n\r\n1. Download **nvim-win64.zip** (or **nvim-win-arm64.zip** for ARM)\r\n2. Extract the zip\r\n3. Run `nvim.exe` in your terminal\r\n\r\n#### MSI\r\n\r\n1. Download **nvim-win64.msi** (or **nvim-win-arm64.msi** for ARM)\r\n2. Run the MSI\r\n3. Run `nvim.exe` in your terminal\r\n\r\nNote: On Windows \"Server\" you may need to [install `vcruntime*.dll`](https://neovim.io/doc/install/#windows).\r\n\r\n### macOS (x86_64)\r\n\r\n1. Download **nvim-macos-x86_64.tar.gz**\r\n2. Run `xattr -c ./nvim-macos-x86_64.tar.gz` (to avoid \"unknown developer\" warning)\r\n3. Extract: `tar xzvf nvim-macos-x86_64.tar.gz`\r\n4. Run `./nvim-macos-x86_64/bin/nvim`\r\n\r\n### macOS (arm64)\r\n\r\n1. Download **nvim-macos-arm64.tar.gz**\r\n2. Run `xattr -c ./nvim-macos-arm64.tar.gz` (to avoid \"unknown developer\" warning)\r\n3. Extract: `tar xzvf nvim-macos-arm64.tar.gz`\r\n4. Run `./nvim-macos-arm64/bin/nvim`\r\n\r\n### Linux (x86_64)\r\n\r\nIf your system does not have the required glibc version, try the (unsupported) [builds for older glibc](https://github.com/neovim/neovim-releases).\r\n\r\n#### AppImage\r\n\r\n1. Download **nvim-linux-x86_64.appimage**\r\n2. Run `chmod u+x nvim-linux-x86_64.appimage && ./nvim-linux-x86_64.appimage`\r\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\r\n     ```bash\r\n     ./nvim-linux-x86_64.appimage --appimage-extract\r\n     ./squashfs-root/usr/bin/nvim\r\n     ```\r\n\r\n#### Tarball\r\n\r\n1. Download **nvim-linux-x86_64.tar.gz**\r\n2. Extract: `tar xzvf nvim-linux-x86_64.tar.gz`\r\n3. Run `./nvim-linux-x86_64/bin/nvim`\r\n\r\n### Linux (arm64)\r\n\r\n#### AppImage\r\n\r\n1. Download **nvim-linux-arm64.appimage**\r\n2. Run `chmod u+x nvim-linux-arm64.appimage && ./nvim-linux-arm64.appimage`\r\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\r\n     ```bash\r\n     ./nvim-linux-arm64.appimage --appimage-extract\r\n     ./squashfs-root/usr/bin/nvim\r\n     ```\r\n\r\n#### Tarball\r\n\r\n1. Download **nvim-linux-arm64.tar.gz**\r\n2. Extract: `tar xzvf nvim-linux-arm64.tar.gz`\r\n3. Run `./nvim-linux-arm64/bin/nvim`\r\n\r\n### Other\r\n\r\n- Install by [package manager](https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package)\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "nvim-win64.zip",
-        "size": 12625111,
-        "sha256": "c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab",
-        "official": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip",
+        "size": 13140088,
+        "sha256": "9d740f043722c2c400d36d8ca3fd2e56b8b4438c2dc52e4070111a91194537b8",
+        "official": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip",
         "mirrors": []
       }
     ],
@@ -2494,20 +2494,20 @@
     "source": "winget"
   },
   "playnite": {
-    "version": "10.66",
-    "released": "2026-11-29",
+    "version": "10.67",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.66",
-    "changelog": "Fixed:\r\n\r\n* Fixed UI not scaling properly on secondary displays in some cases \r\n* Random selection dialog doesn't show correct install status \r\n\r\n**NOTE: This update will reset all saved window positions and sizes in Desktop mode.**",
+    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.67",
+    "changelog": "Fixed:\r\n\r\n* Automatic backup doesn't automatically create backup folder if it doesn't exist \r\n* Playnite incorrectly regaining input focus even when in background during display settings change \r\n* Emulation database lookup failing on Turkish locale (by @irfankarabacak) \r\n* Updated Eden emulator profile (by @Lucide) \r\n* DOSBox-X emulator profile startup not working (by @jesper-soderlind) \r\n* Possible crash related to plugin web view use \r\n\r\nSDK:\r\n\r\n* Added `IsDisposed` property to `IWebView`\r\n",
     "downloads": [
       {
         "label": "Windows · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "10.66.7z",
-        "size": 138731682,
-        "sha256": "07688c99a85e145e3397421f6d55facad675036b2a35b91242c3d7f7f1f26024",
-        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.66/10.66.7z",
+        "file": "10.67.7z",
+        "size": 138728645,
+        "sha256": "d92495a3ab665b0d2268329bb5524320f8c4c82e5dda823ead6d3d4743361071",
+        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.67/10.67.7z",
         "mirrors": []
       }
     ],
@@ -2534,20 +2534,20 @@
     "mirrored": false
   },
   "tencent-video": {
-    "version": "11.193.2252.0",
-    "released": "2026-12-02",
+    "version": "11.194.3297.0",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentVideo/11.193.2252.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentVideo/11.194.3297.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TencentVideo11.193.2252.0.exe",
+        "file": "TencentVideo11.194.3297.0.exe",
         "size": null,
-        "sha256": "caab6190bd007113102493189dbfb0e3c03ef68d0a03eb8e1ec9432db4702aae",
-        "official": "https://dldir1v6.qq.com/qqtv/TencentVideo11.193.2252.0.exe?support_redirect=1",
+        "sha256": "e96d1973c9724a41d4f06420c34c0b6cd8abbcfb8470cbb06ee4138a912bf886",
+        "official": "https://dldir1v6.qq.com/qqtv/TencentVideo11.194.3297.0.exe?support_redirect=1",
         "mirrors": []
       }
     ],
@@ -3847,11 +3847,11 @@
     "mirrored": false
   },
   "watt-toolkit": {
-    "version": "3.3.0",
-    "released": "2026-11-23",
+    "version": "3.4.0",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/BeyondDimension/SteamTools/releases/tag/3.3.0",
-    "changelog": "### 更新说明\r\n\r\n1. 升级至 .NET 11 正式版\r\n2. 新发布 Native AOT 构建包，大幅减少程序体积，提高性能，AOT 版本内置插件只可禁用无法删除\r\n3. 改版 Windows 托盘面板，可快速开关网络加速、查看加速项和流量，以及切换已保存的 Steam 账号\r\n4. Steam 成就窗口按游戏本体和 DLC 分组，显示解锁进度，隐藏未拥有 DLC 的成就，并在修改成就时校验 DLC 权限\r\n5. 兼容支持 SteamBeta 新版库存数据格式\r\n6. Steam 交易确认可选择模拟网页登录或模拟 App 登录。使用令牌扫描屏幕二维码功能时，必需以模拟 App 方式登录\r\n7. Steam 挂时长及挂卡后台进程内存占用优化\r\n8. Windows 11 本地令牌支持用 Windows Hello 解锁，可使用 PIN、指纹或人脸验证。启用后，令牌数据会绑定当前 Windows 账户\r\n9. 网络加速在系统代理模式下透传无需加速或注入脚本的 HTTPS 连接，修复 `winget` 访问 Microsoft Store 源时的证书校验失败 [#4157](https://github.com/BeyondDimension/SteamTools/pull/4157)\r\n10. 修复系统 `DOTNET_ROOT` 指向其他 .NET 安装时，加速组件可能无法启动的问题 [#4163](https://github.com/BeyondDimension/SteamTools/issues/4163)\r\n11. 更新网络加速流量图表，移除旧控件\r\n12. 改进日志查看，可在设置中直接查看主程序和插件的本地日志\r\n13. 修复从托盘恢复主窗口时的界面可能出现错位或闪退问题\r\n14. 更新发布工具和脚本，依赖包升级\r\n\r\n## 文件校验\r\n|  File  | Checksum (SHA256)  |\r\n| :- | :- |\r\n| <sub>Steam++_v3.3.0_win_x64_aot.7z</sub> | <sub>1755A0085712BEA1A389DB5445AF13F1D48AB39CC713DF061AA67F60D27BF26D</sub> |\r\n| <sub>Steam++_v3.3.0_win_x64_aot.exe</sub> | <sub>4907C9CD6596456C4BAD01269375BFD2B65D09195B39AF637A3545B3C5E780FC</sub> |\r\n| <sub>Steam++_v3.3.0_win_x64_jit.7z</sub> | <sub>6EF6691934C17615B9F4836CECCDA0EADE0DC557E858A78690D164A893DC71DC</sub> |\r\n| <sub>Steam++_v3.3.0_win_x64_jit.exe</sub> | <sub>14499E1E50C08ACE127CBD0D182D9CCE858FCF02BC46CAF1E6C4DB86D9D7DDF2</sub> |\r\n|||\r\n| <sub>Steam++_v3.3.0_linux_x64_aot.tgz</sub> | <sub>E0FD438FD6764F9F26ED4458AAC6C8968BFC659B0A96BCC79D4FBCD592261FE1</sub> |\r\n| <sub>Steam++_v3.3.0_linux_arm64_aot.tgz</sub> | <sub>58FC7A91E9D2C595459836BC0064989A0D067715F700193F2CA7C1B38C3219BD</sub> |\r\n|||\r\n| <sub>Steam++_v3.3.0_macos_x64_aot.dmg</sub> | <sub>0A56304073A9FAADF2CD07C9DABFE6220B7E06091D1B707C7276F89E87A89055</sub> |\r\n| <sub>Steam++_v3.3.0_macos_arm64_aot.dmg</sub> | <sub>02E8D61DE4E62EF1486508ABC4CF2D32F474CF7888415D4C70C1B5F316308047</sub> |\r\n  \r\n  \r\n[![Official steampp.net](https://img.shields.io/badge/Official-steampp.net-brightgreen.svg?style=flat-square&color=61dafb)](https://steampp.net)\r\n[![Steam++ v3.3.0](https://img.shields.io/badge/Steam++-v3.3.0-brightgreen.svg?style=flat-square&color=512bd4)]()\r\n\r\n##### [不知道该下载哪个文件?](https://github.com/BeyondDimension/SteamTools/blob/main/download-guide.md)",
+    "release_url": "https://github.com/BeyondDimension/SteamTools/releases/tag/3.4.0",
+    "changelog": "### 更新说明\r\n\r\n1. 新增 Steam 本地存档管理，可按账号扫描游戏存档、查看截图位置和磁盘占用，支持批量备份存档与恢复\r\n2. 改版 Steam 库存游戏页面，提供列表、详细和网格视图，支持排序\r\n3. 新增游戏详情页，集中展示游戏资料、安装信息、DLC 和常用操作\r\n4. 改进 Steam 游戏信息编辑，可预览基本信息和启动项的修改，支持撤销以及导入、导出修改备份\r\n5. 新增游戏缓存清理，支持在 Windows、Linux 和 macOS 上扫描并选择清理 Steam、部分游戏平台及显卡的缓存\r\n6. 新增 Windows 游戏进程 CPU 调度工具，可调整进程优先级和 CPU 核心分配，在系统支持时设置效率模式和内存优先级，并保存自动应用规则\r\n7. 改进 Windows 游戏窗口工具，支持无边框铺满、跨屏移动、置顶、透明度、鼠标穿透和后台静音\r\n8. 改版网络加速的脚本管理和脚本工坊，支持从链接导入脚本，可识别 GitHub、脚本猫和 Greasy Fork 的脚本页面。安装前可查看匹配规则、权限和依赖，已安装脚本支持筛选、检查更新和批量更新\r\n9. 改进脚本生效范围设置，可按 Steam 内置浏览器、Chrome、Edge 或自定义 User-Agent 限制注入范围\r\n10. Windows 账号切换新增新版 Epic Games 客户端支持\r\n11. 修复Ubisoft Connect、EA app、Riot、Rockstar、Battle.net 等平台的账号切换失效问题\r\n12. 优化 Windows 托盘面板，Steam 当前或最近登录的账号也可以再次点击切换 #4192\r\n13. 恢复 Windows 任务栏右键菜单的 Steam 账号快速切换\r\n14. 修复 Windows 桌面版与 Microsoft Store 版的账号切换桌面快捷方式失效问题\r\n15. 修复 网络加速 游戏加速 点开时可能闪退的问题 #4191 #4163\r\n16. 修复设置页切换导航时的滚动定位，改进主窗口启动时的位置和尺寸恢复 #4187 #4129\r\n17. 升级至 Avalonia 12.2.0\r\n\r\n## 文件校验\r\n|  File  | Checksum (SHA256)  |\r\n| :- | :- |\r\n| <sub>Steam++_v3.4.0_win_x64_aot.7z</sub> | <sub>4735F9E2A4147D05F612FFE1296712C7C93F2CC3BBA06B8383FD4341AA7CF565</sub> |\r\n| <sub>Steam++_v3.4.0_win_x64_aot.exe</sub> | <sub>95BF6EFFE0A9A2ADE6B8E4F1531725A1E9048D9D3605778735F327E54397CB5C</sub> |\r\n| <sub>Steam++_v3.4.0_win_x64_jit.7z</sub> | <sub>00CE47B30E63377ABA468E0E5097A826A90C3EBFA01F44081960490C8662BAB2</sub> |\r\n| <sub>Steam++_v3.4.0_win_x64_jit.exe</sub> | <sub>A5DC8C17ECAF8727C5D27CB38EEC98A24EC6E1FAEF93CE3B430110466DC569AC</sub> |\r\n|||\r\n| <sub>Steam++_v3.4.0_linux_x64_aot.tgz</sub> | <sub>61DB1229B993B87E3627FCEE6C688BE4B49227A8CAAB9F2807F407210DEC37B5</sub> |\r\n| <sub>Steam++_v3.4.0_linux_arm64_aot.tgz</sub> | <sub>515E93DB4240B2FA419D35BA01FD2D262941849FDDDCD233D1865196FC6DDDB8</sub> |\r\n|||\r\n| <sub>Steam++_v3.4.0_macos_x64_aot.dmg</sub> | <sub>3ABF3933BD13560BF958D98C88BAD66DB093CDA3CC5328B02BEA5E6420CE0ADD</sub> |\r\n| <sub>Steam++_v3.4.0_macos_arm64_aot.dmg</sub> | <sub>751156C66D55AC5BC59CA42BA5DC956C99879E635EFD10D799022AA718EFA716</sub> |\r\n  \r\n  \r\n[![Official steampp.net](https://img.shields.io/badge/Official-steampp.net-brightgreen.svg?style=flat-square&color=61dafb)](https://steampp.net)\r\n[![Steam++ v3.4.0](https://img.shields.io/badge/Steam++-v3.4.0-brightgreen.svg?style=flat-square&color=512bd4)]()\r\n\r\n##### [不知道该下载哪个文件?](https://github.com/BeyondDimension/SteamTools/blob/main/download-guide.md)",
     "downloads": [],
     "mirrored": false
   },
@@ -4330,20 +4330,20 @@
     "mirrored": false
   },
   "zed": {
-    "version": "1.31.0",
-    "released": "2026-12-02",
+    "version": "1.32.0",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
-    "changelog": "This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.\n\n## Features\n\n### AI\n\n- Added thread-only choices in the Zed Agent's model, profile, and thinking effort pickers. Use `cmd-enter` or `cmd-click` on macOS, or `ctrl-enter` or `ctrl-click` on Linux and Windows, to change the current thread without changing your defaults. ([#66869](https://github.com/zed-industries/zed/pull/66869))\n- Added an Ultrafast response speed option for supported OpenAI and ChatGPT Subscription models. ([#67184](https://github.com/zed-industries/zed/pull/67184))\n- Added support for global skills from the remote machine's `~/.agents/skills` in SSH, WSL, and dev container projects. ([#66767](https://github.com/zed-industries/zed/pull/66767))\n- Added Markdown plans and subagent display for ACP agents. ([#67291](https://github.com/zed-industries/zed/pull/67291))\n- Added automatic discovery of Amazon Bedrock models through inference profiles. ([#67258](https://github.com/zed-industries/zed/pull/67258); thanks [5herlocked](https://github.com/5herlocked))\n- Added support for choosing a thinking level for Ollama models. ([#64642](https://github.com/zed-industries/zed/pull/64642); thanks [tidely](https://github.com/tidely))\n- Added support for Claude Sonnet 5.5 and Claude Haiku 5.5 in Amazon Bedrock. ([#67212](https://github.com/zed-industries/zed/pull/67212); thanks [prakhar3030s](https://github.com/prakhar3030s))\n- Added Extra High thinking effort for Gemini 4 Neon (`gemini-4-neon`) and made High the default. ([#67173](https://github.com/zed-industries/zed/pull/67173); thanks [LorenzoBiassio](https://github.com/LorenzoBiassio))\n- Added long decode support for Gemini models when using your own Google API key. ([#67327](https://github.com/zed-industries/zed/pull/67327))\n- Improved responsiveness while agent responses stream and while the agent edits large files. ([#67255](https://github.com/zed-industries/zed/pull/67255), [#67395](https://github.com/zed-industries/zed/pull/67395); thanks [ptweezy](https://github.com/ptweezy))\n- Reduced CPU use while the agent waits for a model response, tool confirmation, or subagent. ([#67261](https://github.com/zed-industries/zed/pull/67261); thanks [ptweezy](https://github.com/ptweezy))\n- Improved consistency between external agent controls and the corresponding Zed Agent controls. ([#67190](https://github.com/zed-industries/zed/pull/67190))\n\n### Git\n\n- Improved diff loading when opening many files at once, such as in project search results, Uncommitted Changes, and branch diffs. ([#67026](https://github.com/zed-industries/zed/pull/67026); thanks [ptweezy](https://github.com/ptweezy))\n- Improved responsiveness in Uncommitted Changes when many files change at once. ([#67424](https://github.com/zed-industries/zed/pull/67424))\n- Improved the push notification's pull request button to use the same destination as the corresponding command palette action. ([#66408](https://github.com/zed-industries/zed/pull/66408); thanks [HannesGitH](https://github.com/HannesGitH))\n\n### Vim / Helix\n\n- Improved `*` and `#` in Vim mode to match Neovim: if the cursor isn't on a word, they search for the next word on the line, or for punctuation if no word follows. ([#66794](https://github.com/zed-industries/zed/pull/66794); thanks [mfroeh](https://github.com/mfroeh))\n\n### Terminal\n\n- Improved terminal rendering performance. ([#67254](https://github.com/zed-industries/zed/pull/67254); thanks [ptweezy](https://github.com/ptweezy))\n\n### Windows\n\n- Improved the Zed Agent's command sandbox to run natively on Windows using AppContainer instead of WSL. ([#66918](https://github.com/zed-industries/zed/pull/66918))\n\n### Other\n\n- Added support for starting `workspace: open files` from the active file's directory with `./` or its parent directory with `../`. ([#57638](https://github.com/zed-industries/zed/pull/57638); thanks [hron](https://github.com/hron))\n- Improved scanning speed when opening large projects. ([#67226](https://github.com/zed-industries/zed/pull/67226), [#67332](https://github.com/zed-industries/zed/pull/67332); thanks [ptweezy](https://github.com/ptweezy))\n- Improved layout performance across the app. ([#67223](https://github.com/zed-industries/zed/pull/67223))\n- Improved the Agent sidebar, Open Recent, and the title bar to show Delta checkouts as worktrees of their source project. ([#67187](https://github.com/zed-industries/zed/pull/67187))\n- Improved the keymap editor and keymap file suggestions by removing 26 actions that did nothing. ([#67227](https://github.com/zed-industries/zed/pull/67227))\n- Improved the Project Panel to hide the expand chevron for empty folders when `folder_indicator` is set to `both`. ([#65672](https://github.com/zed-industries/zed/pull/65672); thanks [epenabella](https://github.com/epenabella))\n- Updated the Docker file icon to match Docker's new logo. ([#67425](https://github.com/zed-industries/zed/pull/67425); thanks [ashraf7hossain](https://github.com/ashraf7hossain))\n\n## Bug Fixes\n\n- Fixed a rare issue that could truncate files written by Zed, such as extracted downloads. ([#67160](https://github.com/zed-industries/zed/pull/67160))\n- Fixed `.env` values remaining visible over SSH when `redact_private_values` was enabled. ([#66525](https://github.com/zed-industries/zed/pull/66525); thanks [sigkillme0](https://github.com/sigkillme0))\n- Fixed pinned tabs being closed or replaced when restoring a pane with more tabs than `max_tabs` allows. ([#67431](https://github.com/zed-industries/zed/pull/67431); thanks [ptweezy](https://github.com/ptweezy))\n- Fixed ACP registry agents breaking when a newer version was installed while an older one was still running. ([#66971](https://github.com/zed-industries/zed/pull/66971))\n- Fixed lost completion triggers an",
+    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
+    "changelog": "This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.\r\n\r\n## Features\r\n\r\n### Git\r\n\r\n- Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes without opening a new tab. ([#61507](https://github.com/zed-industries/zed/pull/61507), [#67661](https://github.com/zed-industries/zed/pull/67661); thanks [ApplY3D](https://github.com/ApplY3D))\r\n- Improved scrolling performance with the Git blame gutter visible. ([#67574](https://github.com/zed-industries/zed/pull/67574); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Collaboration\r\n\r\n- Improved performance when viewing a screen share on macOS. ([#67568](https://github.com/zed-industries/zed/pull/67568); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Remote Development\r\n\r\n- Improved memory usage after closing files in remote projects. ([#67440](https://github.com/zed-industries/zed/pull/67440); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### macOS\r\n\r\n- Improved input latency on macOS 14 and later. ([#67486](https://github.com/zed-industries/zed/pull/67486))\r\n\r\n### Windows\r\n\r\n- Improved terminal shell discovery for MSIX PowerShell installations. ([#66687](https://github.com/zed-industries/zed/pull/66687); thanks [bconnell](https://github.com/bconnell))\r\n\r\n### Other\r\n\r\n- Added the ability to hold `alt` or press and hold the Compare button in `theme selector: toggle` and `icon theme selector: toggle` to compare the highlighted theme with your active theme. ([#66930](https://github.com/zed-industries/zed/pull/66930))\r\n- Improved agent and terminal thread alerts to use native system notifications instead of custom popups. ([#66287](https://github.com/zed-industries/zed/pull/66287))\r\n- Improved editor performance with many cursors, including when editing JSX and TSX files. ([#67508](https://github.com/zed-industries/zed/pull/67508), [#67549](https://github.com/zed-industries/zed/pull/67549), [#67559](https://github.com/zed-industries/zed/pull/67559); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved rendering performance in views such as the Project Panel and Agent Panel. ([#67446](https://github.com/zed-industries/zed/pull/67446))\r\n- Improved rendering performance for auto-height editors. ([#67224](https://github.com/zed-industries/zed/pull/67224))\r\n- Improved editor rendering performance by reusing display snapshots. ([#67612](https://github.com/zed-industries/zed/pull/67612), [#67673](https://github.com/zed-industries/zed/pull/67673); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness in large multibuffers such as project search results. ([#67584](https://github.com/zed-industries/zed/pull/67584), [#67593](https://github.com/zed-industries/zed/pull/67593); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness during heavy filesystem activity. ([#67293](https://github.com/zed-industries/zed/pull/67293); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved memory usage in projects with many files. ([#67572](https://github.com/zed-industries/zed/pull/67572); thanks [ptweezy](https://github.com/ptweezy))\r\n- Improved performance when sorting lines case-insensitively or by length. ([#67570](https://github.com/zed-industries/zed/pull/67570); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n## Bug Fixes\r\n\r\n- Fixed GPU memory leaks when displaying animated GIFs or large images, or when closing image viewer tabs and windows. ([#67659](https://github.com/zed-industries/zed/pull/67659))\r\n- Fixed Zed failing to open a window after a newer version migrated its database. If the database is incompatible, Zed opens with temporary workspace state and prompts you to update. ([#67494](https://github.com/zed-industries/zed/pull/67494); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed programs launched from Zed hanging when they crash on macOS. ([#67378](https://github.com/zed-industries/zed/pull/67378); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed agent terminal permission prompts hiding Allow and Deny for long commands or output. ([#67514](https://github.com/zed-industries/zed/pull/67514); thanks [Chukwuebuka-2003](https://github.com/Chukwuebuka-2003))\r\n- Fixed replace-next and replace-all doing nothing when the editor retained focus during buffer search. Also fixed search commands in the terminal panel targeting the editor and `enter` not selecting the next terminal match in Vim mode. ([#67470](https://github.com/zed-industries/zed/pull/67470); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed Go to Definition jumping to the wrong symbol when a word was selected. ([#67513](https://github.com/zed-industries/zed/pull/67513); thanks [Zhattis4](https://github.com/Zhattis4))\r\n- Fixed Zed opening next to its pinned taskbar icon on Windows instead of grouping under it. ([#67860](https://github.com/zed-industries/zed/pull/67860))\r\n- Fixed certain named pipes in a project stalling agent threads and Git scans. ([#67356](https://github.com/zed-industries/zed/pull/67356))\r\n- Fixed Dev Containers failing to start when a feature option in `devcontainer.json` was an array, number, `null`, or object. ([#64025](https://github.com/zed-industries/zed/pull/64025); thanks [harshaygadekar](https://github.com/harshaygadekar))\r\n- Fixed Dev Containers ignoring `readonly` on bind mounts. Existing containers need to be removed and recreated to pick up the corrected mounts. ([#66071](https://github.com/zed-industries/zed/pull/66071); thanks [masonliiu](https://github.com/masonliiu))\r\n- Fixed Dev Container uploads failing when the remote us",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "Zed-x86_64.exe",
-        "size": 67076272,
-        "sha256": "03292dedf0ab8be2e83d5bac0b19a2f17efef2c6df025ec2b741d0cb166aa473",
-        "official": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.exe",
+        "size": 67214936,
+        "sha256": "d42f86ec6ee91b26a33cceaea2a2ded8c04dd78fa164cc03e1a4ba40c4d3aa51",
+        "official": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.exe",
         "mirrors": []
       }
     ],
@@ -4754,20 +4754,20 @@
     "mirrored": false
   },
   "anki": {
-    "version": "26.09.5",
-    "released": "2026-12-02",
+    "version": "26.11",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/ankitects/anki/releases/tag/26.09.5",
-    "changelog": "## What's Changed\r\n\r\nThis is a security release. Upgrading is strongly recommended if you use shared decks.\r\n\r\nShared decks had the ability to embed links with dangerous URL schemes in popups and Anki failed to show warnings when such links are clicked. ([GHSA-3rcg-pf7w-gcx9](https://github.com/ankitects/anki/security/advisories/GHSA-3rcg-pf7w-gcx9))\r\n\r\nThanks to  Michael Lappas (@lappas-m) for the report.\r\n\r\n**Full Changelog**: https://github.com/ankitects/anki/compare/26.09.4...26.09.5",
+    "release_url": "https://github.com/ankitects/anki/releases/tag/26.11",
+    "changelog": "## What's Changed\r\n\r\n### Notable Changes\r\n\r\n* Fix the \"User interface size\" preference not taking effect since 26.09.3 by @4RH1T3CT0R7 in https://github.com/ankitects/anki/pull/5686\r\n* Fix software rendering not fully taking effect on Windows/macOS since 26.09.3 by @LouisVct in https://github.com/ankitects/anki/pull/5701\r\n* Fix Windows Smart App Control blocking Anki on some systems by @abdnh in https://github.com/ankitects/anki/pull/5854\r\n* Fix existing media filename with different case not used when adding duplicate files by @iamllama in https://github.com/ankitects/anki/pull/5683\r\n* Fix image occlusion toolbar not being scrollable by @andrewwbuilds in https://github.com/ankitects/anki/pull/5803\r\n* Fix broken audio playback on macOS 13/14 by @abdnh in https://github.com/ankitects/anki/pull/5776 and https://github.com/ankitects/anki/pull/5908\r\n* Rename the \"Get Shared\" button to \"Get Decks\" by @Luc-Mcgrady in https://github.com/ankitects/anki/pull/5747\r\n* Significantly improve performance of browser selections by @Expertium @user1823 @Luc-Mcgrady @abdnh ([#5755](https://github.com/ankitects/anki/pull/5755), [#5756](https://github.com/ankitects/anki/pull/5756), [#5768](https://github.com/ankitects/anki/pull/5768), [#5771](https://github.com/ankitects/anki/pull/5771))\r\n* Add the `{{type:ci:}}` template filter for case-insensitive answer checking by @criticalAY in https://github.com/ankitects/anki/pull/5264\r\n* Add a new search syntax for numerical fields and ranges by @JSchoreels in https://github.com/ankitects/anki/pull/4768\r\n* Enable Bahasa Indonesia language support by @ardanngrha in https://github.com/ankitects/anki/pull/5824\r\n\r\n### Other Fixes\r\n\r\n* Fix error rebuilding filtered deck if FSRS is disabled with an FSRS-only sort order by @fernandolins in https://github.com/ankitects/anki/pull/5650\r\n* Fix premature closure of cloze when inside MathJax by @athith-g in https://github.com/ankitects/anki/pull/4612\r\n* Reduce memory usage of full syncs by @mslxl in https://github.com/ankitects/anki/pull/5717\r\n* Do not use default deck when deck override set to invalid deck by @iamllama in https://github.com/ankitects/anki/pull/5544\r\n* Use canonical shared decks URL by @schmidhauser in https://github.com/ankitects/anki/pull/5692\r\n* Fix Qt RHI backend loading error not being handled on Linux by @abdnh in https://github.com/ankitects/anki/pull/5628\r\n* Catch D3D11 initialization errors to detect black screens on some systems by @abdnh in https://github.com/ankitects/anki/pull/5734\r\n* Fix Deck Options screen possibly refreshing before completing save by @Luc-Mcgrady in https://github.com/ankitects/anki/pull/5727\r\n* Update moved link anchors in Deck Options screen by @Luc-Mcgrady in https://github.com/ankitects/anki/pull/5780\r\n* Fix Display Order description in Deck Options screen missing some line breaks by @cesartalen in https://github.com/ankitects/anki/pull/5801\r\n* Show shortcuts in nested context menus by @schmidhauser in https://github.com/ankitects/anki/pull/5698\r\n* Respect DESKTOP_SHORTCUT property in silent Windows installs by @HT-573 in https://github.com/ankitects/anki/pull/5856\r\n* Reword description of editor experiment by @abdnh in https://github.com/ankitects/anki/pull/5806\r\n* Fix checkboxes not being drawn on macOS with Native style by @DroidThug in https://github.com/ankitects/anki/pull/5834\r\n* Set disabled UI elements not using correct color in some screens by @BlueGreenMagick in https://github.com/ankitects/anki/pull/5867\r\n\r\n### Documentation Changes\r\n\r\n* Document the \"Deck, then random notes\" gather order by @domenic in https://github.com/ankitects/anki/pull/5744 and https://github.com/ankitects/anki/pull/5788\r\n* Document the minimum Python version for the pylib/aqt packages as 3.10 by @ZainnQureshii in https://github.com/ankitects/anki/pull/5678\r\n* Clarify macOS file location instructions by @caleblee789 in https://github.com/ankitects/anki/pull/5706\r\n* Replace internal redirects with new docs locations by @Luc-Mcgrady in https://github.com/ankitects/anki/pull/5777 and https://github.com/ankitects/anki/pull/5685\r\n* Remove outdated statement about AnkiDroid translations by @abdnh in https://github.com/ankitects/anki/pull/5790\r\n* Update organization name in project metadata by @HigorMonteiro in https://github.com/ankitects/anki/pull/5925\r\n* Show copyright notice on the About screen by @HigorMonteiro in https://github.com/ankitects/anki/pull/5926\r\n* Update organization name in source file headers by @fernandolins in https://github.com/ankitects/anki/pull/5943\r\n* Update AnkiMobile trademark notice in docs by @fernandolins in https://github.com/ankitects/anki/pull/5951\r\n\r\n### Development Changes\r\n\r\n* Tests: cover storage migration, revlog and filtered-deck ordering by @fernandolins in https://github.com/ankitects/anki/pull/5650\r\n* Tests: cover sync upload + login by @fernandolins in https://github.com/ankitects/anki/pull/5643\r\n* Tests: Improve coverage of deckconfig by @abdnh in https://github.com/ankitects/anki/pull/5668\r\n* CI: Add a workflow to merge release branch to main after stable release by @abdnh in https://github.com/ankitects/anki/pull/5675\r\n* Dev: Expose explicit fsrsEnabled in card stats by @user1823 in https://github.com/ankitects/anki/pull/5660\r\n* Dev: Enable strict_optional for aqt modules needing no changes by @aarianmm in https://github.com/ankitects/anki/pull/5645\r\n* CI: Automate Flathub publishing process by @abdnh in https://github.com/ankitects/anki/pull/5695\r\n* Tests: simulator review orders by @Luc-Mcgrady in https://github.com/ankitects/anki/pull/5736\r\n* Dev: Replace incorrect uv  \"just\" installation instructions by @rirag12345 in https://github.com/ankitects/anki/pull/5754\r\n* CI: Deploy docs on release by @abdnh in https://github.com/ankitects/anki/pull/5792\r\n* Tests: Fix flaky E2E tests and upload screenshots by @abdnh in https://github.com/ankitects/anki/pull/5813\r\n* CI: Update website download links on release by @abdnh in https://github.com/ankitects/anki/",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "anki-26.09.5-win-x64.msi",
-        "size": 201641984,
-        "sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a",
-        "official": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
+        "file": "anki-26.11-win-x64.msi",
+        "size": 202170368,
+        "sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8",
+        "official": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
         "mirrors": []
       }
     ],
@@ -4824,20 +4824,20 @@
     "mirrored": false
   },
   "thunderbird": {
-    "version": "161.0",
-    "released": "2026-11-24",
+    "version": "162.0",
+    "released": "2026-12-08",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird/161.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird/162.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Thunderbird Setup 161.0.exe",
+        "file": "Thunderbird Setup 162.0.exe",
         "size": null,
-        "sha256": "8575ec2d844f68065ce2b0e7f86d0f8c4027610ddd5193b6a7af796d4bb40306",
-        "official": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
+        "sha256": "11fb2870b6709bc25ed8042d05f1eaf66d918cf3cc305bb672d421b7b9e65264",
+        "official": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/win64/en-US/Thunderbird%20Setup%20162.0.exe",
         "mirrors": []
       }
     ],
@@ -4965,20 +4965,20 @@
     "mirrored": false
   },
   "ppsspp": {
-    "version": "1.20.4",
-    "released": "2026-05-16",
+    "version": "2.0",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4",
-    "changelog": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n",
+    "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+    "changelog": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "PPSSPP-v1.20.4-Windows-x64.zip",
-        "size": 20390334,
-        "sha256": "fbc9cd2f5131b159a92424e5c458c35ce43ba603cdded64dfc98e4bd4f17ff93",
-        "official": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-v1.20.4-Windows-x64.zip",
+        "file": "PPSSPP-v2.0-Windows-x64.zip",
+        "size": 20628181,
+        "sha256": "85f948911ba7533d1fa4dc5aa03cdea137a74bb3311e0794979117181fc2dcf8",
+        "official": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-v2.0-Windows-x64.zip",
         "mirrors": []
       }
     ],
@@ -5240,20 +5240,20 @@
     "mirrored": false
   },
   "floorp": {
-    "version": "12.21.4",
-    "released": "2026-12-01",
+    "version": "12.21.5",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.4",
-    "changelog": "Release Note: https://blog.floorp.app/release/12.21.4\n\nThis draft was assembled from an immutable, natively verified release manifest set.\n\n\n## What's Changed\n* feat(notifications): add remote notification infobar system by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3224\n* feat(qa): add comprehensive feature QA skill system (.agents/qa) by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3213\n* release: Floorp 12.21.4 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3227\n* fix(split-view): collapse native tab groups with Split View active by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3239\n* fix(designs): improve dark infobar contrast by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3238\n* Fix macOS runtime fixtures and infobar contrast checks by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3240\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.3...v12.21.4",
+    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.5",
+    "changelog": "Release Note: https://blog.floorp.app/release/12.21.5\n\nThis draft was assembled from an immutable, natively verified release manifest set.\n\n\n## What's Changed\n* Fix horizontal wheel direction when scrolling through tabs by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3229\n* fix(statusbar): preserve placements during window unload by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3215\n* fix(panel-sidebar): stabilize floating resize geometry by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3237\n* fix(panel-sidebar): localize static panel names by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3232\n* fix(panel-sidebar): compact downloads panel zoom (UIUX-10) by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3233\n* fix(tabbar): hide horizontal tab bar before first paint by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3236\n* ci(qa): shadow the 289-case Firefox product cohort by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3220\n* release: prepare Floorp 12.21.5 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3241\n* Remove FDH and legacy QA workflows by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3274\n* docs: consolidate Floorp development guides by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3276\n* fix(windows): preserve custom icon recovery state by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3267\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.4...v12.21.5",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "floorp-windows-x86_64.installer.exe",
-        "size": 118712304,
-        "sha256": "3916228407026eae23afa9afc4637c5e38d025b6fac921f011634151df4e67af",
-        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
+        "size": 121146760,
+        "sha256": "098a4c75f2e834d3cb8bc991f32cc01b0f8ea6bf89d8c99ceee63536133650f7",
+        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-windows-x86_64.installer.exe",
         "mirrors": []
       }
     ],
@@ -5280,20 +5280,20 @@
     "mirrored": false
   },
   "librewolf": {
-    "version": "161.0.1-1",
-    "released": "2026-12-02",
+    "version": "162.0-1",
+    "released": "2026-12-07",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LibreWolf/LibreWolf/161.0.1-1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LibreWolf/LibreWolf/162.0-1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "librewolf-161.0.1-1-windows-x86_64-setup.exe",
+        "file": "librewolf-162.0-1-windows-x86_64-setup.exe",
         "size": null,
-        "sha256": "151d3b357610a583998d2514592dbcc06acfe826aee7f0e49e2cd2afb6dd7260",
-        "official": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-windows-x86_64-setup.exe",
+        "sha256": "575c1c1fef1b6494fe093f7754f1e64d4cedd4bd6d62eee455620132a74b03a8",
+        "official": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-windows-x86_64-setup.exe",
         "mirrors": []
       }
     ],
@@ -5510,20 +5510,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.1.1.13",
-    "released": "2026-12-02",
+    "version": "1.1.3.7",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.1.1.13",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.1.3.7",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.1.1.13_release.exe",
+        "file": "DoubaoIME_Installer_1.1.3.7_release.exe",
         "size": null,
-        "sha256": "5e98855026e8faa1a0a05b3798e2ee662f908df7998e7690d1cfcdb4fcfd1004",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.1.1.13_release.exe",
+        "sha256": "8307995a62d957f4231e0982438e90d371d0874d6b6988fe28bdb20bdb9a909a",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.1.3.7_release.exe",
         "mirrors": []
       }
     ],
@@ -5872,30 +5872,30 @@
     "mirrored": false
   },
   "exclave": {
-    "version": "0.17.80",
-    "released": "2026-12-08",
+    "version": "0.17.81",
+    "released": "2026-12-09",
     "verified": "2026-12-09",
-    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80",
-    "changelog": "- SSH can now enable both public key authentication and password authentication.\r\n- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]\r\n- Breaking change: SSH now refuses to connect to a server without host key configured unless \"skip host key verification\" is enabled.\r\n- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]\r\n  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.\r\n  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.\r\n  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.\r\n  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki \"Experiments\" page for how to do this).\r\n\r\n[^1]: https://words.filippo.io/nsa-advisory/\r\n[^2]: https://github.com/golang/go/issues/82315\r\n[^3]: https://github.com/golang/go/issues/83641",
+    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81",
+    "changelog": "Compared to 0.17.73:\r\n\r\n- SSH can now enable both public key authentication and password authentication.\r\n- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]\r\n- Breaking change: SSH now refuses to connect to a server without host key configured unless \"skip host key verification\" is enabled.\r\n- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]\r\n  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.\r\n  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.\r\n  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.\r\n  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki \"Experiments\" page for how to do this).\r\n\r\n[^1]: https://words.filippo.io/nsa-advisory/\r\n[^2]: https://github.com/golang/go/issues/82315\r\n[^3]: https://github.com/golang/go/issues/83641",
     "downloads": [
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.80-arm64-v8a.apk",
-        "size": 25421288,
-        "sha256": "6e5983a53d635ee73afc880638708a4ca9ca3dff55523a72c0b1364afea6d636",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-arm64-v8a.apk",
+        "file": "Exclave-0.17.81-arm64-v8a.apk",
+        "size": 25421752,
+        "sha256": "29233d136e683dbf7b36f8099df125e0b86636f4ab5edbc2806c25fc4474bda9",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-arm64-v8a.apk",
         "mirrors": []
       },
       {
         "label": "Android · armv7 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.80-armeabi-v7a.apk",
-        "size": 26084962,
-        "sha256": "a1d76f2358d625281918a234e3ed0fde9e48936c9a9a7c616c62d235ca0047a7",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-armeabi-v7a.apk",
+        "file": "Exclave-0.17.81-armeabi-v7a.apk",
+        "size": 26084794,
+        "sha256": "10a77ddaa603482bf75ecdc939cda324d6faa21f508e34afe6bd6cc431a079b8",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-armeabi-v7a.apk",
         "mirrors": []
       }
     ],
