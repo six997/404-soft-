@@ -150,60 +150,60 @@
     "mirrored": false
   },
   "localsend": {
-    "version": "1.19.0",
-    "released": "2026-11-24",
+    "version": "1.19.1",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.0",
-    "changelog": "This release also added the rpm package for the first time (e.g. for Fedora users).\r\nPlease note a breaking change in the CLI API when sending files.\r\n\r\n- feat: make sending checksums opt-in (@Tienisto)\r\n- feat: format timestamps using system date and time settings (@ShlomoCode)\r\n- feat: add keyboard shortcuts to accept or decline incoming transfers (@Tienisto)\r\n- feat: restore hashtag codes for connecting to devices (@Tienisto)\r\n- feat: show an HTTPS badge in the device list tile when encryption is enabled (@Tienisto)\r\n- feat: show inbound/outbound reachability per device to help diagnose firewall issues (@Tienisto)\r\n- feat: add a copy button to the log screens (@ShlomoCode)\r\n- feat: add a Cancel button to the device name dialog (@ShlomoCode)\r\n- feat: group the changelog by release and type, and show what's new after an update (@ShlomoCode)\r\n- feat(cli): send text using --text, including input from stdin (@Tienisto)\r\n- feat(cli)!: replace `--file` with the `send` command for sending files and directories (@otanim)\r\n- feat(cli): add builds for Alpine Linux (@julianxhokaxhiu)\r\n- feat(desktop): add an option to keep the LocalSend window above other windows (@ShlomoCode)\r\n- feat(macos): use native window restoration to keep partially off-screen windows near their saved position (@ShlomoCode)\r\n- feat(linux): support delta updates for the AppImage (@ShlomoCode)\r\n- feat(linux): add x86_64 rpm package to release workflow (@basil)\r\n- feat(linux): add software rendering toggle with automatic fallback after a rendering crash (@Tienisto)\r\n- security: limit simultaneous incoming connections to prevent resource exhaustion (@Tienisto)\r\n- security: prevent senders without a client certificate from impersonating favorite devices while sharing via link (@Tienisto)\r\n- security(cli): sanitize remote text before displaying it in the terminal (@Tienisto)\r\n- perf: reduce memory use during file transfers (@luojiyin1987)\r\n- fix: strip request URLs from HTTP client errors so the PIN is not exposed (@Tienisto)\r\n- fix: prevent a startup crash with legacy Quick Save settings (@ShlomoCode)\r\n- fix: show the real error when a file cannot be read while sending, instead of transferring it as an empty file (@leopalmieri-spec)\r\n- fix: bound inline text previews to prevent large-message freezes (@kneeyard126)\r\n- fix: rank link-local IPv6 channels after IPv4 when choosing an address to dial (@Tienisto)\r\n- fix: limit connection setup for pinned HTTP clients to 5 seconds (@Tienisto)\r\n- fix: let cancellation interrupt reading prepare-upload and upload responses (@Tienisto)\r\n- fix: stop a send session that was cancelled while prepare-upload was answering (@Tienisto)\r\n- fix: avoid directory name collisions when receiving files (@ShlomoCode)\r\n- fix: accept PINs containing special characters (@ShlomoCode)\r\n- fix: release wakelock when a transfer fails (@bunnysayzz)\r\n- fix: normalize filenames to NFC so Korean jamo display correctly on Windows (@GhagSagar23)\r\n- fix: show the actual save location path for receiving files (@ShlomoCode)\r\n- fix: allow scrolling in the edit favorites dialog (@samdelong)\r\n- fix: validate the port when adding or editing a favorite device (@ShlomoCode)\r\n- fix: show an error when web share translations fail to load (@ShlomoCode)\r\n- fix: keep device name unchanged when cancelling the dialog (@ShlomoCode)\r\n- fix: close favorite editor after confirming changes (@ShlomoCode)\r\n- fix: pressing Enter now confirms file renaming (@ShlomoCode)\r\n- fix: avoid adding a trailing dot when renaming files without an extension (@ShlomoCode)\r\n- fix: hide unsupported troubleshooting options (@ShlomoCode)\r\n- fix: apply zero-padding when numbering renamed files (@A-M-D-R-3-W)\r\n- fix: avoid division by zero on the progress page when a file fails in the millisecond the session starts (@Tienisto)\r\n- fix: keep the message input dialog usable with large text and an open keyboard (@ArtemChikolaev)\r\n- fix: preserve the extension case and leading dot when numbering duplicate file names (@lingyicute)\r\n- fix(cli): cancel pending web shortcuts when pressing non-character keys (@ShlomoCode)\r\n- fix(desktop): respect custom error-403.html even when web sharing is disabled (@Tienisto)\r\n- fix(mobile): prevent incomplete cache cleanup (@ShlomoCode)\r\n- fix(android): allow receiving files with the same name after moving them to Trash (@ShlomoCode)\r\n- fix(android): preserve file modification times when saving media to the gallery (@ShlomoCode)\r\n- fix(android): keep file names when saving to a custom folder (@Tienisto)\r\n- fix(android): can't open files with unrecognized extensions (@ShlomoCode)\r\n- fix(android): avoid display flashes when opening or closing the app on some Android TVs (@ShlomoCode)\r\n- fix(android): use the phone's configured name or model when selecting \"Use system name\" in settings (@ShlomoCode)\r\n- fix(android): show an error when loading the installed apps list fails (@ShlomoCode)\r\n- fix(ios): show LocalSend in the share menu on iOS 14 and 15 (@ShlomoCode)\r\n- fix(ios): send shared links as text instead of two TXT files (@ShlomoCode)\r\n- fix(macos): prevent intermittent MissingPluginException during startup (@ShlomoCode)\r\n- fix(macos): file sharing via Share Extension doesn't work in DMG builds (@ShlomoCode, @vdmkotai)\r\n- fix(macos): make Command+W close the window reliably (@ShlomoCode)\r\n- fix(windows): fix LocalSend not opening after installation via WinGet (@ShlomoCode)\r\n- fix(windows): correct the MSIX helper architecture in ARM64 builds (@Tienisto)\r\n- fix(windows): sign the embedded uninstaller as well as the installer (@Tienisto)\r\n- fix(windows): close the running app and remove autostart, the Send to shortcut and firewall rules on uninstall (@Tienisto)\r\n- fix(windows): show the LocalSend icon in the Share Sheet and \"Share with\" menu (@ShlomoCode)\r\n- fix(linux): prevent .deb startup failure when legacy AppIndicator is installed (@Tienisto)\r\n- fix(linux): load bundled Rust library relative to the executable (@ShlomoCode)\r\n- fix(",
+    "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+    "changelog": "Contains crucial bug fixes and QoL changes for Android TV.\r\n\r\n- feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)\r\n- feat(android): draw a focus ring around the focused control on TV (@Tienisto)\r\n- security: verify the saved fingerprint when sending to a favorite device (@Tienisto)\r\n- security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)\r\n- perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)\r\n- fix: show loading indicator while importing a large file selection from \"Send to\" or launch arguments (@zhangkom)\r\n- fix: keep multicast discovery working on old kernels without `SO_REUSEPORT` (@k6G52m4Dz75W)\r\n- fix: remove dead Ko-fi donate button (@Bittu-the-coder)\r\n- fix(cli): remove the file of an upload that did not complete (@imeerkhurram)\r\n- fix(android): navigation fixes for TV (@Tienisto)\r\n- fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)\r\n\r\n[Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)\r\n\r\nWindows binaries are signed according to the [Code signing policy](https://github.com/localsend/localsend/blob/main/CODE_SIGNING.md).\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装程序",
         "platform": "Windows",
         "portable": false,
-        "file": "LocalSend-1.19.0-windows-x86-64.exe",
-        "size": 19907936,
-        "sha256": "0df76352124634c8d998867b813cb5ae96613f4a3b6e52d8d3e497dba63c01e0",
-        "official": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
+        "file": "LocalSend-1.19.1-windows-x86-64.exe",
+        "size": 19942288,
+        "sha256": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a",
+        "official": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 便携 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "LocalSend-1.19.0-windows-x86-64.zip",
-        "size": 26092132,
-        "sha256": "1b131a225e30bb46c7b4ffee23577716b2d0605108aded27899375033ff69abc",
-        "official": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.zip",
+        "file": "LocalSend-1.19.1-windows-x86-64.zip",
+        "size": 26125828,
+        "sha256": "d1053adabb90d8bf957506edb6579be72470fd9fded855b12fa5d06b59994250",
+        "official": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.zip",
         "mirrors": []
       },
       {
         "label": "macOS · 通用",
         "platform": "macOS",
         "portable": false,
-        "file": "LocalSend-1.19.0.dmg",
-        "size": 52878051,
-        "sha256": "5645789cc976298b893267c025f0945d8673baed3bb302a201eb8b96991e43d4",
-        "official": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0.dmg",
+        "file": "LocalSend-1.19.1.dmg",
+        "size": 52946666,
+        "sha256": "92e70bef9a521623de8e2575fe2f2092e72e72fa7c5482b8b4db3ce6a6649b8c",
+        "official": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg",
         "mirrors": []
       },
       {
         "label": "Linux · AppImage",
         "platform": "Linux",
         "portable": true,
-        "file": "LocalSend-1.19.0-linux-x86-64.AppImage",
-        "size": 61752512,
-        "sha256": "e72ce88383a32beec9701583c22e298037f7683f9590cea7b3a281f58c2ec2b3",
-        "official": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.AppImage",
+        "file": "LocalSend-1.19.1-linux-x86-64.AppImage",
+        "size": 61809856,
+        "sha256": "4759ffbe0e6bfe126ff27025b151a803333ed05afe97a9407b5457812a6800ff",
+        "official": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage",
         "mirrors": []
       },
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "LocalSend-1.19.0-android-arm64v8.apk",
-        "size": 46760593,
-        "sha256": "bdc69f794ef493dbcf437f2ba8d959ece1712eff50f3f6274970f11c5bdb1bce",
-        "official": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-arm64v8.apk",
+        "file": "LocalSend-1.19.1-android-arm64v8.apk",
+        "size": 46890169,
+        "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
+        "official": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
         "mirrors": []
       }
     ],
@@ -1303,20 +1303,20 @@
     "source": "winget"
   },
   "doublecmd": {
-    "version": "1.2.11",
-    "released": "2026-11-08",
+    "version": "1.2.12",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/doublecmd/doublecmd/releases/tag/v1.2.11",
-    "changelog": "This the bugfix release addressing known problems in 1.2.10 release.\r\nRead the latest release [changelog](https://github.com/doublecmd/doublecmd/compare/v1.2.10...v1.2.11) for more details about fixed bugs.\r\nSee the [list of changes](https://github.com/doublecmd/doublecmd/wiki/Changes-in-version-1.2.0) for some overview of 1.2 version new features.\r\n\r\n<div align=\"center\">\r\n<table cellpadding=\"10\" cellspacing=\"0\" style=\"width:auto\">\r\n                  <tbody>\r\n                    <tr>\r\n                      <td style=\"text-align: center; vertical-align: middle;\" colspan=\"1\" rowspan=\"6\">\r\n                        <div style=\"text-align: left;\">\r\n                          <span style=\"font-weight: bold;\"><img alt=\" \" src=\"https://doublecmd.sourceforge.io/site/images/windows_logo.png\">\r\n                            MS&nbsp;Windows\r\n                          </span>\r\n                        </div>\r\n                      </td>\r\n                      <td style=\"text-align: center;\" colspan=\"1\" rowspan=\"4\">\r\n                        Installation packages\r\n                      </td>\r\n                      <td style=\"vertical-align: center; text-align: center;\" rowspan=\"2\">\r\n                        32 bit\r\n                      </td>\r\n                      <td>\r\n                        <div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.i386-win32.exe\">doublecmd-1.2.11.i386-win32.exe</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.i386-win32.msi\">doublecmd-1.2.11.i386-win32.msi</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: center; text-align: center;\" rowspan=\"2\">\r\n                        64 bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.exe\">doublecmd-1.2.11.x86_64-win64.exe</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.msi\">doublecmd-1.2.11.x86_64-win64.msi</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"2\" style=\"vertical-align: middle; text-align: center;\">\r\n                        Portable packages </td>\r\n                      <td style=\"vertical-align: middle; text-align: center;\">32\r\n                        bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.i386-win32.zip\">doublecmd-1.2.11.i386-win32.zip</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: middle; text-align: center;\">64\r\n                        bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.zip\">doublecmd-1.2.11.x86_64-win64.zip</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"13\" style=\"vertical-align: middle; text-align: left;\"><span style=\"font-weight: bold;\"><img alt=\" \" src=\"https://doublecmd.sourceforge.io/site/images/linux_logo.png\"> GNU/Linux</span><br>\r\n                        <br>\r\n                        <span style=\"font-weight: bold;\"></span><br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"3\" style=\"vertical-align: middle; text-align: center;\">\r\n                         RPM repositories (Fedora, openSUSE)<br>\r\n                         DEB repositories (Ubuntu, Debian, Mint etc.)<br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"1\" style=\"vertical-align: middle; text-align: center;\">\r\n                        GTK2<br>\r\n                      </td><td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-gtk\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr><td style=\"vertical-align: top; text-align: center;\">Qt5<br></td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-qt\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td></tr>\r\n                    <tr><td style=\"vertical-align: top; text-align: center;\">Qt6<br></td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-qt6\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td></tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"8\" style=\"vertical-align: middle; text-align: center;\">Portable\r\n                        packages\r\n                        (most modern distro)<br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"2\" style=\"vertical-align: middle; text-align: center;\">i386<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/",
+    "release_url": "https://github.com/doublecmd/doublecmd/releases/tag/v1.2.12",
+    "changelog": "This the bugfix release addressing known problems in 1.2.11 release.\r\nRead the latest release [changelog](https://github.com/doublecmd/doublecmd/compare/v1.2.11...v1.2.12) for more details about fixed bugs.\r\nSee the [list of changes](https://github.com/doublecmd/doublecmd/wiki/Changes-in-version-1.2.0) for some overview of 1.2 version new features.\r\n\r\n<div align=\"center\">\r\n<table cellpadding=\"10\" cellspacing=\"0\" style=\"width:auto\">\r\n                  <tbody>\r\n                    <tr>\r\n                      <td style=\"text-align: center; vertical-align: middle;\" colspan=\"1\" rowspan=\"6\">\r\n                        <div style=\"text-align: left;\">\r\n                          <span style=\"font-weight: bold;\"><img alt=\" \" src=\"https://doublecmd.sourceforge.io/site/images/windows_logo.png\">\r\n                            MS&nbsp;Windows\r\n                          </span>\r\n                        </div>\r\n                      </td>\r\n                      <td style=\"text-align: center;\" colspan=\"1\" rowspan=\"4\">\r\n                        Installation packages\r\n                      </td>\r\n                      <td style=\"vertical-align: center; text-align: center;\" rowspan=\"2\">\r\n                        32 bit\r\n                      </td>\r\n                      <td>\r\n                        <div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.exe\">doublecmd-1.2.12.i386-win32.exe</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.msi\">doublecmd-1.2.12.i386-win32.msi</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: center; text-align: center;\" rowspan=\"2\">\r\n                        64 bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.exe\">doublecmd-1.2.12.x86_64-win64.exe</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.msi\">doublecmd-1.2.12.x86_64-win64.msi</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"2\" style=\"vertical-align: middle; text-align: center;\">\r\n                        Portable packages </td>\r\n                      <td style=\"vertical-align: middle; text-align: center;\">32\r\n                        bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.i386-win32.zip\">doublecmd-1.2.12.i386-win32.zip</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td style=\"vertical-align: middle; text-align: center;\">64\r\n                        bit<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.zip\">doublecmd-1.2.12.x86_64-win64.zip</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"13\" style=\"vertical-align: middle; text-align: left;\"><span style=\"font-weight: bold;\"><img alt=\" \" src=\"https://doublecmd.sourceforge.io/site/images/linux_logo.png\"> GNU/Linux</span><br>\r\n                        <br>\r\n                        <span style=\"font-weight: bold;\"></span><br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"3\" style=\"vertical-align: middle; text-align: center;\">\r\n                         RPM repositories (Fedora, openSUSE)<br>\r\n                         DEB repositories (Ubuntu, Debian, Mint etc.)<br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"1\" style=\"vertical-align: middle; text-align: center;\">\r\n                        GTK2<br>\r\n                      </td><td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-gtk\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td>\r\n                    </tr>\r\n                    <tr><td style=\"vertical-align: top; text-align: center;\">Qt5<br></td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-qt\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td></tr>\r\n                    <tr><td style=\"vertical-align: top; text-align: center;\">Qt6<br></td>\r\n                      <td style=\"vertical-align: top;\"><div align=\"left\"><a href=\"https://software.opensuse.org//download.html?project=home%3AAlexx2000&package=doublecmd-qt6\" target=\"_blank\">Install from openSUSE Build Service</a></div>\r\n                      </td></tr>\r\n                    <tr>\r\n                      <td colspan=\"1\" rowspan=\"8\" style=\"vertical-align: middle; text-align: center;\">Portable\r\n                        packages\r\n                        (most modern distro)<br>\r\n                      </td>\r\n                      <td colspan=\"1\" rowspan=\"2\" style=\"vertical-align: middle; text-align: center;\">i386<br>\r\n                      </td>\r\n                      <td style=\"vertical-align: middle;\"><div align=\"left\"><a href=\"https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "doublecmd-1.2.11.x86_64-win64.zip",
-        "size": 16650093,
-        "sha256": "f7bc1867bfff882c82200806c9561f0da1c63a5612425f3d65c141675a4762e5",
-        "official": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.zip",
+        "file": "doublecmd-1.2.12.x86_64-win64.zip",
+        "size": 16647008,
+        "sha256": "7fe970e9d40d24bfe447f2bad9cc314155d1212973ecd5a124e920b01e4c4026",
+        "official": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.zip",
         "mirrors": []
       }
     ],
@@ -1488,20 +1488,20 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "17.2",
-    "released": "2026-11-29",
+    "version": "17.3",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.2",
-    "changelog": "## [17.2] - 2026-11-29\r\n- Improved: Use modern folder pickup dialog\r\n- Improved: Bugs in Apps downloader tool",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.3",
+    "changelog": "## [17.3] - 2026-12-12\r\n- Improved: UI polishing and fixing performance issues\r\n- Fixed: Issue #643 has been addressed",
     "downloads": [
       {
         "label": "Windows · 单文件 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Optimizer-17.2.exe",
-        "size": 2959872,
-        "sha256": "83ebcbb82f719cc9b8ac66eccd33a0f56ca44a59275d9269b1500f52dbf0c924",
-        "official": "https://github.com/hellzerg/optimizer/releases/download/17.2/Optimizer-17.2.exe",
+        "file": "Optimizer-17.3.exe",
+        "size": 2966016,
+        "sha256": "6c296b4d149a85d3b1a6cb143349a9b2d062c1b815ff4f92b9c459fdadf53041",
+        "official": "https://github.com/hellzerg/optimizer/releases/download/17.3/Optimizer-17.3.exe",
         "mirrors": []
       }
     ],
@@ -1528,20 +1528,20 @@
     "mirrored": false
   },
   "bitwarden": {
-    "version": "2026.11.0",
-    "released": "2026-11-19",
+    "version": "2026.11.1",
+    "released": "2026-12-10",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bitwarden/Bitwarden/2026.11.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bitwarden/Bitwarden/2026.11.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "bit-Bitwarden-Portable-2026.11.0.exe",
+        "file": "bit-Bitwarden-Portable-2026.11.1.exe",
         "size": null,
-        "sha256": "33c1e3e348065a68ac8d123b4878248d09b431b75f3034d7246bcd09e8e45dde",
-        "official": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Portable-2026.11.0.exe",
+        "sha256": "06e079a002c1b910951cc4c0b1b3e79bdc5490bc773f13f9e95ed3d5ff2afaf2",
+        "official": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Portable-2026.11.1.exe",
         "mirrors": []
       }
     ],
@@ -2136,20 +2136,20 @@
     "mirrored": false
   },
   "vscode": {
-    "version": "1.149.0",
-    "released": "2026-12-01",
+    "version": "1.149.1",
+    "released": "2026-12-04",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.149.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.149.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 用户安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "VSCodeUserSetup-x64-1.149.0.exe",
+        "file": "VSCodeUserSetup-x64-1.149.1.exe",
         "size": null,
-        "sha256": "1fcc038f6d6828ff944fa41d81b16e576a13515a2bbda865fc36fcb1cce22bca",
-        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCodeUserSetup-x64-1.149.0.exe",
+        "sha256": "b79b0a2c05ec3a32b1eaf6b94a8f0ba993570bf1549a856b36b8eb913f559f0b",
+        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/VSCodeUserSetup-x64-1.149.1.exe",
         "mirrors": []
       }
     ],
@@ -2342,20 +2342,20 @@
     "source": "winget"
   },
   "lazygit": {
-    "version": "0.67.0",
-    "released": "2026-12-02",
+    "version": "0.68.0",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
-    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at v0.67.0 -->\n\n## What's Changed\n### Enhancements 🔥\n* Improve bisecting by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6168\n* Make \"go to bottom\" stop at the beginning of each branch of a stack by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6193\n* When a \"git am\" in progress, let the user continue, skip or abort it by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6196\n* Let the user continue or abort a squash merge by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6197\n* Add \"Copy commit message to clipboard\" to the commit menu by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6209\n* Allow merging into a detached HEAD by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6217\n* Don't lose shell command history and recent repos when running several lazygit instances by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6172\n* Change double-click in the files panel back to toggle staging by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6214\n* Improve moving commits across branch boundaries in a stack of branches by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6180\n* Scroll views sideways with the horizontal mouse wheel by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6253\n* Resize the side panels by dragging them with the mouse by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6221\n* Re-implement auto-updating to make it actually work by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6262\n### Fixes 🔧\n* Don't offer to push or pull branches merged into a local main branch by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6169\n* Avoid conflicts and duplicate lines when moving a patch to an earlier commit by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6167\n* Fix highlighting the current search match by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6182\n* Scroll the commits panel sideways to a search match that was off screen by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6184\n* Fix index.lock retry logic for rebase and cherry-pick commands by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6195\n* Fix index.lock error when committing with editor and there are no staged files by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6202\n* Withhold paste events together with their keys while blocking the UI by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6208\n* Improve pasting commit messages by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6210\n* Show a readable name for a detached HEAD in the status panel by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6218\n* Show the hash and subject of a detached HEAD in the branches panel by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6220\n* Fix the nvim-remote editor preset for nushell 0.117 by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6243\n* Fix filtering by path in subdirectories and linked worktrees by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6255\n* Fix patch builder data races by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6260\n* Remove the padding in front of the current worktree's star by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6264\n* Bump tcell, and switch to stefanhaller's fork by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6265\n* Show as much of a hunk as fits when navigating to it by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6257\n* Fix undo and redo after cherry-picks, reverts, merges, resets and pulls by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6269\n* Ignore .lazygit.yml files in parent directories if git tracks them by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6270\n### Maintenance ⚙️\n* Guard against mistakes when running the release action by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6138\n* Bump golangci-lint to 2.15.0 by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6140\n* Stop uploading test coverage to Codacy by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6141\n* Bump github.com/kr/logfmt to latest main by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6181\n* Add a security policy by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6194\n* Add e2e-race justfile target by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6267\n* Bump github.com/gookit/color from 1.6.1 to 1.6.3 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6145\n* Bump golang.org/x/sys from 0.49.0 to 0.50.0 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6204\n* Bump golang.org/x/sync from 0.24.0 to 0.25.0 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6205\n* Bump github.com/xo/terminfo from 1.2.0 to 1.3.1 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6206\n* Bump github.com/cli/go-gh/v2 from 2.16.2 to 2.17.0 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6159\n* Bump goreleaser/goreleaser-action from 7.2.3 to 7.3.0 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6146\n* Bump peter-evans/create-pull-request from 8.1.1 to 8.1.3 by @dependabot[bot] in https://github.com/jesseduffield/lazygit/pull/6230\n### Docs 📖\n* Add official Fedora package by @wojnilowicz in https://github.com/jesseduffield/lazygit/pull/6226\n### I18n 🌎\n* Update language files by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6271\n### Performance Improvements 📊\n* Improve scroll performance when there is a large number of search results by @stefanhaller in https://github.com/jesseduffie",
+    "release_url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at v0.68.0 -->\r\n\r\n## Highlights of this Release\r\n\r\n### 1. Much better support for large repositories\r\n\r\nThis is a major leap towards working much better with large repositories. Previously, lazygit worked well in small to medium-sized repos, but in really large ones it was basically unusable:\r\n- The awkward 300 commits limit is gone. Previously, lazygit would only load the newest 300 commits, to keep startup fast and memory usage low. But when you navigated to near the end of those 300, or pressed `/` to search, it would load the remaining ones — all of them, all at once. This made everything slow and sluggish from then on, and used tons of memory. Now it loads all commits in the background immediately, without making the initial startup any slower, and without using significant amounts of memory.\r\n- In a branchy history, the commit graph was useless. In a repository with lots of merges (e.g. the linux kernel repo), the graph could easily become hundreds of columns wide, which made it impossible to read any commit subjects, and made the graph generally useless. This is improved by cutting long vertical lines in the graph, similar to how gitk does it. See [here](https://github.com/jesseduffield/lazygit/pull/6311) for an example screenshot.\r\n- If a large repo doesn't have a commit-graph file, lazygit now offers to write one, which greatly speeds up the initial start time. This is only really needed for git versions before 2.54; from then on, git takes care of creating the file automatically.\r\n\r\n### 2. Blame support\r\n\r\nNo, I didn't add a traditional blame view to lazygit (the one where every source line gets annotated with blame information), as I don't find this very useful: in many cases, the last commit that touched a line is not the most interesting one, e.g. because it was just a rename of some symbol. You often want to hop back into history multiple times to find the interesting change, and lazygit allows you to do that for individual lines:\r\n- In a diff, select a `-` line (or a context line) and hit `<enter>`, this takes you to the previous commit that changed that line, and selects the line in its diff. If that wasn't the commit you wanted to see, go up to the corresponding `-` line of that change and press `<enter>` on it to hop further back into history. Use `<alt+left>` and `<alt+right>` to jump back and forward between the places you landed at.\r\n- This is also available via the new `--blame` command-line argument, but that's mostly useful for IDE integration; see the new VS Code extension (below) for an example. It allows you to select a code line in VS Code and jump to the last commit that changed it right from there.\r\n\r\n### 3. Editor integration support\r\n\r\nLazygit includes a few changes that make it possible for editors or IDEs to provide better lazygit integration. An example of such an integration is the new [VS Code extension](https://marketplace.visualstudio.com/items?itemName=stefanhaller.vscode-lazygit): it allows you to show the log of a file, or of a range of lines, right from the editor without having to restart lazygit.\r\n\r\n## The Changes in Detail\r\n\r\n### Features ✨\r\n* Add a line blame feature (\"Show origin of line\" in the diff view) by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6322\r\n* Add a --blame option that shows where a line of a file came from by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6324\r\n* Add --listen and --server for sending --blame and --filter to a running lazygit by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6327\r\n* Add --line-range for showing the history of a range of lines of a file by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6330\r\n### Enhancements 🔥\r\n* Allow more than one prefix for skipping hooks by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6282\r\n* Close the keybindings menu with the key that opens it by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6305\r\n* Add --base-config-file and --override-config-file for editor integrations by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6308\r\n* Use the detailed commit graph automatically in Rex by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6309\r\n* Cut lines of the commit graph that lead to commits far below into arrows by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6311\r\n* Load all commits of the commits panel in the background by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6316\r\n* Load the commits of the sub-commits panel in the background by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6318\r\n* Add keys to go back and forward through the blame jumps by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6323\r\n* Wait for a key before quitting with an error if LAZYGIT_PAUSE_ON_ERROR is set by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6325\r\n* Write the focus state of lazygit's terminal to a file for editor integrations by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6331\r\n* Add a key to show the message of a commit in a popup over its diff by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6332\r\n* Allow turning off update checks with `update.days: 0` by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6333\r\n* Copy items to the clipboard with ctrl+o in the worktrees, stash and remotes panels by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6334\r\n* Copy a range of selected items to the clipboard with ctrl+o by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6335\r\n* Go to a search match that arrives while commits are still loading by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6337\r\n### Fixes 🔧\r\n* Fix the paths in the diff of an untracked file when diff.mnemonicPrefix is set by @stefanhaller in https:",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "lazygit_0.67.0_windows_x86_64.zip",
-        "size": 7787606,
-        "sha256": "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e",
-        "official": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
+        "file": "lazygit_0.68.0_windows_x86_64.zip",
+        "size": 8167824,
+        "sha256": "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8",
+        "official": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
         "mirrors": []
       }
     ],
@@ -3187,30 +3187,30 @@
     "mirrored": false
   },
   "ungoogled-chromium": {
-    "version": "158.0.8127.107-1.1",
-    "released": "2026-12-06",
+    "version": "159.0.8154.58-1.1",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/tag/158.0.8127.107-1.1",
+    "release_url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/tag/159.0.8154.58-1.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "ungoogled-chromium_158.0.8127.107-1.1_windows_x64.zip",
-        "size": 205493442,
-        "sha256": "962185d5444fd0fa852b0d4ccbf1773a55c1797394621c087c85464cfc7b3cb4",
-        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_windows_x64.zip",
+        "file": "ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
+        "size": 207323007,
+        "sha256": "2d0d7967644adf1c96c668bb998fef14ff631c7cfc6ccd9af451a7dd49326d83",
+        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "ungoogled-chromium_158.0.8127.107-1.1_installer_x64.exe",
-        "size": 133044224,
-        "sha256": "797322232508e0493cb2ce000c4b32497c04494f917bf315873097ab94e4aa54",
-        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_installer_x64.exe",
+        "file": "ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
+        "size": 133816832,
+        "sha256": "8429cd7d1dd5ea17125740231d7fe2f1cab537e30db237e4a96e492a9b2a3949",
+        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
         "mirrors": []
       }
     ],
@@ -4239,20 +4239,20 @@
     "mirrored": false
   },
   "fancontrol": {
-    "version": "288",
-    "released": "2026-12-07",
+    "version": "289",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V288",
-    "changelog": "* Remove dedicated speed section, speeds are now only available as paired sensors.\r\n* Improve graph editing dialog. Precision (ctrl) or axis-lock (shift) point editing in the graph.\r\n* Hide a whole section properly when all cards are hidden in that section.",
+    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V289",
+    "changelog": "* Fix .NET 4.8 service startup caused by mismatched dependencies.\r\n* Add explicit state for paired fan sensors: None, Default, Custom\r\n* Default sensor is now highlighted in manual pairing dialog.\r\n* Fixed some UI spacing bugs.",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "FanControl_288_net_10_0_Installer.exe",
-        "size": 22674616,
-        "sha256": "47c56a82ae57fcfa99c3f6847755e69e00902912071a4996cd98b0731a34174c",
-        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V288/FanControl_288_net_10_0_Installer.exe",
+        "file": "FanControl_289_net_10_0_Installer.exe",
+        "size": 22703224,
+        "sha256": "0ce682631de20d5f8c467d68b3d30bd1a1ecf7800fec8d4832b301f42cd00cc8",
+        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V289/FanControl_289_net_10_0_Installer.exe",
         "mirrors": []
       }
     ],
@@ -5722,20 +5722,20 @@
     "mirrored": false
   },
   "keepassdx": {
-    "version": "4.6.0",
-    "released": "2026-12-06",
+    "version": "4.6.1",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.0",
-    "changelog": " * Add PRF with prfAlreadyHashed for cross devices Passkeys #2815 #2816 (@hermannsorgel)\r\n * Add checks for application signatures and entries in the credential manager workflow (@xcyraxx)\r\n * Add visual feedback on the presence of signatures for applications and entries\r\n * Fix templates without index #2779 #2817 (@abdul-karim-mia)\r\n * Fix line breaks in multiline #2826 #2828 (@abdul-karim-mia) \r\n\r\nBuild Free\r\nMD5 : 7c1dedaabe06c8b1c32936146d594be7\r\nSHA1 : f6f8d3693d95a6c433fe99d619d1b51d675570de\r\nSHA256 : 0fb6f7cdfbda68563e7ee252a292b330e9b911383d8d34331c060d2a24cc2157\r\nCRC32 : db885ef8\r\n\r\nBuild Libre\r\nMD5 : 3165800ab4927927469441abed263744\r\nSHA1 : 966466c8a82c66672d4d3aaf0c9514ab0ae02723\r\nSHA256 : 6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef\r\nCRC32 : 645a1be2",
+    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.1",
+    "changelog": " * Improve Passkey signature if the applicationId is a browser #2659\r\n * Remove unlocking by param #2840\r\n * Add AES-GCM to replace AES-CCM algorithm for device unlock #2486\r\n * Update Bouncy Castle to 1.87 #2830 #2844 (@JonMusker @Dio77799)\r\n * Fix broadcast receivers (@xcyraxx)\r\n * Fix debug autofill log #2487 (@grenudi)\r\n * Fix error when low memory merge #2846\r\n * Fix keyfile error #2839\r\n * Fix the frozen screen #2851 \r\n\r\nBuild Free\r\nMD5 : 467bbe02a13d345291b3c3df6cbdfc40\r\nSHA1 : f3e2f8bca5272c7fa59f7f2afb18e9323130f4f8\r\nSHA256 : 893a58277e4c1ac24b0d81bf56726d1b0dde1a439f4ccc2aa0ff240a70912d53\r\nCRC32 : 32a5ec90\r\n\r\nBuild Libre\r\nMD5 : a5e886cef456da0fe09481436205b3a4\r\nSHA1 : 66e79d422ceb6fe9b78d6e8c65464641a276f9fd\r\nSHA256 : 13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b\r\nCRC32 : 6fb8c80e",
     "downloads": [
       {
         "label": "Android · Libre 版 APK",
         "platform": "Android",
         "portable": false,
-        "file": "KeePassDX-4.6.0-libre.apk",
-        "size": 16919790,
-        "sha256": "6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
-        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.0/KeePassDX-4.6.0-libre.apk",
+        "file": "KeePassDX-4.6.1-libre.apk",
+        "size": 16359071,
+        "sha256": "13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
+        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.1/KeePassDX-4.6.1-libre.apk",
         "mirrors": []
       }
     ],
@@ -5902,30 +5902,30 @@
     "mirrored": false
   },
   "clash-meta-android": {
-    "version": "2.11.37",
-    "released": "2026-11-11",
+    "version": "2.11.38",
+    "released": "2026-12-12",
     "verified": "2026-12-12",
-    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37",
-    "changelog": "## What's Changed\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/856\n\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.36...v2.11.37",
+    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
+    "changelog": "## What's Changed\n* Fix VPN hotspot routing with private-network bypass enabled. by @Raspberry-Monster in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/863\n\n## New Contributors\n* @Raspberry-Monster made their first contribution in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.37...v2.11.38",
     "downloads": [
       {
         "label": "Android · 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.37-meta-universal-release.apk",
-        "size": 122896343,
-        "sha256": "2c76a5c88a150294f1dfcb79b2b54ce3c79c75a705b055087571c47a6907f76a",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-universal-release.apk",
+        "file": "cmfa-2.11.38-meta-universal-release.apk",
+        "size": 123124556,
+        "sha256": "197b331c0b15288e6cfc7515ed83c24863ff3b094e69a2c5942ef67016547a11",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk",
         "mirrors": []
       },
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.37-meta-arm64-v8a-release.apk",
-        "size": 47672833,
-        "sha256": "84be4f17a166a966828f1674a5e9a063211e855c6d066d660c72fc7489b053a4",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-arm64-v8a-release.apk",
+        "file": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
+        "size": 47842472,
+        "sha256": "8bb175599698c65590a16f58a0398e9ceef7c356a9cc6ba6b75edca007ea72ca",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk",
         "mirrors": []
       }
     ],
