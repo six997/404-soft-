@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.1.52",
-    "released": "2026-12-08",
+    "version": "4.2.1.53",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.52",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.53",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.1.exe",
         "size": null,
-        "sha256": "c4828ffdbd8451325689e9fedc33f62d8a1294aa0e4839088c77575a04968080",
+        "sha256": "706db5d95d2aed6d61b0c8256c46f808650d55cef74ee718290af42d5bac33df",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
         "mirrors": []
       }
@@ -746,10 +746,10 @@
     "source": "winget"
   },
   "chrome": {
-    "version": "157.0.8103.79",
-    "released": "2026-11-11",
+    "version": "159.0.8154.59",
+    "released": "2026-12-08",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/157.0.8103.79",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.59",
     "changelog": "",
     "downloads": [
       {
@@ -758,7 +758,7 @@
         "portable": false,
         "file": "googlechromestandaloneenterprise64.msi",
         "size": null,
-        "sha256": "385a8817ec8513536e57e7177acf226104e7f13910d83ea1bbfe39c3d9ac2d03",
+        "sha256": "c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a",
         "official": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "mirrors": []
       }
@@ -850,30 +850,30 @@
     "mirrored": false
   },
   "motrix": {
-    "version": "2.5.2",
-    "released": "2026-12-02",
+    "version": "2.6.0",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.5.2",
-    "changelog": "# Motrix 2.5.2\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/main/docs/release-notes/2.5.2.zh-CN.md)\n\n## Changes since 2.5.1\n\n- **Windows engine probes (#2595):** Retry transient aria2 launch failures with bounded backoff. Preserve Windows loader status codes in notifications and diagnostic reports so persistent startup failures are easier to identify.\n- **DNS refresh after network changes (#2595):** Refresh the running aria2 engine’s stale DNS entries before adding, resuming or retrying downloads when interfaces, resolvers or the route change, including TUN interfaces. The heartbeat also checks for changes. The effective resolver choice and certificate verification remain intact.\n- **Video tool setup (#2594):** Check whether yt-dlp is ready before showing a video preview. New Task offers setup instructions and an Open settings action when the tool is missing or disabled; a failed tool check can be retried from the form.\n- **Media preferences (#2594):** Open settings scrolls to and focuses Media tools. Quality/subtitle selection, its optional 60-second timeout, and the default format are grouped under yt-dlp Advanced options on Desktop and Server. Existing saved preferences are retained; all 26 locales and both guides are updated.\n\nThe bundled engine remains aria2 1.37.0-motrix.27. Dependency versions are unchanged from 2.5.1, including vscode-jsonrpc 9.0.3 and the minimatch 11.0.8 security fixes.\n\n## Media setup\n\nThe yt-dlp extractor is opt-in and requires a working yt-dlp installation. Server users install it on the server or in its container. The macOS in-app installer requires CPython 3.11 or later; full YouTube support also needs a supported JavaScript runtime such as Deno. FFmpeg is needed to merge separate tracks. See the [media download guide](https://github.com/agalwood/Motrix/blob/v2.5.2/docs/ytdlp-media-downloads.md) for supported installers, setup and privacy boundaries.\n\n## Upgrade compatibility\n\n**Back up your profile and download files before upgrading.** The bundled engine\nuses SQLite **schema 6**. When upgrading an older engine database, retain its\ncomplete pre-upgrade backup; older engines cannot open schema 6. Stop all engines\nbefore restoring a verified backup to a separate path for a downgrade. Do not\nreset or delete the upgraded database as a substitute for recovery.\n\nUsers migrating from Motrix v1 should follow the\n[migration guide](https://github.com/agalwood/Motrix/blob/v2.5.2/docs/legacy-migration.md)\nand retain the original profile and engine database backups.\n\n## Downloads and updates\n\nDesktop packages support macOS 13 or later, Windows 10 or later, and Linux, with\nnative x64 and ARM64 builds. No 32-bit desktop packages are provided. Official\nmacOS packages require signing and notarization. Windows NSIS installers and ZIP\narchives are unsigned and may trigger SmartScreen; use official Release downloads.\n\nStable publication updates both `latest*.yml` and `beta*.yml` feeds to 2.5.2.\nFlatpak bundles and Native Host companions remain separate downloads. Snap\navailability requires verified Store publication to edge and promotion of the\nsame amd64/arm64 revisions through candidate to stable.\n\nServer images use `docker.io/motrixapp/motrix-server:2.5.2` and\n`ghcr.io/agalwood/motrix-server:2.5.2`. After public multi-platform runtime\nverification, `2.5`, `2`, `stable`, and `latest` advance to the same verified digest.\nSee the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.5.2/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.5.1...v2.5.2)\n\n\n## What's Changed\n* fix(media): check video tools before showing download previews by @agalwood in https://github.com/agalwood/Motrix/pull/2594\n* fix(engine): improve Windows probe recovery and refresh stale aria2 DNS by @agalwood in https://github.com/agalwood/Motrix/pull/2595\n* chore(release): prepare 2.5.2 by @agalwood in https://github.com/agalwood/Motrix/pull/2596\n\n\n**Full Changelog**: https://github.com/agalwood/Motrix/compare/v2.5.1...v2.5.2",
+    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.6.0",
+    "changelog": "# Motrix 2.6.0\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/main/docs/release-notes/2.6.0.zh-CN.md)\n\n## Changes since 2.5.2\n\n- **Completed files:** Desktop marks completed downloads whose original output path no longer exists, while keeping their task records. Restoring the path restores the completed status. Permission errors are not treated as proof that a file is missing.\n- **Magnet batches:** Desktop presents one file picker at a time and preserves selections while other magnets resolve. Desktop and Server can download all files from the magnets in one submission without changing the global preference.\n- **Torrent metadata:** Accept valid hybrid magnet metadata without top-level piece layers while retaining its original hashes. Full torrent files still receive strict validation; v2-only magnet metadata remains unsupported.\n- **Engine startup:** Bundle aria2 1.37.0-motrix.28, which defers ordinary unowned checkpoint path checks until after RPC can become available. The client adapts its startup deadline to the session workload and previous connection duration, with a five-minute upper bound, and cancels stale attempts on restart or shutdown.\n- **Legacy imports:** HTTP and BT tasks now publish and persist their resumed state immediately after reactivation, so an immediate Pause reaches the engine. Rejected resumes keep the task paused.\n- **NAS and download limits:** Clean up failed HTTP/FTP partial payloads without removing unrelated files at their intended final paths. Apply the latest saved concurrency limit before declaring the engine ready, and retry unacknowledged setting changes.\n- **Windows and media:** Use the native Windows tray context menu and the system tar for engine extraction. Recognize complete Twitter progressive HTTP MP4 variants when yt-dlp omits codec metadata.\n- **Plugins and languages:** Give unavailable plugin operations clearer explanations, a Media tools shortcut when FFmpeg is required, and a retry action for descriptor-loading failures. Add Swedish across Desktop, Server and the operator CLI, bringing the catalog to 27 languages.\n- **Dependencies:** Update Electron to 45.7.0, React Flow to 13.1.0, pnpm to 12.29.0, and compatible networking, forms, localization and test dependencies. Include Fastify 5.12.9, Undici 8.14.1, ws 8.23.2 and minimatch 11.0.13 fixes. vscode-jsonrpc remains 9.0.3.\n\n## Media setup\n\nThe yt-dlp extractor is opt-in and requires a working yt-dlp installation. Server users install it on the server or in its container. The macOS in-app installer requires CPython 3.11 or later; full YouTube support also needs a supported JavaScript runtime such as Deno. FFmpeg is needed to merge separate tracks. See the [media download guide](https://github.com/agalwood/Motrix/blob/v2.6.0/docs/ytdlp-media-downloads.md) for supported installers, setup and privacy boundaries.\n\n## Upgrade compatibility\n\n**Back up your profile and download files before upgrading.** The bundled engine\nuses SQLite **schema 6**. When upgrading an older engine database, retain its\ncomplete pre-upgrade backup; older engines cannot open schema 6. Stop all engines\nbefore restoring a verified backup to a separate path for a downgrade. Do not\nreset or delete the upgraded database as a substitute for recovery.\n\nUsers migrating from Motrix v1 should follow the\n[migration guide](https://github.com/agalwood/Motrix/blob/v2.6.0/docs/legacy-migration.md)\nand retain the original profile and engine database backups.\n\n## Downloads and updates\n\nDesktop packages support macOS 13 or later, Windows 10 or later, and Linux, with\nnative x64 and ARM64 builds. No 32-bit desktop packages are provided. Official\nmacOS packages require signing and notarization. Windows NSIS installers and ZIP\narchives are unsigned and may trigger SmartScreen; use official Release downloads.\n\nStable publication updates both `latest*.yml` and `beta*.yml` feeds to 2.6.0.\nFlatpak bundles and Native Host companions remain separate downloads. Snap\navailability requires verified Store publication to edge and promotion of the\nsame amd64/arm64 revisions through candidate to stable.\n\nServer images use `docker.io/motrixapp/motrix-server:2.6.0` and\n`ghcr.io/agalwood/motrix-server:2.6.0`. After public multi-platform runtime\nverification, `2.6`, `2`, `stable`, and `latest` advance to the same verified digest.\nSee the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.6.0/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.5.2...v2.6.0)\n\n\n## What's Changed\n* fix(release): recover nas publication with an exact source run by @agalwood in https://github.com/agalwood/Motrix/pull/2597\n* fix(downloads): preserve file selections for magnet batches by @agalwood in https://github.com/agalwood/Motrix/pull/2605\n* refactor: remove dead code, prune unused i18n keys, and deduplicate renderer/shared by @agalwood in https://github.com/agalwood/Motrix/pull/2611\n* refactor(core): unify shared electron and server host layers by @agalwood in https://github.com/agalwood/Motrix/pull/2613\n* feat(i18n): add the sv locale by @NickWick13 in https://github.com/agalwood/Motrix/pull/2602\n* chore(i18n): prune unused sv locale keys and pr screenshot by @agalwood in https://github.com/agalwood/Motrix/pull/2615\n* fix(plugins): improve unavailable operation notices and retry by @agalwood in https://github.com/agalwood/Motrix/pull/2619\n* fix(media): accept twitter http mp4 formats without codec metadata by @agalwood in https://github.com/agalwood/Motrix/pull/2620\n* fix(tray): bind native context menu on windows by @agalwood in https://github.com/agalwood/Motrix/pull/2623\n* fix(torrent): accept hybrid magnet metadata without piece layers by @agalwood in https://github.com/agalwood/Motrix/pull/2621\n* fix(scripts): prefer windows system tar in fetch-engine by @agalwood in https://github.com/agalwood/Motrix/pull/2622\n* feat(downloads): mark completed downloads with missing files by @tuopu-weidu in https://github.com/ag",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Motrix-2.5.2-x64.zip",
-        "size": 141264671,
-        "sha256": "489ed213ed447064e579f7ea2ae62b21437a336fc22c6ad924028c55befd707f",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-2.5.2-x64.zip",
+        "file": "Motrix-2.6.0-x64.zip",
+        "size": 141350588,
+        "sha256": "6b23f195ea97d69ce70dbbbbfe12b8cdbd5202c9e749f8e611959deb00d5a738",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix-2.6.0-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Motrix-Setup-2.5.2-arm64.exe",
-        "size": 127453659,
-        "sha256": "9113a783f360066fbce0182f9d2ad367d46948dbc4e0c2d07e115ac578bb675b",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-Setup-2.5.2-arm64.exe",
+        "file": "Motrix-Setup-2.6.0-arm64.exe",
+        "size": 127454281,
+        "sha256": "103bce8b824d687949494efcc421453d8d778aac9f5d2d2ba8f0a51c6ba0b8a5",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix-Setup-2.6.0-arm64.exe",
         "mirrors": []
       }
     ],
@@ -1488,11 +1488,11 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "17.4",
-    "released": "2026-12-13",
+    "version": "17.5",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.4",
-    "changelog": "## [17.4] - 2026-12-13\r\n- Fixed: TLS incompatibility now is skipped (Issue #644)",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.5",
+    "changelog": "## [17.5] - 2026-12-14\r\n- Fixed: Minor issue with the updater\r\n- Improved: Performance upgrades",
     "downloads": [],
     "mirrored": false
   },
@@ -1672,20 +1672,20 @@
     "mirrored": false
   },
   "foobar2000": {
-    "version": "2.26.3",
-    "released": "2026-11-16",
+    "version": "2.26.4",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.3",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.4",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "foobar2000-x64_v2.26.3.exe",
+        "file": "foobar2000-x64_v2.26.4.exe",
         "size": null,
-        "sha256": "b8a92891013d3af81ee7b51393e85e963dc099e7e4958f8cf392bfa252425183",
-        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.3.exe",
+        "sha256": "e6f18b9e6545c9737f1437856d2d5cd9d5dad09ab00eb281ff519ead83b83aa6",
+        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.4.exe",
         "mirrors": []
       }
     ],
@@ -2986,20 +2986,20 @@
     "mirrored": false
   },
   "xpipe": {
-    "version": "25.0",
-    "released": "2026-12-13",
+    "version": "25.2",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.0",
-    "changelog": "XPipe 25 marks a major step forward for XPipe. While the previous update v24 was a bit rough with all the migrations and other breaking changes (which were very necessary going forward), XPipe 25 sees a lot of the existing features and some new features come together to create an improved experience. Together with a lot of performance improvements, style improvements, and bug fixes, the vision of XPipe is coming together here.\n\n(At least once the initial release bugs are fixed. If you prefer a more stable experience, give it some days to settle down. Also make sure to report any issues you find)\n\n## Agent integration\n\nXPipe shipped with an MCP server feature for over a year now. This feature has seen a lot of use, but getting it to work properly required manual configuration and some experience with MCP.\n\nIf you are using an AI agent, XPipe 25 now comes with a full integration for all common AI agent harnesses in the terminal, which includes: Claude Code, Codex CLI, GitHub Copilot CLI, Grok CLI, Hermes, Junie, OpenCode, and Qwen Code. It works out of the box and allows you to open terminal agent sessions to your remote system with the click of a button. The session is preconfigured so that the agent understands it is working exclusively on the remote system. The session is also isolated to a certain system, meaning that the agent can't just connect to any other systems or do something else that is not approved.\n\nThe main focus here is to provide an integration that aligns with XPipe's workflow and security principles. The integration is flexible, meaning that it can connect to your agent wherever it runs: Either on your local machine (not really recommended), or better a sandboxed environment or server, which has the only purpose of running your installed agent. XPipe will then connect your agent sandbox to your remote system that you want to open a session to. Every part is isolated from each other, so the agent can't access any important information like connection credentials, it has only access to a shell to the remote system.\n\n![](https://xpipe.io/assets/images/BlogPage/agents-terminal.png)\n\nYou can switch between the normal mode and agent mode with a new button:\n\n![](https://xpipe.io/assets/images/BlogPage/agent-mode.png)\n\nWhile in agent mode, all regular actions are replaced with agent-equivalent actions. Opening a terminal now opens an agent session terminal tab, a show logs action for a container opens an agent session with streaming access to the logs for analysis, opening a serial console will open an agent session where the agent can directly read/write into the raw serial session.\n\nCombined with the new identity modes, you can automatically log in as different users while in agent mode to only allow the agent restricted access for example.\n\nIn addition to all those actions, there is also support for multi-agent sessions where the agent gets access to many systems at the same time via batch mode. The agent can then perform actions across different systems at the same time, e.g. to coordinate fixing networking issues between multiple systems or upgrading them:\n\n![](https://xpipe.io/assets/images/BlogPage/agents-multi.png)\n\nYou can enable the agent integration by selecting your agent in the settings menu, that is all it takes to work:\n\n![](https://xpipe.io/assets/images/BlogPage/agents.png)\n\nThe MCP server also received several upgrades, improved background command support, raw tty support for embedded devices / serial terminals with a proper shell, fully functional command cancel handling, additional tools, and more.\n\nYou can still use the MCP features with your own custom MCP client as before if you like.\n\nIf you want to allow the agent usage, but only for select systems, you can disable this feature for certain categories as a whole:\n\n![](https://xpipe.io/assets/images/BlogPage/agent-disable.png)\n\n## Wireguard integration\n\nThere is now support for managing your local wireguard interfaces from within XPipe. You can add your interfaces by their config files and edit the config file of existing ones. The configured peers of each interface are then automatically listed:\n\n![](https://xpipe.io/assets/images/BlogPage/wireguard.png)\n\nFor Windows, the integration comes with special automatic admin elevation support as managing those tunnel services require admin permissions. On Linux and macOS, you will be prompted for sudo access when managing the tunnels.\n\nWireguard interfaces can also be used as a gateway for other connections, meaning that XPipe will automatically bring up the interface when a connection requires it:\n\n![](https://xpipe.io/assets/images/BlogPage/wireguard-gateway.png)\n\n## Bitwarden improvements\n\nThe Bitwarden integration has seen a lot of improvements, mainly because the Bitwarden CLI is very bad and requires a lot of workarounds. There are several new settings:\n\n![](https://xpipe.io/assets/images/BlogPage/bw-config.png)\n\nWith offline mode, you can keep using the locally synced Bitwarden credentials without it complaining about connection errors.\n\nThe cache vault items option loads all vault items once and keeps them in memory, so that retrieving credentials does not have to run the slow Bitwarden CLI every time. Changes made outside of XPipe are only picked up after a sync or restart. If you are very unhappy with the bw query speeds, you might give this option a try.\n\nThe config file setting allows you to change to a different config file in case you use multiple different accounts.\n\nFurthermore, unlocking an XPipe vault with multiple vault roles is now faster, as the role secrets are now retrieved in parallel.\n\n## Multiple password managers\n\nYou can now configure multiple password managers to be used in parallel if needed. You will have to assign each one a unique ID and prefix your password manager keys with the IDs to route the requests to the correct password manager. Once you have done that, everything will just work as normal.\n\n![](https://xpipe.io/assets/i",
+    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.2",
+    "changelog": "- Multi identities and mode identities no longer inherit the access restrictions of their contained identities, as this could lock out every other user from them in shared vaults. This will be handled properly in a follow-up update\n- Fix git vault initialization failing or using a parent repository when the .git directory was broken, e.g. after a crash\n- Fix git vault initialization failing when a previous git operation left a config lock behind\n- Fix Tailscale connections failing when logged out instead of showing the login dialog\n- Fix MCP file transfers hiding the actual read error when a file could not be read completely\n- Fix refreshing an entry failing when it was removed during the refresh\n- Fix possible errors in the file browser when tabs were opened or closed in the background\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "xpipe-portable-windows-x86_64.zip",
-        "size": 173024870,
-        "sha256": "e76c061614b78de1709f9ea0345eba4935f92dc5c51a6b034f7557286132d637",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.0/xpipe-portable-windows-x86_64.zip",
+        "size": 173042878,
+        "sha256": "2b7acbe0461cd226985b3718a870bc309057a59c3ec59fbf80ddc863908f9da6",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.2/xpipe-portable-windows-x86_64.zip",
         "mirrors": []
       },
       {
@@ -3007,9 +3007,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "xpipe-installer-windows-arm64.msi",
-        "size": 128499712,
-        "sha256": "517f2a69c9e8f5df25894d85896370c559c244e43e19aeaf601d50db3fe951ae",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.0/xpipe-installer-windows-arm64.msi",
+        "size": 128593920,
+        "sha256": "260754fa296a0bed859e993d0398dd83c7d5dedeb64b33541d3f8b8bb544f321",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.2/xpipe-installer-windows-arm64.msi",
         "mirrors": []
       }
     ],
@@ -3036,20 +3036,20 @@
     "mirrored": false
   },
   "fzf": {
-    "version": "0.75.0",
-    "released": "2026-11-07",
+    "version": "0.76.0",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
-    "changelog": "- Added `{change,transform,bg-transform}-info-command` actions (#4951) (@casperdcl)\n  ```sh\n  seq 100 | fzf --info-command 'echo \"mode: A | $FZF_INFO\"' \\\n                --bind 'ctrl-a:change-info-command:echo \"mode: A | $FZF_INFO\"' \\\n                --bind 'ctrl-b:change-info-command:echo \"mode: B | $FZF_INFO\"'\n  ```\n- `transform-nth` and `transform-with-nth` (and their `bg-` variants) no longer split the output at `|`\n    - Only `change-nth` and `change-with-nth` rotate through `|`-separated values\n    - Fixed the bound command being replaced with the output. e.g. With `transform-nth(echo '1|2')`, the next key press ran `2|1` as a shell command.\n    - A `--with-nth` template in the output can now contain `|`. e.g. `{2}|{1}` was cut to `{2}`.\n- `change-nth` and `transform-nth` now handle empty and invalid values the same way as `change-with-nth` and `transform-with-nth`\n    - An empty value restores the default `--nth`. Previously, `change-nth()` and an empty `transform-nth` output searched all fields. Use `change-nth(..)` for that.\n    - A non-empty invalid value is ignored. Previously, it restored the default `--nth`.\n- `change-nth` and `change-with-nth` now apply the value after the current one in the `|`-separated list\n    - A value equal to the current one is skipped, e.g. the first value when it is the initial `--nth`\n    - Invalid values in the list are skipped\n    - The rotation follows the current value even when another binding changed it, or when the action is printed by `transform` (unless the list contains the same value more than once)\n    - You can list the values in their natural order, starting with the initial one\n      ```sh\n      # Previously, you would have to write:\n      ls -al | fzf --with-nth .. --bind 'space:change-with-nth:1|2|..'\n\n      # Now you can write:\n      ls -al | fzf --with-nth .. --bind 'space:change-with-nth:..|1|2'\n      ```\n- Fixed `--no-sort` being ignored in filter mode with `--sync`, `--tac`, or `--bench` (#4940) (@NavpreetSSidhu)\n- Fixed `--walker=follow` skipping a symlink in one `--walker-root` when its target is an ancestor of another root (#4944) (@mabunemeh)\n- Fixed data races in the preview and the search result cache (#4947)\n- Fixed O(n^2) action parsing in `--listen`. A single ~1 MB request could block the server for ~30 s (@zachariah-mithani, AploSec)\n- Windows\n    - Fixed `--with-shell` on Windows not detecting cmd, PowerShell, and pwsh, which made fzf quote commands and entries for a POSIX shell (#4936) (@vimkim)\n        - e.g. With `--with-shell \"cmd.exe /d /c\"`, `--preview '\"C:\\Program Files\\nu\\bin\\nu.exe\" --version'` failed\n    - Added `.msi` installers for amd64 and arm64, also offered through winget (#4943) (@meop)\n        - The portable package runs fzf through a symlink in the WinGet Links folder, which an administrator's SSH session refuses to follow\n        - The MSI installs `fzf.exe` under Program Files and adds it to the system PATH\n        - `winget upgrade` keeps an existing portable install. To switch to the MSI, run `winget uninstall junegunn.fzf` and `winget install junegunn.fzf`.\n- Vim plugin\n    - Fixed garbage text on screen in Neovim with `set title` when the fzf command contains ANSI escape sequences (#4941)\n- nushell\n    - The completion integration now requires nushell 0.116.1 or above, where an interactive completer can take the terminal through the `@interactive` attribute (#4934) (@sim590)\n\n",
+    "release_url": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
+    "changelog": "## Demo\r\n\r\n<img width=\"1240\" height=\"600\" alt=\"toggle-zoom\" src=\"https://github.com/user-attachments/assets/84f2c521-a27a-441e-ac99-e715e4559883\" />\r\n\r\n---\r\n\r\n- Added `toggle-zoom` action to switch between the `--height` area and full screen (#4983)\r\n    - Bound to `alt-z` by default\r\n    - Uses the alternate screen, so the content of the original screen is not changed\r\n    - In a floating pane (`--popup` on tmux 3.7 or above, or on Zellij), zooms the pane to the whole window\r\n    - Does nothing in other cases\r\n- Added `--spinner=CHARS` to change the spinner animation and `--no-spinner` to hide it (#4977)\r\n    ```sh\r\n    # Moon phase spinner\r\n    fzf --bind 'start:reload:sleep 10' --spinner 🌑🌒🌓🌔🌕🌖🌗🌘\r\n\r\n    # Hide the spinner but keep its space\r\n    fzf --bind 'start:reload:sleep 10' --spinner ' '\r\n\r\n    # Hide the spinner and use its space for the info\r\n    fzf --bind 'start:reload:sleep 10' --no-spinner\r\n    ```\r\n- A query term with a precomposed character, such as `ü` or a Hangul syllable, now also matches its decomposed form (NFD), and the other way around (#3212)\r\n    - Candidates that mix both forms within the matched text may not match\r\n    - Ranking between NFC and NFD candidates may not be equal\r\n    - `--literal` disables it\r\n- Fixed `--info inline-right:PREFIX` leaving part of the previous output when the info gets shorter (#4953)\r\n- Fixed a one-line picker overwriting the line above it, e.g. `--height=~50%` with inline info and empty input (#4958) (@nhooyr)\r\n- [vim] Fixed the popup window being cropped on Windows when the first redraw after starting the terminal is delayed (#4957) (@FanXiangTM)\r\n- Fixed a character under the cursor being erased on Terminal.app when fzf starts (#4963) (@nhooyr)\r\n- [bash] Fixed CTRL-R showing the oldest history entry with an extra empty line and not removing it as a duplicate (#4962) (@GladTechInfo)\r\n- Fixed Kitty image preview showing nothing in a tmux popup when the image command is wrapped for tmux (#4972) (@jipeng6036-del)\r\n- Fixed mouse clicks selecting the wrong item in `--height` mode after a terminal resize, and mouse input being disabled after CTRL-Z (#4956)\r\n- Fixed input sometimes being echoed by the terminal instead of being read by fzf after resuming from CTRL-Z\r\n- Fixed a key sometimes being handled only after the next key was pressed\r\n- Fixed mouse input not working after a long-running `execute-silent` or `--info-command`, and mouse reporting staying on while fzf was suspended with CTRL-Z in `--height` mode\r\n- Fixed `--preview-window follow` not scrolling to the end when the new preview command takes a while to print its first line\r\n- [fish] Improved CTRL-R and fixed known issues (@bitraid)\r\n    - History is no longer automatically merged on start - shell sessions maintain separate histories\r\n    - Automatic selection/transformation of command list prefix, according to terminal size/resize\r\n    - Fixed wrong or missing syntax highlighting colors for preview and reloaded list on some systems (#4964)\r\n    - Fixed an error when the value of `$fish_color_comment` starts with `#` (#4955)\r\n    - Fixed an error when the cursor is on the first line of a multiline command when CTRL-R is pressed (#4969)\r\n    - Fixed deleted history items remaining in memory until next invocation (or history merge) (#4967)\r\n- [fish] Fixed SHIFT-TAB completion overwriting a global variable named `list` (#4970) (@nhooyr)\r\n- [fish] Fixed the option prefix (e.g. `--file=`) being dropped after a quoted argument containing ` -- ` (#4966) (@nhooyr)\r\n- [fish] Fixed SHIFT-TAB completion splitting quoted arguments before the current token (#4968) (@nhooyr)\r\n- [fish] Improved ALT-C (#4982) (@bitraid)\r\n    - Draw new prompt after changing directory\r\n    - Fixed error message position/visibility (depending on prompt) when failing to change directory\r\n    - The last command line token containing the root search path, is preserved when the directory change fails\r\n    - The custom command is executed in the active shell instead of a subshell\r\n- Security fixes\r\n    - fzf-tmux uses `LINES` and `COLUMNS` only when they are numeric, and accepts a letter only for `-x` and `-y`\r\n    - `install` builds in a private temporary `GOPATH`\r\n    - `--tmux` proxy mode no longer splits the `become` command on a NUL character\r\n    - Hyperlinks with control characters, and image sequences in the preview with control characters, are ignored\r\n    - `fzf-preview.sh` no longer reads a file name starting with `-` as an option\r\n    - `--tmux` and fzf-tmux escape the current directory passed to tmux, which could run a command through tmux format expansion\r\n    - Placeholders are quoted for Nushell when it is the child shell, so a single quote in an item no longer ends the quoted string\r\n    - Reported by @manus-use, @manus-pi, @gosusnkr, @w116tjb, and @rix4uni\r\n\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "fzf-0.75.0-windows_amd64.zip",
-        "size": 2546105,
-        "sha256": "e3fb809d48094bea7f9f4df03b2fea33ae6e28a6cd32fdad9970cd79e1103901",
-        "official": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip",
+        "file": "fzf-0.76.0-windows_amd64.zip",
+        "size": 2620738,
+        "sha256": "5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42",
+        "official": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip",
         "mirrors": []
       }
     ],
@@ -3816,20 +3816,20 @@
     "mirrored": false
   },
   "croc": {
-    "version": "11.7.2",
-    "released": "2026-12-07",
+    "version": "11.7.3",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.2",
-    "changelog": "## What's Changed\r\n* fix: banner croc-update by @schollz in https://github.com/schollz/croc/pull/1497\r\n\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.1...v11.7.2",
+    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.3",
+    "changelog": "## What's Changed\r\n* fix: resume interrupted stored downloads without --overwrite by @pcbeingused33 in https://github.com/schollz/croc/pull/1502\r\n* fix): restore every remembered send and receive option by @pcbeingused33 in https://github.com/schollz/croc/pull/1493\r\n* fix: improve remember by @schollz in https://github.com/schollz/croc/pull/1503\r\n* fix: treat zoned link-local IPv6 addresses as local in IsLocalIP by @farisbasha in https://github.com/schollz/croc/pull/1505\r\n* fix: parse zoned IPv6 addresses correctly by @schollz in https://github.com/schollz/croc/pull/1506\r\n* fix: skip a folder ignored by --git before zipping it by @ynaamane in https://github.com/schollz/croc/pull/1511\r\n* fix: shell-quote the code in the extended clipboard command by @ynaamane in https://github.com/schollz/croc/pull/1512\r\n* chore: update dependencies by @schollz in https://github.com/schollz/croc/pull/1513\r\n\r\n## New Contributors\r\n* @ynaamane made their first contribution in https://github.com/schollz/croc/pull/1511\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.2...v11.7.3",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "croc_v11.7.2_Windows-64bit.zip",
-        "size": 13373845,
-        "sha256": "d9b334b1d6d192828fc32b3d0e76094c8c30415852a0c4b8c323f52af0a1189f",
-        "official": "https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Windows-64bit.zip",
+        "file": "croc_v11.7.3_Windows-64bit.zip",
+        "size": 13449188,
+        "sha256": "277162f9f7c1007963c4bd979e37a5951d3e826c739a061082e9fb9afb452f13",
+        "official": "https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Windows-64bit.zip",
         "mirrors": []
       }
     ],
@@ -4108,20 +4108,20 @@
     "mirrored": false
   },
   "sandboxie-plus": {
-    "version": "1.19.1",
-    "released": "2026-11-21",
+    "version": "1.19.2",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/sandboxie-plus/Sandboxie/releases/tag/v1.19.1",
-    "changelog": "![0 5 5](https://user-images.githubusercontent.com/3890945/105014988-575cb680-5a41-11eb-90d5-d942d28184b2.png)\r\n\r\n### Release Notes\r\n\r\nSandboxie-Plus 1.19.1 introduces AI-assisted troubleshooting in SandMan. The new “Troubleshoot with an AI Agent” toolbar button lets you connect an MCP-compatible AI client to investigate a sandbox issue. The feature is off by default and uses a local named pipe with a one-time pairing code. SandMan shows you the exact configuration changes or commands the agent proposes and asks for approval each time. You can review the session history and choose whether to submit an issue report with the agent’s findings and a log of the actions taken.\r\n\r\nThis release fixes two performance problems. Sandboxed applications that frequently look up localized strings or resources could suffer severe slowdowns, including frame rate drops in games. Those lookups now benefit from Windows’ cached language settings again. Sandboxie also removes a configuration locking bottleneck that forced concurrent process launches to wait on one another.\r\n\r\nSandbox border labels can now appear on any of the four window edges. A dedicated Box Border tab lets you choose the font, position and text orientation. The built-in INI editors gain optional line numbers and Ctrl+G navigation, and the new CustomProcessCommandLine setting lets you conditionally add, remove or replace arguments when launching a sandboxed process.\r\n\r\nVersion 1.19.1 also restores Windows 7 compatibility after a regression in 1.19.0 and fixes a hang when elevating sandboxed programs with Windows Administrator Protection enabled. Several SandMan crashes during startup, sandbox creation and shutdown have been fixed. The message log now has a size limit to prevent memory exhaustion during long sessions.\r\n\r\nFor a full list of changes please review the [change log](https://github.com/sandboxie-plus/Sandboxie/blob/master/CHANGELOG.md#1191--5741---2026-10-21).\r\n\r\n\r\n#### You can support the project through donations, any help will be greatly appreciated.\r\n\r\n[<img src=\"https://www.paypalobjects.com/en_US/AT/i/btn/btn_donateCC_LG.gif\">](https://xanasoft.com/go.php?to=donate)\r\n\r\n#### If you have issues with an update installation, just uninstall the previous version keeping the sandboxie.ini and reinstall the new build.\r\n",
+    "release_url": "https://github.com/sandboxie-plus/Sandboxie/releases/tag/v1.19.2",
+    "changelog": "![0 5 5](https://user-images.githubusercontent.com/3890945/105014988-575cb680-5a41-11eb-90d5-d942d28184b2.png)\r\n\r\n### Release Notes\r\n\r\nThis release focuses on improving application compatibility, stability, and usability, addressing several long-standing issues with sandboxed Windows services and introducing additional configuration options.\r\n\r\nA significant compatibility improvement resolves an issue that prevented certain Windows services, particularly those written in Go or using .NET and Topshelf, from starting inside a sandbox due to their parent process verification. This behaviour can be controlled through the new FakeServiceParent setting. Additionally, an issue affecting the Windows Installer service has been resolved, along with compatibility problems involving CNG Key Isolation and other RPC interfaces, while preserving the existing SAMR security restrictions.\r\n\r\nThe CustomProcessCommandLine feature introduced in the previous release has been extended with new conditions that allow command-line modifications to depend on the parent process's executable name. Several issues with argument handling and command-line reporting have also been addressed.\r\n\r\nOn the user interface side, the Leader and Lingering program lists have been consolidated into a single, more convenient interface under Stop Behaviour, with inline editing and warnings for conflicting configurations. Log and File Recovery windows now offer improved auto-scroll controls with pause and resume functionality. SandMan also temporarily suspends task list refreshes during user interaction and performs Start Menu shortcut scanning asynchronously to improve responsiveness.\r\n\r\nUnder the hood, this release incorporates hardened ImBox code from [Major Privacy](https://github.com/xanasoft/MajorPrivacy) and updates dynamic driver offsets for Windows 11 24H2 and Windows Server 2025 on both x64 and ARM64. A new global DisableMitigationClearing setting provides an optional fallback for disabling the driver's automatic relaxation of process mitigation policies.\r\n\r\nFinally, numerous stability issues have been resolved, including memory and resource leaks in SbieSvc and SbieDll, DLL loading failures associated with excessively long file names, a Driver Verifier violation, and a race condition that could unexpectedly terminate newly launched sandboxed applications during lingering process cleanup. And last but not least compatibility with Chromium-based applications has also been improved.\r\n\r\nFor a full list of changes please review the [change log](https://github.com/sandboxie-plus/Sandboxie/blob/master/CHANGELOG.md#1192--5742---2026-12-14).\r\n\r\n\r\n#### You can support the project through donations, any help will be greatly appreciated.\r\n\r\n[<img src=\"https://www.paypalobjects.com/en_US/AT/i/btn/btn_donateCC_LG.gif\">](https://xanasoft.com/go.php?to=donate)\r\n\r\n#### If you have issues with an update installation, just uninstall the previous version keeping the sandboxie.ini and reinstall the new build.\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Sandboxie-Plus-x64-v1.19.1.exe",
-        "size": 25500688,
-        "sha256": "443b528766f4e6448632fd94afa7df5d9e1c52e13940db79139d4070da3aa384",
-        "official": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-x64-v1.19.1.exe",
+        "file": "Sandboxie-Plus-x64-v1.19.2.exe",
+        "size": 25620552,
+        "sha256": "5ae95088171a4b57fc0263add36a576e3218abc2ab2e93197d82b84f2892773d",
+        "official": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.2/Sandboxie-Plus-x64-v1.19.2.exe",
         "mirrors": []
       }
     ],
@@ -5861,30 +5861,30 @@
     "mirrored": false
   },
   "exclave": {
-    "version": "0.17.81",
-    "released": "2026-12-09",
+    "version": "0.17.84",
+    "released": "2026-12-14",
     "verified": "2026-12-14",
-    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81",
-    "changelog": "Compared to 0.17.73:\r\n\r\n- SSH can now enable both public key authentication and password authentication.\r\n- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]\r\n- Breaking change: SSH now refuses to connect to a server without host key configured unless \"skip host key verification\" is enabled.\r\n- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]\r\n  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.\r\n  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.\r\n  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.\r\n  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki \"Experiments\" page for how to do this).\r\n\r\n[^1]: https://words.filippo.io/nsa-advisory/\r\n[^2]: https://github.com/golang/go/issues/82315\r\n[^3]: https://github.com/golang/go/issues/83641",
+    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.84",
+    "changelog": "Compared to 0.17.81:\r\n\r\n- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.",
     "downloads": [
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.81-arm64-v8a.apk",
-        "size": 25421752,
-        "sha256": "29233d136e683dbf7b36f8099df125e0b86636f4ab5edbc2806c25fc4474bda9",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-arm64-v8a.apk",
+        "file": "Exclave-0.17.84-arm64-v8a.apk",
+        "size": 25454868,
+        "sha256": "d4e0b8a4cfe3a91cb21da7ac0aadba1c3a3f1a5bbdfbe2c7a63bff1d32bf88b3",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.84/Exclave-0.17.84-arm64-v8a.apk",
         "mirrors": []
       },
       {
         "label": "Android · armv7 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.81-armeabi-v7a.apk",
-        "size": 26084794,
-        "sha256": "10a77ddaa603482bf75ecdc939cda324d6faa21f508e34afe6bd6cc431a079b8",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-armeabi-v7a.apk",
+        "file": "Exclave-0.17.84-armeabi-v7a.apk",
+        "size": 26121810,
+        "sha256": "d6c49121e59cd662e420e5b66e0c4e20a350b601221c055b606008fad3402ed5",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.84/Exclave-0.17.84-armeabi-v7a.apk",
         "mirrors": []
       }
     ],
