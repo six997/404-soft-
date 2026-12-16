@@ -746,10 +746,10 @@
     "source": "winget"
   },
   "chrome": {
-    "version": "159.0.8154.59",
-    "released": "2026-12-08",
+    "version": "159.0.8154.108",
+    "released": "2026-12-15",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.59",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.108",
     "changelog": "",
     "downloads": [
       {
@@ -758,7 +758,7 @@
         "portable": false,
         "file": "googlechromestandaloneenterprise64.msi",
         "size": null,
-        "sha256": "c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a",
+        "sha256": "d5659ce5fff6c59a2a74a5e7c3c8ae5d0d353a1fb8700240b9a01090ba17e701",
         "official": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "mirrors": []
       }
@@ -1343,10 +1343,10 @@
     "mirrored": false
   },
   "bandizip": {
-    "version": "8.0",
-    "released": "2026-12-10",
+    "version": "8.01",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.01",
     "changelog": "",
     "downloads": [
       {
@@ -1355,7 +1355,7 @@
         "portable": false,
         "file": "BANDIZIP-SETUP-STD-X64.EXE",
         "size": null,
-        "sha256": "e64f80763d4d24329d7e2f234388e9aa23e7c10409a5eaaf6f0046df3c313043",
+        "sha256": "ae8956230a4e6e318736a684379c0e7ad94d98cee22a313e8788cc3ddca5c4ee",
         "official": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
         "mirrors": []
       }
@@ -1859,20 +1859,20 @@
     "source": "winget"
   },
   "xnviewmp": {
-    "version": "1.12.3.0",
-    "released": "2026-11-09",
+    "version": "1.12.4.0",
+    "released": "2026-12-14",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/XnSoft/XnViewMP/1.12.3.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/XnSoft/XnViewMP/1.12.4.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "XnView_MP-1.12.3-win-x64.zip",
+        "file": "XnView_MP-1.12.4-win-x64.zip",
         "size": null,
-        "sha256": "ee208d5b3745dd4af692e18151a784e3f4ce2fe2ba0e889ed3548f6b4621635e",
-        "official": "https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.3-win-x64.zip",
+        "sha256": "7f9f9500433c1bacba1c9eb127c52de69a14c3bee606d02563df8a48901df6c7",
+        "official": "https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.4-win-x64.zip",
         "mirrors": []
       }
     ],
@@ -2523,20 +2523,20 @@
     "mirrored": false
   },
   "tencent-video": {
-    "version": "11.194.3297.0",
-    "released": "2026-12-09",
+    "version": "11.195.4346.0",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentVideo/11.194.3297.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentVideo/11.195.4346.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TencentVideo11.194.3297.0.exe",
+        "file": "TencentVideo11.195.4346.0.exe",
         "size": null,
-        "sha256": "e96d1973c9724a41d4f06420c34c0b6cd8abbcfb8470cbb06ee4138a912bf886",
-        "official": "https://dldir1v6.qq.com/qqtv/TencentVideo11.194.3297.0.exe?support_redirect=1",
+        "sha256": "693de8174f41c29b5b9d2cb7f395efb3ce07cdfecb29f024c6f2c054c519af72",
+        "official": "https://dldir1v6.qq.com/qqtv/TencentVideo11.195.4346.0.exe?support_redirect=1",
         "mirrors": []
       }
     ],
@@ -3816,20 +3816,20 @@
     "mirrored": false
   },
   "croc": {
-    "version": "11.7.3",
-    "released": "2026-12-14",
+    "version": "11.7.4",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.3",
-    "changelog": "## What's Changed\r\n* fix: resume interrupted stored downloads without --overwrite by @pcbeingused33 in https://github.com/schollz/croc/pull/1502\r\n* fix): restore every remembered send and receive option by @pcbeingused33 in https://github.com/schollz/croc/pull/1493\r\n* fix: improve remember by @schollz in https://github.com/schollz/croc/pull/1503\r\n* fix: treat zoned link-local IPv6 addresses as local in IsLocalIP by @farisbasha in https://github.com/schollz/croc/pull/1505\r\n* fix: parse zoned IPv6 addresses correctly by @schollz in https://github.com/schollz/croc/pull/1506\r\n* fix: skip a folder ignored by --git before zipping it by @ynaamane in https://github.com/schollz/croc/pull/1511\r\n* fix: shell-quote the code in the extended clipboard command by @ynaamane in https://github.com/schollz/croc/pull/1512\r\n* chore: update dependencies by @schollz in https://github.com/schollz/croc/pull/1513\r\n\r\n## New Contributors\r\n* @ynaamane made their first contribution in https://github.com/schollz/croc/pull/1511\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.2...v11.7.3",
+    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.4",
+    "changelog": "## What's Changed\r\n* feat: add dynamic message by @schollz in https://github.com/schollz/croc/pull/1515\r\n* fix: improve machine IDs by @schollz in https://github.com/schollz/croc/pull/1514\r\n* fix: use the configured proxy for receive link configuration by @ynaamane in https://github.com/schollz/croc/pull/1516\r\n* fix: regression by @schollz in https://github.com/schollz/croc/pull/1517\r\n* fix: honor --socks5 and --connect given before send or store by @ynaamane in https://github.com/schollz/croc/pull/1518\r\n* fix: exfat stored downloads saving by @schollz in https://github.com/schollz/croc/pull/1521\r\n* feat: improve banner Fixes #1519 by @schollz in https://github.com/schollz/croc/pull/1523\r\n* fix: keep the --rename destination across a reconnect by @ynaamane in https://github.com/schollz/croc/pull/1522\r\n* fix: read files in blocks while sending by @obay in https://github.com/schollz/croc/pull/1524\r\n* fix: keep idle gateway connections open through proxies by @obay in https://github.com/schollz/croc/pull/1525\r\n* fix: streamling transfers by @schollz in https://github.com/schollz/croc/pull/1527\r\n\r\n## New Contributors\r\n* @obay made their first contribution in https://github.com/schollz/croc/pull/1524\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.3...v11.7.4",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "croc_v11.7.3_Windows-64bit.zip",
-        "size": 13449188,
-        "sha256": "277162f9f7c1007963c4bd979e37a5951d3e826c739a061082e9fb9afb452f13",
-        "official": "https://github.com/schollz/croc/releases/download/v11.7.3/croc_v11.7.3_Windows-64bit.zip",
+        "file": "croc_v11.7.4_Windows-64bit.zip",
+        "size": 13463102,
+        "sha256": "5c1befeafe1d4e6fa6d232a1f2ac330e6664b16b81c9cd8cf979bae215372f96",
+        "official": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-64bit.zip",
         "mirrors": []
       }
     ],
@@ -4188,20 +4188,20 @@
     "mirrored": false
   },
   "rainmeter": {
-    "version": "4.5.28.3936",
-    "released": "2026-10-12",
+    "version": "5.0.0.5385",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v4.5.28.3936",
-    "changelog": "October 12, 2026 release of Rainmeter 4.5.28\r\n\r\nChangelog: https://www.rainmeter.net/changes-4.5/",
+    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.0.5385",
+    "changelog": "December 16, 2026 release of Rainmeter 5.0.0\n\n[Changelog](https://www.rainmeter.net/changes-5.0/) · [Rainmeter manual](https://docs.rainmeter.net/manual/)\n\nRainmeter 5.0 requires 64-bit Windows 10 version 1903 (build 18362) or later, or Windows 11.\n\nFor older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Rainmeter-4.5.28.exe",
-        "size": 2634752,
-        "sha256": "de6e010f8c28882bc28dcd8f319c899f34dfddec51e1e4dd4e7a23f68ebfe14d",
-        "official": "https://github.com/rainmeter/rainmeter/releases/download/v4.5.28.3936/Rainmeter-4.5.28.exe",
+        "file": "Rainmeter-5.0.exe",
+        "size": 1591896,
+        "sha256": "2282294f775ee9c3f26ff9f4dc0ff155e795011c0b52569d6e1fa50ba52bd1ec",
+        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.0.5385/Rainmeter-5.0.exe",
         "mirrors": []
       }
     ],
@@ -4319,20 +4319,20 @@
     "mirrored": false
   },
   "zed": {
-    "version": "1.32.0",
-    "released": "2026-12-09",
+    "version": "1.33.0",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
-    "changelog": "This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.\r\n\r\n## Features\r\n\r\n### Git\r\n\r\n- Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes without opening a new tab. ([#61507](https://github.com/zed-industries/zed/pull/61507), [#67661](https://github.com/zed-industries/zed/pull/67661); thanks [ApplY3D](https://github.com/ApplY3D))\r\n- Improved scrolling performance with the Git blame gutter visible. ([#67574](https://github.com/zed-industries/zed/pull/67574); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Collaboration\r\n\r\n- Improved performance when viewing a screen share on macOS. ([#67568](https://github.com/zed-industries/zed/pull/67568); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### Remote Development\r\n\r\n- Improved memory usage after closing files in remote projects. ([#67440](https://github.com/zed-industries/zed/pull/67440); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n### macOS\r\n\r\n- Improved input latency on macOS 14 and later. ([#67486](https://github.com/zed-industries/zed/pull/67486))\r\n\r\n### Windows\r\n\r\n- Improved terminal shell discovery for MSIX PowerShell installations. ([#66687](https://github.com/zed-industries/zed/pull/66687); thanks [bconnell](https://github.com/bconnell))\r\n\r\n### Other\r\n\r\n- Added the ability to hold `alt` or press and hold the Compare button in `theme selector: toggle` and `icon theme selector: toggle` to compare the highlighted theme with your active theme. ([#66930](https://github.com/zed-industries/zed/pull/66930))\r\n- Improved agent and terminal thread alerts to use native system notifications instead of custom popups. ([#66287](https://github.com/zed-industries/zed/pull/66287))\r\n- Improved editor performance with many cursors, including when editing JSX and TSX files. ([#67508](https://github.com/zed-industries/zed/pull/67508), [#67549](https://github.com/zed-industries/zed/pull/67549), [#67559](https://github.com/zed-industries/zed/pull/67559); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved rendering performance in views such as the Project Panel and Agent Panel. ([#67446](https://github.com/zed-industries/zed/pull/67446))\r\n- Improved rendering performance for auto-height editors. ([#67224](https://github.com/zed-industries/zed/pull/67224))\r\n- Improved editor rendering performance by reusing display snapshots. ([#67612](https://github.com/zed-industries/zed/pull/67612), [#67673](https://github.com/zed-industries/zed/pull/67673); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness in large multibuffers such as project search results. ([#67584](https://github.com/zed-industries/zed/pull/67584), [#67593](https://github.com/zed-industries/zed/pull/67593); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved responsiveness during heavy filesystem activity. ([#67293](https://github.com/zed-industries/zed/pull/67293); thanks [RemcoSmitsDev](https://github.com/RemcoSmitsDev))\r\n- Improved memory usage in projects with many files. ([#67572](https://github.com/zed-industries/zed/pull/67572); thanks [ptweezy](https://github.com/ptweezy))\r\n- Improved performance when sorting lines case-insensitively or by length. ([#67570](https://github.com/zed-industries/zed/pull/67570); thanks [ptweezy](https://github.com/ptweezy))\r\n\r\n## Bug Fixes\r\n\r\n- Fixed GPU memory leaks when displaying animated GIFs or large images, or when closing image viewer tabs and windows. ([#67659](https://github.com/zed-industries/zed/pull/67659))\r\n- Fixed Zed failing to open a window after a newer version migrated its database. If the database is incompatible, Zed opens with temporary workspace state and prompts you to update. ([#67494](https://github.com/zed-industries/zed/pull/67494); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed programs launched from Zed hanging when they crash on macOS. ([#67378](https://github.com/zed-industries/zed/pull/67378); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed agent terminal permission prompts hiding Allow and Deny for long commands or output. ([#67514](https://github.com/zed-industries/zed/pull/67514); thanks [Chukwuebuka-2003](https://github.com/Chukwuebuka-2003))\r\n- Fixed replace-next and replace-all doing nothing when the editor retained focus during buffer search. Also fixed search commands in the terminal panel targeting the editor and `enter` not selecting the next terminal match in Vim mode. ([#67470](https://github.com/zed-industries/zed/pull/67470); thanks [ptweezy](https://github.com/ptweezy))\r\n- Fixed Go to Definition jumping to the wrong symbol when a word was selected. ([#67513](https://github.com/zed-industries/zed/pull/67513); thanks [Zhattis4](https://github.com/Zhattis4))\r\n- Fixed Zed opening next to its pinned taskbar icon on Windows instead of grouping under it. ([#67860](https://github.com/zed-industries/zed/pull/67860))\r\n- Fixed certain named pipes in a project stalling agent threads and Git scans. ([#67356](https://github.com/zed-industries/zed/pull/67356))\r\n- Fixed Dev Containers failing to start when a feature option in `devcontainer.json` was an array, number, `null`, or object. ([#64025](https://github.com/zed-industries/zed/pull/64025); thanks [harshaygadekar](https://github.com/harshaygadekar))\r\n- Fixed Dev Containers ignoring `readonly` on bind mounts. Existing containers need to be removed and recreated to pick up the corrected mounts. ([#66071](https://github.com/zed-industries/zed/pull/66071); thanks [masonliiu](https://github.com/masonliiu))\r\n- Fixed Dev Container uploads failing when the remote us",
+    "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+    "changelog": "This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.\n\n## Features\n\n### AI\n\n- Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. ([#62956](https://github.com/zed-industries/zed/pull/62956); thanks [lepalepa](https://github.com/lepalepa))\n- Added the `agents sidebar: import threads` command to open the agent thread import dialog. ([#67781](https://github.com/zed-industries/zed/pull/67781); thanks [seongheum-choi](https://github.com/seongheum-choi))\n- Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. ([#68235](https://github.com/zed-industries/zed/pull/68235))\n- Improved performance while inline assists stream changes that replace existing lines. ([#67832](https://github.com/zed-industries/zed/pull/67832); thanks [ptweezy](https://github.com/ptweezy))\n\n### Git\n\n- Improved redraw performance in the Git Panel for large, fully expanded flat lists. ([#67822](https://github.com/zed-industries/zed/pull/67822); thanks [Yugveer06](https://github.com/Yugveer06))\n- Improved redraw performance in the Uncommitted Changes view with many changed files. ([#67791](https://github.com/zed-industries/zed/pull/67791))\n\n### Languages\n\n- Added support for C4 and other previously unsupported Mermaid diagrams in Markdown preview. ([#67920](https://github.com/zed-industries/zed/pull/67920); thanks [maruschin](https://github.com/maruschin))\n- Added support for language servers choosing which completion is selected when suggestions appear. ([#67801](https://github.com/zed-industries/zed/pull/67801))\n- Improved performance in Python and other files after Jupyter kernels load. ([#67825](https://github.com/zed-industries/zed/pull/67825); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering and refresh performance for run indicators in files with many runnable items, such as large test files. ([#67826](https://github.com/zed-industries/zed/pull/67826), [#67877](https://github.com/zed-industries/zed/pull/67877); thanks [ptweezy](https://github.com/ptweezy))\n- Improved run indicator performance in large Rust files. ([#67882](https://github.com/zed-industries/zed/pull/67882); thanks [ptweezy](https://github.com/ptweezy))\n- Improved syntax highlighting speed when opening the first file of a language. ([#67844](https://github.com/zed-industries/zed/pull/67844))\n\n### Terminal\n\n- Added “Open Output in Editor” and “Open Selection in Editor” to the terminal context menu to open terminal output or selected text in a new editor tab. ([#67744](https://github.com/zed-industries/zed/pull/67744); thanks [joeledwardson](https://github.com/joeledwardson))\n- Improved terminal performance while a large selection is active. ([#67896](https://github.com/zed-industries/zed/pull/67896); thanks [ptweezy](https://github.com/ptweezy))\n\n### macOS\n\n- Added Quick Look previews for local files in the Project Panel, available from the context menu or with `cmd-y`. ([#67202](https://github.com/zed-industries/zed/pull/67202); thanks [nik-makarov](https://github.com/nik-makarov))\n- Improved text layout speed. ([#67600](https://github.com/zed-industries/zed/pull/67600); thanks [mingo023](https://github.com/mingo023))\n\n### Windows\n\n- Improved sandboxed Zed Agent terminal commands to use Git Bash when Git for Windows 2.98 or later is installed. ([#67922](https://github.com/zed-industries/zed/pull/67922))\n\n### Other\n\n- Added experimental controls for automatic npm downloads and command execution. Configure npm rules in `experimental.permissions.resources` with `resource` set to `npm`. ([#66991](https://github.com/zed-industries/zed/pull/66991))\n- Improved editing performance in multibuffers with many excerpts from the same file. ([#67776](https://github.com/zed-industries/zed/pull/67776), [#67876](https://github.com/zed-industries/zed/pull/67876), [#67908](https://github.com/zed-industries/zed/pull/67908); thanks [ptweezy](https://github.com/ptweezy))\n- Improved performance and memory use when joining lines, holding Backspace, or making other edits that move backward through a file. ([#67907](https://github.com/zed-industries/zed/pull/67907); thanks [ptweezy](https://github.com/ptweezy))\n- Improved text rendering performance. ([#67917](https://github.com/zed-industries/zed/pull/67917))\n- Improved editor rendering performance. ([#67796](https://github.com/zed-industries/zed/pull/67796), [#67805](https://github.com/zed-industries/zed/pull/67805); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering performance in panes with many tabs. ([#67804](https://github.com/zed-industries/zed/pull/67804); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering performance while the buffer search bar is open. ([#67810](https://github.com/zed-industries/zed/pull/67810); thanks [ptweezy](https://github.com/ptweezy))\n\n## Bug Fixes\n\n- Fixed a memory leak after accepting inline assists. ([#67812](https://github.com/zed-industries/zed/pull/67812); thanks [ptweezy](https://github.com/ptweezy))\n- Fixed a memory leak from images in agent threads. ([#67824](https://github.com/zed-industries/zed/pull/67824); thanks [ptweezy](https://github.com/ptweezy))\n- Fixed ChatGPT Subscription model discovery getting stuck after a startup network error. ([#67666](https://github.com/zed-industries/zed/pull/67666); thanks [0x12th](https://github.com/0x12th))\n- Fixed high memory usage in project search when one file has many matches. A file with more than 10,001 matches now shows only the first 10,001. ([#67720](https://github.com/zed-industries/zed/pull/67720); thanks [VectorPointer](https://github.com/VectorPo",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "Zed-x86_64.exe",
-        "size": 67214936,
-        "sha256": "d42f86ec6ee91b26a33cceaea2a2ded8c04dd78fa164cc03e1a4ba40c4d3aa51",
-        "official": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.exe",
+        "size": 71222488,
+        "sha256": "24dc5959b4b39de3e547176bd09c0fb8a2705e0cc66625f56eff54d775f395d5",
+        "official": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
         "mirrors": []
       }
     ],
@@ -4389,10 +4389,10 @@
     "mirrored": false
   },
   "github-desktop": {
-    "version": "4.0.0",
-    "released": "2026-12-09",
+    "version": "4.0.1",
+    "released": "2026-12-16",
     "verified": "2026-12-16",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/4.0.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop/4.0.1",
     "changelog": "",
     "downloads": [
       {
@@ -4401,8 +4401,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.exe",
         "size": null,
-        "sha256": "83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a",
-        "official": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.exe",
+        "sha256": "49f7ea69467dfcdd8e7deb5ef18ad59eada567e70e33f2b63cdca88dc2f36f9f",
+        "official": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.exe",
         "mirrors": []
       },
       {
@@ -4411,8 +4411,8 @@
         "portable": false,
         "file": "GitHubDesktopSetup-x64.msi",
         "size": null,
-        "sha256": "b382731b1bb897880bf4c09bb6892445a36e0829f8ca6588d2b2f7fd6799b9b5",
-        "official": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.msi",
+        "sha256": "9b71b03b029f26265c7f9247bf2e6df0fb2e12d1369aab655708ff7e6901a3d0",
+        "official": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.msi",
         "mirrors": []
       }
     ],
