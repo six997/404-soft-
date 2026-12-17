@@ -809,10 +809,10 @@
     "source": "winget"
   },
   "brave": {
-    "version": "159.1.101.63",
-    "released": "2026-12-08",
+    "version": "159.1.101.66",
+    "released": "2026-12-16",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.63",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.66",
     "changelog": "",
     "downloads": [
       {
@@ -821,8 +821,8 @@
         "portable": false,
         "file": "BraveBrowserStandaloneSetup.exe",
         "size": null,
-        "sha256": "446cfec05313fc6467e028c708677159ee615d7264cbdf87d6210bbaa021979c",
-        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup.exe",
+        "sha256": "6c5ce08fb17f78d7470f7da6e767f49fb49d23d94b6d1f8aa8592d30cbb4bb65",
+        "official": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup.exe",
         "mirrors": []
       }
     ],
@@ -1343,10 +1343,10 @@
     "mirrored": false
   },
   "bandizip": {
-    "version": "8.01",
-    "released": "2026-12-16",
+    "version": "8.02",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.01",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.02",
     "changelog": "",
     "downloads": [
       {
@@ -1355,7 +1355,7 @@
         "portable": false,
         "file": "BANDIZIP-SETUP-STD-X64.EXE",
         "size": null,
-        "sha256": "ae8956230a4e6e318736a684379c0e7ad94d98cee22a313e8788cc3ddca5c4ee",
+        "sha256": "57dd0361b19f3a3ab15a7339cbdcbd77acc5d5c119afe5ec3fcd36ba4df7f026",
         "official": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
         "mirrors": []
       }
@@ -2986,20 +2986,20 @@
     "mirrored": false
   },
   "xpipe": {
-    "version": "25.3",
-    "released": "2026-12-16",
+    "version": "25.4",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.3",
-    "changelog": "- The integrated Windows RDP client can now open sessions in separate windows, fullscreen, and multimon instead of tabs in the remote desktop window. This can be chosen with a new display mode option in the RDP client settings and in the advanced options of each RDP connection\n- The integrated Windows RDP client now supports the manual options `screen mode id`, `use multimon`, and `selectedmonitors` RDP options as well\n- RDP connections now have an MFA code prompt option, which asks for a one-time code on launch and appends it to either the username or the password\n- RDP connections with Entra ID sign-in enabled via `enablerdsaadauth` no longer ask for a password, as the sign-in is handled by the RDP client itself\n- The integrated Windows RDP client now supports more RDP options: Remote Credential Guard, Restricted Admin mode, CredSSP, administrative sessions, and the connection bar\n- Tabs in the remote desktop window can now be reordered via drag and drop. A restarted session also keeps its tab position\n- Fix multi identity access scope handling properly by deriving the scope based on its children\n- Fix RDP desktop applications failing to launch when the tunnel session of the RDP connection was not started yet\n- Circular references between entries, e.g. scripts or identities that include each other, are now detected for all entry types\n- Fix Hermes agent failing to launch when its profile already had MCP servers configured\n- Fix Webtop deployment on Proxmox failing to determine the next VM ID for non-root users\n- Fix MCP file tools failing with an unclear error on systems where the shell does not support file operations\n- Fix windows rendering blank on macOS when they were larger than 4096 pixels, e.g. when maximized on a high-resolution display\n- Fix bitwarden on macOS looking for the wrong SSH socket with app store installs\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
+    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.4",
+    "changelog": "- Add support for the Antigravity CLI as an agent\n- Docked sessions of the integrated Windows RDP client can now be switched to fullscreen with a new button in the remote desktop window\n- The sidebar is now located on the left side by default. Existing users are asked once on startup where they want it\n- Fix RDP connections through PAM proxies with composite usernames were split into a domain and username\n- Fix dialogs of a fullscreen RDP session bringing the remote desktop window in front of the session\n- Fix docked RDP sessions briefly showing white areas while repainting\n- Fix the Windows SSH key file permission fix failing for accounts where the username could not be resolved, e.g. Entra ID accounts\n- Fix GitHub Copilot CLI failing to launch when its settings could not be changed, e.g. with older versions\n- Fix waiting for shell output using a full CPU core, which could freeze startup on systems with few cores\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "xpipe-portable-windows-x86_64.zip",
-        "size": 173113624,
-        "sha256": "4b1ee5bda85ceb7e6c0187306f99966653de5b3664ed99266fe11c88fe222702",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.3/xpipe-portable-windows-x86_64.zip",
+        "size": 173096630,
+        "sha256": "eb047ec507ef4a8403d0d24541a13676254f9b34ed57dfd77eed5070a10af840",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-x86_64.zip",
         "mirrors": []
       },
       {
@@ -3008,8 +3008,8 @@
         "portable": false,
         "file": "xpipe-installer-windows-arm64.msi",
         "size": 128544768,
-        "sha256": "c113762caf4acce705cb670340d8796cabe2ec919f3efb7b6fad38112b52ed87",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.3/xpipe-installer-windows-arm64.msi",
+        "sha256": "1bbd08e0b0f21873c3a03d52ca8f80a795170581664b4cf47b5b2b6dc848e82d",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-installer-windows-arm64.msi",
         "mirrors": []
       }
     ],
@@ -5290,30 +5290,30 @@
     "source": "winget"
   },
   "wireshark": {
-    "version": "4.6.10",
-    "released": "2026-11-18",
+    "version": "5.0.1",
+    "released": "2026-12-16",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WiresharkFoundation/Wireshark/4.6.10",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WiresharkFoundation/Wireshark/5.0.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Wireshark-4.6.10-x64.exe",
+        "file": "Wireshark-5.0.1-x64.exe",
         "size": null,
-        "sha256": "c3bd915305aef0cfaffb29981790623f97b8aa673fb5c790b1c64a3fd85c1e94",
-        "official": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.exe",
+        "sha256": "7663c5ee8e7d3b4155ff165916c7948866d7d5743cb76a962e9640171776f56b",
+        "official": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "Wireshark-4.6.10-x64.msi",
+        "file": "Wireshark-5.0.1-x64.msi",
         "size": null,
-        "sha256": "dbcfc374215c48f12f16bf059943be59d1f17c68a22e58f7ab6d84c131b42006",
-        "official": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi",
+        "sha256": "578e9e500028f9ddcaf641ee87a14013470e5251415d70f1b9657848dbe63955",
+        "official": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.msi",
         "mirrors": []
       }
     ],
@@ -6201,50 +6201,50 @@
     "mirrored": false
   },
   "throne": {
-    "version": "1.4.6",
-    "released": "2026-12-02",
+    "version": "1.4.7",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/throneproj/Throne/releases/tag/1.4.6",
-    "changelog": "* Allow custom Xray configs as routing rule outbounds\n* Allow importing and moving profiles into subscription groups\n* Allow reordering profile list columns\n* Add a network gateway option to SOCKS profiles\n* Bring back the Quick Lists tab in the route editor\n* Improve Find WARP endpoint and profile tests\n* Keep the subscription's profile order on refresh\n* Keep chains when importing an Xray config\n* Fix a startup crash on Windows PCs without AVX\n* Update sing-box\n* Fixes and Improvements\n\n\n---\n\nJoin [Throne's Telegram channel](https://t.me/ThroneProj) for announcements and community support. If Throne is useful to you, consider [supporting its development](https://github.com/throneproj/Throne/blob/dev/.github/donate/Donate.md).\n\n**Download based on your OS:**\n\n<table>\n    <thead align=left>\n        <tr>\n            <th>OS</th>\n            <th>Download</th>\n        </tr>\n    </thead>\n    <tbody align=left>\n        <tr>\n            <td>Windows</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows-universal-installer.exe\"><img src=\"https://img.shields.io/badge/Setup-Universal-0078D4.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64-2B88D8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows-arm64.zip\"><img src=\"https://img.shields.io/badge/Portable-ARM64-5AA9E6.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windowslegacy64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64%20legacy-6B7F95.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows32.zip\"><img src=\"https://img.shields.io/badge/Portable-x86-94A3B8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>macOS</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macos-arm64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Apple%20Silicon-000000.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macos-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64-00A9E0.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macoslegacy-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64%20(legacy)-7FCDEB.svg?logo=apple\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Debian / Ubuntu</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-amd64.deb\"><img src=\"https://img.shields.io/badge/DEB-x64-A81D33.svg?logo=debian\"></a>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-amd64-system-qt.deb\"><img src=\"https://img.shields.io/badge/DEB-x64%20system%20Qt-C94F65.svg?logo=debian\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-arm64.deb\"><img src=\"https://img.shields.io/badge/DEB-ARM64-A81D33.svg?logo=debian\"></a>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-arm64-system-qt.deb\"><img src=\"https://img.shields.io/badge/DEB-ARM64%20system%20Qt-C94F65.svg?logo=debian\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Fedora / openSUSE</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-fedora-amd64.rpm\"><img src=\"https://img.shields.io/badge/RPM-x64-294172.svg?logo=fedora\"></a>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-fedora-amd64-system-qt.rpm\"><img src=\"https://img.shields.io/badge/RPM-x64%20system%20Qt-51A2DA.svg?logo=fedora\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-fedora-arm64.rpm\"><img src=\"https://img.shields.io/badge/RPM-ARM64-294172.svg?logo=fedora\"></a>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-fedora-arm64-system-qt.rpm\"><img src=\"https://img.shields.io/badge/RPM-ARM64%20system%20Qt-51A2DA.svg?logo=fedora\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Linux (portable)</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.6/Th",
+    "release_url": "https://github.com/throneproj/Throne/releases/tag/1.4.7",
+    "changelog": "* Add IKEv2 profiles\n* Add Generic MASQUE support\n* Add Compound test **1**\n* Add Arabic translation\n* Add a group list to the tab strip and Go to running profile\n* Add animations and a Refined table style\n* Rework test progress and add test summaries\n* Split per-app traffic statistics into Proxy and Direct\n* Improve protocol support, share link and Clash import\n* Improve AdBlock\n* Improve screen reader accessibility\n* Bundle the rule-sets of the route presets\n* Use a monochrome menu bar icon on macOS by default **2**\n* Fix Tun mode DNS and a kill switch freeze on macOS\n* Fix DNS servers given by IP on Windows 7 and 8.1\n* Update sing-box, Xray, Mieru and Go to 1.27.5\n* Update Qt to 6.12.1 and Go to 1.27.5 in the legacy builds **3**\n* Replace the system-Qt Linux packages with a build from source **4**\n* Fixes and Improvements\n\n**1**:\nCompound test, in the profile context menu, runs the URL test, then Service Check and the speed test on the profiles that pass.\n\n**2**:\nTurn off Basic Settings > Appearance > Monochrome tray icon to bring back the colored icon.\n\n**3**:\nThe `macoslegacy` build now requires macOS 11 or newer; 1.4.6 is the last version for macOS 10.15.\n\n**4**:\nThe APT and RPM repositories now carry the packages that include Qt, which also run on Debian 10, Ubuntu 20.04 and RHEL 8. To use the Qt of your system, for example for fcitx, build Throne from source with `make`, as the [installation guide](https://throneproj.github.io/get_started/installation/#build-linux) describes.\n\n\n---\n\nJoin [Throne's Telegram channel](https://t.me/ThroneProj) for announcements and community support. If Throne is useful to you, consider [supporting its development](https://github.com/throneproj/Throne/blob/dev/.github/donate/Donate.md).\n\n**Download based on your OS:**\n\n<table>\n    <thead align=left>\n        <tr>\n            <th>OS</th>\n            <th>Download</th>\n        </tr>\n    </thead>\n    <tbody align=left>\n        <tr>\n            <td>Windows</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-universal-installer.exe\"><img src=\"https://img.shields.io/badge/Setup-Universal-0078D4.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64-2B88D8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-arm64.zip\"><img src=\"https://img.shields.io/badge/Portable-ARM64-5AA9E6.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windowslegacy64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64%20legacy-6B7F95.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows32.zip\"><img src=\"https://img.shields.io/badge/Portable-x86-94A3B8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>macOS</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-arm64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Apple%20Silicon-000000.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64-00A9E0.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macoslegacy-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64%20(legacy)-7FCDEB.svg?logo=apple\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Debian / Ubuntu</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-amd64.deb\"><img src=\"https://img.shields.io/badge/DEB-x64-A81D33.svg?logo=debian\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-arm64.deb\"><img src=\"https://img.shields.io/badge/DEB-ARM64-A81D33.svg?logo=debian\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Fedora / openSUSE</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-amd64.rpm\"><img src=\"https://img.shields.io/badge/RPM-x64-294172.svg?logo=fedora\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-arm64.rpm\"><img src=\"https://img.shields.io/badge/RPM-ARM64-294172.svg?logo=fedora\"></a>\n            </td>\n        </tr>\n        <tr>",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Throne-1.4.6-windows64.zip",
-        "size": 55495810,
-        "sha256": "407ea506042a562e44e912df2f13b01a6948408a24927d9d6ac294db325676c2",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows64.zip",
+        "file": "Throne-1.4.7-windows64.zip",
+        "size": 58717384,
+        "sha256": "0d5934d6dcf7a380bcb7c27fdddc57203ef2617244396d6ff0ff2a790207d9d6",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows64.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Throne-1.4.6-windows-universal-installer.exe",
-        "size": 143888087,
-        "sha256": "40a43f4abec27f6b3e07d3ec3c8231af28f59cfd65b06ebc14643d05cc84ac34",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows-universal-installer.exe",
+        "file": "Throne-1.4.7-windows-universal-installer.exe",
+        "size": 155943896,
+        "sha256": "2639fc2a118c875e1f18a2ebe7903981c48968f5930ee17d3ecfd4c9f938dd2a",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-universal-installer.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · ZIP",
         "platform": "macOS",
         "portable": false,
-        "file": "Throne-1.4.6-macos-arm64.zip",
-        "size": 53700334,
-        "sha256": "6d2c36ca90951570cbea7075a68453ac43523555c10d3bac0ec4c2f2a4c98c55",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macos-arm64.zip",
+        "file": "Throne-1.4.7-macos-arm64.zip",
+        "size": 57114528,
+        "sha256": "9f00f6c10a93bc08e850afb56d537998a5ff054f653f65d9c77e426575436e18",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-arm64.zip",
         "mirrors": []
       },
       {
         "label": "macOS Intel · ZIP",
         "platform": "macOS",
         "portable": false,
-        "file": "Throne-1.4.6-macos-amd64.zip",
-        "size": 59932695,
-        "sha256": "27f7193152ea66e9a733711e59e0a53fbb5bb896c289a143df88548f00a9455a",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macos-amd64.zip",
+        "file": "Throne-1.4.7-macos-amd64.zip",
+        "size": 63518247,
+        "sha256": "e747532a88c7c7615cc9fcc0b6e2fa5a244cd2c440c58df31e7b3551e7438d32",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-amd64.zip",
         "mirrors": []
       }
     ],
