@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.1.53",
-    "released": "2026-12-14",
+    "version": "4.2.1.56",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.53",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.1.56",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.1.exe",
         "size": null,
-        "sha256": "706db5d95d2aed6d61b0c8256c46f808650d55cef74ee718290af42d5bac33df",
+        "sha256": "926175b164f4b3424b7e0d79b98f0af07a400955cca58008264da10513214ff3",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.1.exe",
         "mirrors": []
       }
@@ -1559,20 +1559,20 @@
     "source": "winget"
   },
   "cryptomator": {
-    "version": "1.19.7",
-    "released": "2026-11-18",
+    "version": "1.20.0",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.19.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.20.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "Cryptomator-1.19.7-x64.msi",
+        "file": "Cryptomator-1.20.0-x64.msi",
         "size": null,
-        "sha256": "e8079987c521549ed32ca37db2480417f31824ef847771428590f01c9e2442f5",
-        "official": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi",
+        "sha256": "ba16356a130b16308febcb1cc359a9715bd75259dd9d6d1555f30ab1b0c6686b",
+        "official": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
         "mirrors": []
       }
     ],
@@ -2146,20 +2146,20 @@
     "source": "winget"
   },
   "nodejs": {
-    "version": "26.15.0",
-    "released": "2026-12-07",
+    "version": "26.15.1",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "node-v26.15.0-x64.msi",
+        "file": "node-v26.15.1-x64.msi",
         "size": null,
-        "sha256": "602cbdabc96eee5791ce5240c335d93932787ce746d35a48016ac16ddd734ca4",
-        "official": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+        "sha256": "23756b66f3818ec4a8eeb205eb7088c9559b126444cb1f63351bbe9dce78ff82",
+        "official": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
         "mirrors": []
       }
     ],
@@ -5229,20 +5229,20 @@
     "mirrored": false
   },
   "floorp": {
-    "version": "12.21.5",
-    "released": "2026-12-09",
+    "version": "12.21.6",
+    "released": "2026-12-17",
     "verified": "2026-12-17",
-    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.5",
-    "changelog": "Release Note: https://blog.floorp.app/release/12.21.5\n\nThis draft was assembled from an immutable, natively verified release manifest set.\n\n\n## What's Changed\n* Fix horizontal wheel direction when scrolling through tabs by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3229\n* fix(statusbar): preserve placements during window unload by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3215\n* fix(panel-sidebar): stabilize floating resize geometry by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3237\n* fix(panel-sidebar): localize static panel names by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3232\n* fix(panel-sidebar): compact downloads panel zoom (UIUX-10) by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3233\n* fix(tabbar): hide horizontal tab bar before first paint by @devin-ai-integration[bot] in https://github.com/Floorp-Projects/Floorp/pull/3236\n* ci(qa): shadow the 289-case Firefox product cohort by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3220\n* release: prepare Floorp 12.21.5 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3241\n* Remove FDH and legacy QA workflows by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3274\n* docs: consolidate Floorp development guides by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3276\n* fix(windows): preserve custom icon recovery state by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3267\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.4...v12.21.5",
+    "release_url": "https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.6",
+    "changelog": "## Security update\n\nFloorp 12.21.6 updates Firefox to 162.0.1 on Windows, macOS, and Linux. It includes the fix for [CVE-2026-151049](https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/), which Mozilla rates as high impact.\n\nUse `hashes.txt` to verify the SHA-256 checksum of your download.\n\n## New: Nix package for Linux\n\nFloorp Stable now supports Nix on x86_64 and ARM64 Linux through the official [Floorp-Nix flake](https://github.com/Floorp-Projects/Floorp-Nix). With `nix-command` and `flakes` enabled, run Floorp without installing it:\n\n```sh\nnix run github:Floorp-Projects/Floorp-Nix\n```\n\nThe Nix package disables in-browser updates. Update through Nix and restart Floorp. See the [installation guide](https://github.com/Floorp-Projects/Floorp-Nix#readme) for Nix profiles, NixOS, and Home Manager.\n\n## What's Changed\n* Credit is*hosting as an infrastructure sponsor by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3272\n* Validate Runtime channel identity against an approved build by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3281\n* ci: update Floorp-Nix alongside Portable for Stable releases by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3314\n* Use the latest Daily Debug prerelease for development and Firefox tests by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3275\n* Verify exact Stable promotion against the approved commit graph by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3286\n* Render isolated Linux package identity for experimental channels by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3288\n* Pin candidate and executor artifacts across the signing handoff by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3285\n* Validate channel machine versions in the Floorp update checker by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3283\n* Derive channel packaging versions and draft snapshot XML by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3284\n* Scope snapshot notifications by channel and machine version by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3287\n* Build unsigned Starlight previews from pinned Linux Runtime inputs by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3289\n* Use the shared Updates origin for Daylight with a dedicated read-only check by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3325\n* Prepare Floorp 12.21.6 with Firefox 162.0.1 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3326\n* Isolate Daylight OS signing with shared SignPath and Developer ID by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3329\n* Verify every installed Windows EXE and DLL before assembling a release by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3334\n* Assemble universal Daylight and prepare full updates from OS-signed products by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3333\n* Use the verified PGO build of Firefox 162.0.1 for Floorp 12.21.6 by @Ryosuke-Asano in https://github.com/Floorp-Projects/Floorp/pull/3337\n\n\n**Full Changelog**: https://github.com/Floorp-Projects/Floorp/compare/v12.21.5...v12.21.6",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "floorp-windows-x86_64.installer.exe",
-        "size": 121146760,
-        "sha256": "098a4c75f2e834d3cb8bc991f32cc01b0f8ea6bf89d8c99ceee63536133650f7",
-        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-windows-x86_64.installer.exe",
+        "size": 121231864,
+        "sha256": "e66d3235ddca40e553886a1ed520d2bc90c8bdf2f157cdce181ff8c9e58cb792",
+        "official": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-windows-x86_64.installer.exe",
         "mirrors": []
       }
     ],
