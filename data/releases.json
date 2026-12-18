@@ -4551,20 +4551,20 @@
     "mirrored": false
   },
   "wetype": {
-    "version": "3.0.4.16",
-    "released": "2026-12-08",
+    "version": "3.0.4.27",
+    "released": "2026-12-18",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.4.16",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.4.27",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "WeTypeSetup_3.0.4.16_3.exe",
+        "file": "WeTypeSetup_3.0.4.27_3.exe",
         "size": null,
-        "sha256": "e77bbc9264aa0464e0b2f0846d19915000401fa79082b04755e9e99f6a876f3c",
-        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.4.16_3.exe",
+        "sha256": "1627ebbba98cb154ab7dcc028500d93a11d568f357630f9939632e267711ef99",
+        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.4.27_3.exe",
         "mirrors": []
       }
     ],
@@ -5499,20 +5499,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.1.3.7",
-    "released": "2026-12-09",
+    "version": "1.2.0.15",
+    "released": "2026-12-18",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.1.3.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.0.15",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.1.3.7_release.exe",
+        "file": "DoubaoIME_Installer_1.2.0.15_release.exe",
         "size": null,
-        "sha256": "8307995a62d957f4231e0982438e90d371d0874d6b6988fe28bdb20bdb9a909a",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.1.3.7_release.exe",
+        "sha256": "111e6183cbf67d59231dea2329dd2ac675be548de909c00c06da2be2e1c59cab",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.0.15_release.exe",
         "mirrors": []
       }
     ],
