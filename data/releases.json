@@ -788,10 +788,10 @@
     "source": "winget"
   },
   "edge": {
-    "version": "156.0.4314.58",
+    "version": "159.0.4402.70",
     "released": "",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge/156.0.4314.58",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge/159.0.4402.70",
     "changelog": "",
     "downloads": [
       {
@@ -800,8 +800,8 @@
         "portable": false,
         "file": "MicrosoftEdgeEnterpriseX64.msi",
         "size": null,
-        "sha256": "784051ebfcc8b28569127f381d515766866c4925312d35c52293382b97eef2fb",
-        "official": "https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseX64.msi",
+        "sha256": "6c6096d6b599bc4d1b7b4b7eadc6ff8b727c7b3f31f2c01fe153e4467b9df261",
+        "official": "https://download.microsoft.com/download/95817642-04c6-4382-ac01-c00310522ce2/MicrosoftEdgeEnterpriseX64.msi",
         "mirrors": []
       }
     ],
@@ -2372,20 +2372,20 @@
     "source": "winget"
   },
   "ollama": {
-    "version": "0.40.23",
-    "released": "2026-12-14",
+    "version": "0.40.24",
+    "released": "2026-12-17",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-    "changelog": "## Nemotron 3.5 Decision 8B\r\n\r\nNVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.\r\n\r\n```\r\nollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\"\r\n```\r\n\r\n## Clef 2\r\n\r\nCloudflare's [clef-2](https://ollama.com/library/clef-2) is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download.\r\n\r\n```\r\nollama run clef-2 \"Invoice from Acme: total 1,250 USD, status overdue.\" \\\r\n  --ask \"Is the total above 1000 USD?\"\r\n```\r\n\r\nNote: clef-2 is supported on Apple silicon in this release.\r\n\r\n## D3.1 Nano\r\n\r\nThe vLLM Semantic Router team's [d3.1-nano](https://ollama.com/library/d3.1-nano) is now supported locally in Ollama. It is a 2.2B decision model that answers multiple-choice, yes-or-no and rating questions about text and images. It is a 2.6 GB download.\r\n\r\n```\r\nollama run d3.1-nano 'The order arrived yesterday, but the screen is cracked. Please refund the purchase.' \\\r\n  --ask 'Which team should handle this ticket?' \\\r\n  --choice returns='Damaged items and returns' \\\r\n  --choice billing='Incorrect charges and invoices' \\\r\n  --choice technical='Software troubleshooting' \\\r\n  --format json\r\n```\r\n\r\n## What's Changed\r\n\r\n* Faster Qwen4, Qwen3.8 Flash Next, Qwen 3.6 and Qwen 3.5 on Apple silicon by [@dhiltgen](https://github.com/dhiltgen) in [#20340](https://github.com/ollama/ollama/pull/20340), [#20342](https://github.com/ollama/ollama/pull/20342) and [#20343](https://github.com/ollama/ollama/pull/20343)\r\n* GGUF models now report an error when a reply is cut off, instead of showing it as complete by [@milennalim](https://github.com/milennalim) in [#20107](https://github.com/ollama/ollama/pull/20107)\r\n* Better tool calling with Nemotron Bolt models by [@pdevine](https://github.com/pdevine) in [#20464](https://github.com/ollama/ollama/pull/20464)\r\n* SDKs generated from the OpenAPI spec now include timing and token counts for chat streams by [@ltianyi992](https://github.com/ltianyi992) in [#16218](https://github.com/ollama/ollama/pull/16218)\r\n* New docs for audio transcription, Teams and API error codes by [@anra8571](https://github.com/anra8571) in [#20369](https://github.com/ollama/ollama/pull/20369), [#20395](https://github.com/ollama/ollama/pull/20395) and [#20368](https://github.com/ollama/ollama/pull/20368)\r\n* Updated MLX and llama.cpp by [@dhiltgen](https://github.com/dhiltgen) in [#20488](https://github.com/ollama/ollama/pull/20488) and [#20489](https://github.com/ollama/ollama/pull/20489)\r\n\r\n## New Contributors\r\n* @ltianyi992 made their first contribution in https://github.com/ollama/ollama/pull/16218\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.22...v0.40.23-rc0",
+    "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "changelog": "## MolmoWeb2\r\n\r\nAi2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\r\n\r\n```\r\nollama pull molmoweb2:9b\r\n```\r\n\r\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\r\n\r\n## What's Changed\r\n\r\n* Clef 2 now runs on Windows and Linux by [@dhiltgen](https://github.com/dhiltgen) in [#20602](https://github.com/ollama/ollama/pull/20602)\r\n* `ollama launch pi` now sets up Pi through the Ollama plugin by [@hoyyeva](https://github.com/hoyyeva) in [#19798](https://github.com/ollama/ollama/pull/19798)\r\n* More reliable tool calling through the OpenAI-compatible API by [@Sampsonyu](https://github.com/Sampsonyu) in [#20564](https://github.com/ollama/ollama/pull/20564) and [@milennalim](https://github.com/milennalim) in [#20587](https://github.com/ollama/ollama/pull/20587)\r\n* Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by [@jaingaurav](https://github.com/jaingaurav) in [#20597](https://github.com/ollama/ollama/pull/20597)\r\n* Fixed a crash when loading Qwen4 with a draft model on Apple silicon by [@jaingaurav](https://github.com/jaingaurav) in [#20592](https://github.com/ollama/ollama/pull/20592)\r\n* Better memory tracking on macOS by [@Lanqiao-Luca](https://github.com/Lanqiao-Luca) in [#19897](https://github.com/ollama/ollama/pull/19897)\r\n* Updated dependencies by [@pdevine](https://github.com/pdevine) in [#20635](https://github.com/ollama/ollama/pull/20635)\r\n\r\n## New Contributors\r\n* @Sampsonyu made their first contribution in https://github.com/ollama/ollama/pull/20564\r\n* @Lanqiao-Luca made their first contribution in https://github.com/ollama/ollama/pull/19897\r\n* @jayd609 made their first contribution in https://github.com/ollama/ollama/pull/20606\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "OllamaSetup.exe",
-        "size": 2111474664,
-        "sha256": "ab11abbbec528719564035320b059156dce1b5b7812c36c0c5ca7c581ca35e99",
-        "official": "https://github.com/ollama/ollama/releases/download/v0.40.23/OllamaSetup.exe",
+        "size": 2080988552,
+        "sha256": "6de987ad5e448e57c198ced2e08bdbae612c622689590c9211cdae5ce350e3bb",
+        "official": "https://github.com/ollama/ollama/releases/download/v0.40.24/OllamaSetup.exe",
         "mirrors": []
       },
       {
@@ -2393,9 +2393,9 @@
         "platform": "Windows",
         "portable": true,
         "file": "ollama-windows-amd64.zip",
-        "size": 1819531063,
-        "sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
-        "official": "https://github.com/ollama/ollama/releases/download/v0.40.23/ollama-windows-amd64.zip",
+        "size": 1784363396,
+        "sha256": "facd06d85ff7375a14e8f32a0b32295357a8325500090b7768ab3d3b05dbda7d",
+        "official": "https://github.com/ollama/ollama/releases/download/v0.40.24/ollama-windows-amd64.zip",
         "mirrors": []
       }
     ],
@@ -5249,20 +5249,20 @@
     "mirrored": false
   },
   "zen-browser": {
-    "version": "1.26b",
-    "released": "2026-12-10",
+    "version": "1.27b",
+    "released": "2026-12-18",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/zen-browser/desktop/releases/tag/1.26b",
-    "changelog": "# Zen Stable Release\n\n\n## Security\n- https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/\n\n## New Features\n- Updated to Firefox 162.0\n- Split views have been reworked! Each pane now has its own toolbar with its address, site information and a layout menu to move panes, add a split on any side, separate a tab, or switch between stacked and side by side layouts.<br/><br/>Pane toolbars take the color of their page, which can be turned off in Settings.\n- Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.\n- Introducing Developer Mode! Pages served from localhost now show a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor. It can be turned off for any site from its site information panel.\n- On macOS, right-clicking text now selects the word or link under the pointer, like other macOS apps.\n- On macOS, \"Use Selection for Find\" (Cmd+E) is now in the Edit menu.\n\n## Fixes\n- Fixed bookmark menus being empty on macOS Tahoe. ([#17043](https://github.com/zen-browser/desktop/issues/17043))\n- Fixed the floating search bar being very laggy. ([#16671](https://github.com/zen-browser/desktop/issues/16671))\n- Fixed pressing Ctrl+B twice in sites like Google Docs opening the bookmarks sidebar. ([#17028](https://github.com/zen-browser/desktop/issues/17028))\n- Fixed 1Password not autofilling logins in Little Zen. ([#17030](https://github.com/zen-browser/desktop/issues/17030))\n- Little Zen no longer opens with the sidebar that is open in the main window. ([#17076](https://github.com/zen-browser/desktop/issues/17076))\n- Fixed tabs moved from Little Zen to a space missing from session restore. ([#17087](https://github.com/zen-browser/desktop/issues/17087))\n- The Little Zen address bar can now be dragged to move the window without selecting the URL. ([#17061](https://github.com/zen-browser/desktop/issues/17061))\n- Pinned split views now show the unload button on hover. ([#16182](https://github.com/zen-browser/desktop/issues/16182))\n- Muted tabs now show a slashed speaker icon, making them easier to tell apart from playing tabs. ([#17012](https://github.com/zen-browser/desktop/issues/17012))\n- Fixed Live Folders sometimes showing outdated results. ([#17107](https://github.com/zen-browser/desktop/issues/17107))\n- Fixed the loading bar reacting to tabs loading in the background. ([#17125](https://github.com/zen-browser/desktop/issues/17125))\n- Fixed the page jumping out of view while typing on some sites, such as the New York Times crossword.\n- Fixed context menu items sometimes appearing blank after an update.\n- Fixed address bar results covering the address bar in macOS full screen when the menu bar is shown.\n- Fixed some HDR videos looking washed out in full screen on Windows with a non-HDR display.\n- Windows are now restored to their saved positions on GNOME 51 and later.\n- More bug fixes and improvements.\n",
+    "release_url": "https://github.com/zen-browser/desktop/releases/tag/1.27b",
+    "changelog": "# Zen Stable Release\n\n\n## Security\n- https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/\n\n## New Features\n- Updated to Firefox 162.0.1\n- Introducing Integrations! Hover a pinned tab or an Essential to see what's new on it without switching tabs: upcoming events on Google Calendar, unread mail on Gmail, recent pages on Notion and recent files on Figma. You can also create a new event, message, page or file right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, with a button to join it once it starts. Pull requests in a GitHub Live Folder show their status and checks when hovered.<br/><br/>Integrations use each tab's own session, so nothing is sent anywhere else. Each one can be turned on or off in Settings > Integrations.\n- Introducing site search! Type the name or address of a site like YouTube, GitHub, Reddit or Wikipedia in the address bar and press Tab to search it directly. It also works with your installed search engines and their keywords.\n- Split views can now be added to Essentials! Add them from the tab context menu or by dragging them into Essentials, and they show up as a single tile with the icons of each pane.\n- Added \"Pin to Folder\" actions to the command bar. Press Ctrl+L (Cmd+L on macOS), type \"pin\" and part of a folder's name to move the current tab straight into that folder, even in another space.\n- Added a \"Rename Tab\" keyboard shortcut. It has no key by default and can be set in Settings.\n\n## Fixes\n- Fixed a crash when renaming a tab. ([#16537](https://github.com/zen-browser/desktop/issues/16537))\n- Fixed dragging Little Zen by its address bar opening the address for editing when released. ([#17199](https://github.com/zen-browser/desktop/issues/17199))\n- Fixed the floating address bar leaving an empty box behind when resizing a new window. ([#17212](https://github.com/zen-browser/desktop/issues/17212))\n- Fixed the \"Add New Container\" popup being unusable when the window is maximized. ([#17229](https://github.com/zen-browser/desktop/issues/17229))\n- Fixed the compact mode sidebar staying open while a tooltip is shown. ([#16525](https://github.com/zen-browser/desktop/issues/16525))\n- Fixed the split preview staying open on the wrong side after quickly dragging a tab out of the sidebar. ([#17203](https://github.com/zen-browser/desktop/issues/17203))\n- Fixed the Bookmarks sidebar shifting off screen when entering a split view with the sidebar on the right. ([#17261](https://github.com/zen-browser/desktop/issues/17261))\n- The Library now notices downloaded files that were moved or deleted outside of Zen. ([#15913](https://github.com/zen-browser/desktop/issues/15913))\n- Fixed RSS 1.0 Live Folders, such as Nature and Slashdot, loading empty. ([#13952](https://github.com/zen-browser/desktop/issues/13952))\n- Fixed spaces imported from Arc having their pinned tabs in reverse order and their folders at the end. ([#17301](https://github.com/zen-browser/desktop/issues/17301))\n- Fixed closed windows sometimes staying in memory on macOS. ([#17210](https://github.com/zen-browser/desktop/issues/17210))\n- Fixed Zen sometimes freezing for up to 30 seconds after starting on Windows, most often after an update.\n- Fixed the screen sharing prompt listing every open tab, making it hard to find a window or screen to share.\n- Fixed MitID chip security keys not being detected on Linux.\n- Fixed the macOS Now Playing widget not showing the playback position and duration after seeking in videos.\n- More bug fixes and improvements.\n\n## Changes\n- The \"Move Tab\" context menu has been cleaned up. It now lists your spaces grouped by profile, and each space lets you move tabs to its pinned tabs, today's tabs or any of its folders. The separate \"Move to Folder\" menu has been merged into it.\n- The developer toolbar is no longer shown in Little Zen, which already shows the page address.\n",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
         "file": "zen.installer.exe",
-        "size": 121201008,
-        "sha256": "e56c9805ceacc0758cc9640b12ec93f8adfc75db82c7c8f918af773677418846",
-        "official": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer.exe",
+        "size": 113814416,
+        "sha256": "bc05cf0804a07588e155ebe148a7b7382b1b458aab5466c7ff6e88efcf4815e4",
+        "official": "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.installer.exe",
         "mirrors": []
       }
     ],
@@ -5751,20 +5751,20 @@
     "mirrored": false
   },
   "obtainium": {
-    "version": "1.7.5",
-    "released": "2026-11-23",
+    "version": "1.7.6",
+    "released": "2026-12-18",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.5",
-    "changelog": "## What's Changed\r\n* Translation: Update hu.json by @summoner001 in https://github.com/ImranR98/Obtainium/pull/3480\r\n* Update ru.json by @solokot in https://github.com/ImranR98/Obtainium/pull/3483\r\n* Update German translation for deselect message by @jgkirschbaum in https://github.com/ImranR98/Obtainium/pull/3484\r\n* Update uk.json by @PavloPogonets in https://github.com/ImranR98/Obtainium/pull/3485\r\n* Root installer: install into profile Obtainium runs in, not the foreground user by @wiyba in https://github.com/ImranR98/Obtainium/pull/3487\r\n* Update farsroid API by @facaikotei in https://github.com/ImranR98/Obtainium/pull/3489\r\n* Translation: Update es.json by @Dio77799 in https://github.com/ImranR98/Obtainium/pull/3503\r\n* Translation: Update fr.json by @Manavagg2003 in https://github.com/ImranR98/Obtainium/pull/3506\r\n* Translation: Update nl.json by @Manavagg2003 in https://github.com/ImranR98/Obtainium/pull/3507\r\n* Translation: Update it.json by @Manavagg2003 in https://github.com/ImranR98/Obtainium/pull/3508\r\n* Translation: Update pt.json by @Manavagg2003 in https://github.com/ImranR98/Obtainium/pull/3509\r\n* Allow parentheses in HTML source link extraction (#3497) by @Manavagg2003 in https://github.com/ImranR98/Obtainium/pull/3512\r\n* l10n(sv): translate common update actions by @yeager in https://github.com/ImranR98/Obtainium/pull/3516\r\n* l10n(sv): translate app list actions by @yeager in https://github.com/ImranR98/Obtainium/pull/3517\r\n* Show updates for pseudo-versioned apps when downgrades are hidden by @ibrahim-iqbal in https://github.com/ImranR98/Obtainium/pull/3524\r\n* Add an optional refresh button for phones (#698) by @DevShoaib78 in https://github.com/ImranR98/Obtainium/pull/3535\r\n* Open an app's page from Settings > App info > App details (SHOW_APP_INFO) by @sybenx in https://github.com/ImranR98/Obtainium/pull/3536\r\n* l10n(sv): translate update health interface by @yeager in https://github.com/ImranR98/Obtainium/pull/3519\r\n* l10n(sv): translate import and export messages by @yeager in https://github.com/ImranR98/Obtainium/pull/3520\r\n* l10n(sv): translate source status interface by @yeager in https://github.com/ImranR98/Obtainium/pull/3521\r\n* l10n(sv): translate signing certificate verification by @yeager in https://github.com/ImranR98/Obtainium/pull/3522\r\n* l10n(sv): translate category and app actions by @yeager in https://github.com/ImranR98/Obtainium/pull/3518\r\n* Add setting to toggle update checks for system-disabled apps by @VVispy in https://github.com/ImranR98/Obtainium/pull/3539\r\n* By @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3541:\r\n    * Preserve tracked versions when importing pseudo-versioned apps (#3531)\r\n    * Harden app imports against path traversal and package-ID bypasses (#3527)\r\n    * Use neutral update-health wording for stale-only flags (#3511)\r\n    * Support GitHub Enterprise API URLs and scope overridden-host credentials (#3500)\r\n    * Flush app JSON writes before renaming to reduce corruption risk (#3492)\r\n    * Accept signing-key rotation lineages during install verification (#3490)\r\n    * Fall back to internal cache when external storage is unwritable (#3488)\r\n    * Cache F-Droid repository indexes and revalidate with ETag/Last-Modified (#3486)\r\n    * Bypass the low-target-SDK install block for legacy root installs (#3478)\r\n    * Paginate Forgejo releases so Codeberg filters can reach older stable builds (#3533)\r\n* Translation: Update hu.json by @summoner001 in https://github.com/ImranR98/Obtainium/pull/3543\r\n* Fix TV focus ring shapes by @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3545\r\n* Translation: Complete and update French localization (fr.json) by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3529\r\n\r\n## New Contributors\r\n* @jgkirschbaum made their first contribution in https://github.com/ImranR98/Obtainium/pull/3484\r\n* @PavloPogonets made their first contribution in https://github.com/ImranR98/Obtainium/pull/3485\r\n* @wiyba made their first contribution in https://github.com/ImranR98/Obtainium/pull/3487\r\n* @Dio77799 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3503\r\n* @Manavagg2003 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3506\r\n* @yeager made their first contribution in https://github.com/ImranR98/Obtainium/pull/3516\r\n* @ibrahim-iqbal made their first contribution in https://github.com/ImranR98/Obtainium/pull/3524\r\n* @DevShoaib78 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3535\r\n* @sybenx made their first contribution in https://github.com/ImranR98/Obtainium/pull/3536\r\n* @VVispy made their first contribution in https://github.com/ImranR98/Obtainium/pull/3539\r\n* @Mickael81 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3529\r\n\r\n**Full Changelog**: https://github.com/ImranR98/Obtainium/compare/v1.7.4...v1.7.5",
+    "release_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
+    "changelog": "## What's Changed\r\n* Rework version settings and read real APK versions (#2348) by @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3620\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3546\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3549\r\n* Update ja.json by @bluefly000 in https://github.com/ImranR98/Obtainium/pull/3558\r\n* Add TV installation note by @dav-hofmann in https://github.com/ImranR98/Obtainium/pull/3591\r\n* Apply the minimum update age to apps that have no release yet by @uveshm003 in https://github.com/ImranR98/Obtainium/pull/3555\r\n* Fix architecture filter treating every APK as universal when the app name contains \"universal\" (#3556) by @mohamedmajid91 in https://github.com/ImranR98/Obtainium/pull/3565\r\n* Normalize official F-Droid package URLs (#3584) by @ArtemChikolaev in https://github.com/ImranR98/Obtainium/pull/3600\r\n* Prefer the device's primary ABI in F-Droid repo selection (#3246) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3603\r\n* Collapse groups on startup only after the apps have loaded by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3608\r\n* Clear the selection after moving selected apps to another category by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3609\r\n* Match release tags that carry a channel label before the version by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3610\r\n* Make the app detail header card an open-app control (#3562) by @sharifmdathar in https://github.com/ImranR98/Obtainium/pull/3563\r\n* Add an option to hide non-installed apps in Update health (#3581) by @DevShoaib78 in https://github.com/ImranR98/Obtainium/pull/3599\r\n* Add an update health check for apps without an expected certificate hash (#3592) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3605\r\n* Add an update health check for apps left with several APKs (#3579) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3606\r\n* Add a monochrome colour scheme by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3612\r\n* Reuse GitHub requests across apps in an update batch by @Obegg in https://github.com/ImranR98/Obtainium/pull/3576\r\n* Share apps directly with Verified Apps without share sheet by @alicemarquez in https://github.com/ImranR98/Obtainium/pull/3574\r\n* Share a signing certificate hash by tapping it (#3572) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3604\r\n* Add settings for the remove dialog's default choices by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3611\r\n* Add \"Skip this version\" to the app page (#3587) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3607\r\n* Update renamed and removed names in the developer guide by @rawsun007 in https://github.com/ImranR98/Obtainium/pull/3588\r\n* Make the in-app source webpage follow the app theme (#3590) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3618\r\n* i18n(zh-Hant-TW): complete and refine Traditional Chinese translations by @NeKoOuO in https://github.com/ImranR98/Obtainium/pull/3557\r\n* Update uk.json by @PavloPogonets in https://github.com/ImranR98/Obtainium/pull/3560\r\n* Translation: Complete Arabic localization (ar.json) by @NaderEmad9 in https://github.com/ImranR98/Obtainium/pull/3595\r\n* Hold background updates while the app is in use by @poodle64 in https://github.com/ImranR98/Obtainium/pull/3568\r\n* By @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3627:\r\n    * Fix install session leaks in android_package_installer (#3538)\r\n    * Make Android version codes deterministic and monotonic (#3550)\r\n    * Pin HCPP manifest metadata for reproducible builds (#3554)\r\n    * Use the Aptoide API instead of scraping Cloudflare-protected app pages (#3561)\r\n    * Refresh installed package info before verification and install decisions (#3571)\r\n    * Allow manual update checks for disabled apps on the detail page (#3585)\r\n    * Replace the system-font toggle with a three-option font setting (#3570)\r\n    * Hash a fixed byte prefix for partial APK versions (#3624)\r\n* Show install errors when updating from the apps list (#3569) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3622\r\n* Translation: Update hu.json by @summoner001 in https://github.com/ImranR98/Obtainium/pull/3623\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3625\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3626\r\n\r\n## New Contributors\r\n* @dav-hofmann made their first contribution in https://github.com/ImranR98/Obtainium/pull/3591\r\n* @uveshm003 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3555\r\n* @mohamedmajid91 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3565\r\n* @ArtemChikolaev made their first contribution in https://github.com/ImranR98/Obtainium/pull/3600\r\n* @Sharique-Hassan-Malik made their first contribution in https://github.com/ImranR98/Obtainium/pull/3603\r\n* @sharifmdathar made their first contribution in https://github.com/ImranR98/Obtainium/pull/3563\r\n* @Obegg made their first contribution in https://github.com/ImranR98/Obtainium/pull/3576\r\n* @alicemarquez made their first contribution in https://github.com/ImranR98/Obtainium/pull/3574\r\n* @rawsun007 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3588\r\n* @shaurya-8055 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3618\r\n* @NeKoOuO made their first contribution in https://github.com/ImranR98/Obtainium/pull/3557\r\n* @NaderEmad9 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3595\r\n* @poodle64 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3568\r\n\r\n**Full Changelog**: ht",
     "downloads": [
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
         "file": "app-arm64-v8a-release.apk",
-        "size": 34089646,
-        "sha256": "dd80da62348d5ad57a8d53ef4247f90d4f58c396a4ab797218ca3eb6d3b96918",
-        "official": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.5/app-arm64-v8a-release.apk",
+        "size": 34351790,
+        "sha256": "0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+        "official": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
         "mirrors": []
       },
       {
@@ -5772,9 +5772,9 @@
         "platform": "Android",
         "portable": false,
         "file": "app-release.apk",
-        "size": 92933557,
-        "sha256": "36a7e1020c27157df61606e8459fbdc6cafba147c045a1110f58d3c8b78678ef",
-        "official": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.5/app-release.apk",
+        "size": 93769141,
+        "sha256": "9f8be917849198960fd39b27de45a57db254dc40387b3a82ce1d2807ec6e647b",
+        "official": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
         "mirrors": []
       }
     ],
@@ -6151,50 +6151,50 @@
     "mirrored": false
   },
   "sing-box": {
-    "version": "1.14.9",
-    "released": "2026-12-11",
+    "version": "1.14.10",
+    "released": "2026-12-18",
     "verified": "2026-12-18",
-    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.9",
-    "changelog": "## :memo: Release Notes\n\n* iOS/tvOS: Reject `tun.loopback_address` in App Store builds\n* Fixes and improvements",
+    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.10",
+    "changelog": "## :memo: Release Notes\n\n* Remove CCM and OCM services **1**\n* Drop 32-bit builds of the desktop clients **2**\n* Fixes and improvements\n\n**1**:\n\nThis usage has no value; use ADE instead. Both services have long been unable to work properly and carry risks.\n\nSee [Deprecated](https://sing-box.sagernet.org/deprecated/#ccm-and-ocm-services).\n\n**2**:\n\nDesktop client builds for Windows x86 and Linux armv7l are no longer provided because Electron has dropped support for both platforms.\n",
     "downloads": [
       {
         "label": "Windows x64 · 图形客户端 SFW",
         "platform": "Windows",
         "portable": false,
-        "file": "SFW-1.14.9-x64.exe",
-        "size": 115598856,
-        "sha256": "00b75da59df7a2dec6ffb2002b829c8506c639c624bb31009558632b6364118f",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-x64.exe",
+        "file": "SFW-1.14.10-x64.exe",
+        "size": 132424008,
+        "sha256": "c2673ee6bb86ff07f167c203d725f31ea02d389a428be9378eb4ead3b51b4836",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFW-1.14.10-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 命令行 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "sing-box-1.14.9-windows-amd64.zip",
-        "size": 33253213,
-        "sha256": "51fe912f6b357aca1863a747e9e521603c922fdc1557eecbef5f1271186c76f1",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip",
+        "file": "sing-box-1.14.10-windows-amd64.zip",
+        "size": 31424990,
+        "sha256": "d7511909646e200c4e37ca518755d9c111d890eb41db7314e88c92c5f8005a77",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-amd64.zip",
         "mirrors": []
       },
       {
         "label": "Android · SFA 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "SFA-1.14.9-universal.apk",
-        "size": 128839384,
-        "sha256": "0fe559b9603bc8d486c402c8bc60ace2f4f10418d6c9928af6762b91e65f654c",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-universal.apk",
+        "file": "SFA-1.14.10-universal.apk",
+        "size": 129077971,
+        "sha256": "5690280f293a7bec5e715cd7d8043aec35da34f6a3a899c016438a1ea351226d",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-universal.apk",
         "mirrors": []
       },
       {
         "label": "macOS · 图形客户端 SFM（通用 PKG）",
         "platform": "macOS",
         "portable": false,
-        "file": "SFM-1.14.9-Universal.pkg",
-        "size": 104664074,
-        "sha256": "29f472e685fc05d031066bf1df8dcdde46837ce69cc3da8ead99bef4b5eb86a5",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Universal.pkg",
+        "file": "SFM-1.14.10-Universal.pkg",
+        "size": 104656365,
+        "sha256": "ec492e25a67998d3c6eaf68e0c6eaa7316a0b71cecc84cf594a28af1b1c76baa",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Universal.pkg",
         "mirrors": []
       }
     ],
