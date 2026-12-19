@@ -850,30 +850,30 @@
     "mirrored": false
   },
   "motrix": {
-    "version": "2.6.1",
-    "released": "2026-12-15",
+    "version": "2.7.1",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.6.1",
-    "changelog": "# Motrix 2.6.1\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/v2.6.1/docs/release-notes/2.6.1.zh-CN.md)\n\n## Security update\n\n**Upgrade the Desktop app or Server that receives downloads from paired tools.** Updating the CLI alone does not install this fix.\n\nIf you use a paired CLI or agent, check the directory your automation passes to `--save-dir`.\n\n- On Desktop, use the existing default download folder. You can find it in **Settings → Downloads**. A local CLI using the machine owner's credential can still choose a different folder.\n- On Server, use a directory under one of the configured download roots. Without configured roots, paired clients can use only the existing default folder.\n- Provide a single filename when naming a download. Motrix checks the name and destination before it starts the transfer.\n\nIf you cannot upgrade right away, revoke untrusted pairings or turn off external client connections.\n\n## Upgrade and installation\n\nBack up your profile and downloads before upgrading. The engine still uses SQLite **schema 6**. Keep any pre-upgrade database backup if you may need to return to an older engine. For Motrix v1, follow the [migration guide](https://github.com/agalwood/Motrix/blob/v2.6.1/docs/legacy-migration.md).\n\nDesktop builds support macOS 13 or later, Windows 10 or later, and Linux on x64 and ARM64. Official macOS packages require signing and notarization. Windows NSIS installers and ZIP archives are unsigned and may trigger SmartScreen. Download them from the official release.\n\nBoth the stable and beta update feeds receive 2.6.1. Snap availability depends on Store promotion. Flatpak bundles and Native Host companions are separate downloads.\n\nServer images are `docker.io/motrixapp/motrix-server:2.6.1` and `ghcr.io/agalwood/motrix-server:2.6.1`. The `2.6`, `2`, `stable` and `latest` aliases advance after runtime verification. See the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.6.1/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.6.0...v2.6.1)\n\n\n## What's Changed\n* chore(release): prepare 2.6.1 by @agalwood in https://github.com/agalwood/Motrix/pull/2634\n\n\n**Full Changelog**: https://github.com/agalwood/Motrix/compare/v2.6.0...v2.6.1",
+    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.7.1",
+    "changelog": "# Motrix 2.7.1\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/v2.7.1/docs/release-notes/2.7.1.zh-CN.md)\n\n## Changes since 2.6.1\n\n- **Task creation and batch naming:** Keep the filename field directly editable without expanding Advanced options for single links, and add a numbered batch rename toggle with a live preview popover in link order. Explicit names are preserved across partial retries and skip the global filename template.\n- **macOS launch behavior:** Read the macOS login-item launch flag after Electron processes the launch event so the start-hidden preference is honored at login, while keeping the initial argv snapshot on Windows and Linux.\n- **Security hardening:**\n  - **Plugin FFmpeg sandboxing:** Remove raw FFmpeg argument passthrough from the plugin bridge, confine structured FFmpeg capability inputs and outputs to authorized task files, staging directories, and plugin storage with canonical non-symlink checks, and lock FFmpeg invocations to local file protocols, allowlisted formats and codecs, and a sanitized environment.\n  - **HTTP headers and filenames:** Validate HTTP header names and values against RFC 9110 and reject control characters, CR/LF/NUL, lone surrogates, and Unicode line separators across task creation, bridge handlers, extension replay, plugin hooks, segment downloads, and the aria2 adapter. Tighten filename validation against leading or trailing whitespace and bidi overrides, assert engine output paths stay within the save directory, and block reserved path/hook keys in extra engine options.\n  - **Headless server path defaults:** Confine bare-Node Server downloads to the configured default save directory when `MOTRIX_ALLOWED_SAVE_DIRS` is unset (with a startup warning), reject explicitly empty `MOTRIX_ALLOWED_SAVE_DIRS` values, keep empty NAS root lists closed by default, and preserve strict default-only confinement for paired clients without explicit allowed roots.\n- **Dependencies and release packaging:** Update Electron to 45.8.1 (with matching release finalization SHA-256 digests), `@motrix/mdxp` to 0.10.1, TypeScript to 7.1.2, Vite to 8.4.4, Fastify to 5.12.10, ws to 8.23.3, pnpm to 12.30.1, and compatible UI, routing, localization, and test dependencies. `vscode-jsonrpc` remains on `^9.0.3`.\n\n## Upgrade and installation\n\n**Back up your profile and downloads before upgrading.** The bundled engine continues to use SQLite **schema 6**. Keep any pre-upgrade database backup if you may need to return to an older engine. For Motrix v1, follow the [migration guide](https://github.com/agalwood/Motrix/blob/v2.7.1/docs/legacy-migration.md).\n\nIf you run the bare-Node headless server without `MOTRIX_ALLOWED_SAVE_DIRS`, Motrix now confines downloads to the default save directory by default. Set `MOTRIX_ALLOWED_SAVE_DIRS` explicitly if you want to allow additional save directories.\n\nDesktop builds support macOS 13 or later, Windows 10 or later, and Linux on native x64 and ARM64. Official macOS packages require signing and notarization. Windows NSIS installers and ZIP archives are unsigned and may trigger SmartScreen; download them from the official release.\n\nBoth the stable (`latest*.yml`) and beta (`beta*.yml`) update feeds receive 2.7.1. Snap availability depends on Store publication to edge and promotion through candidate to stable. Flatpak bundles and Native Host companions are separate downloads.\n\nServer images are `docker.io/motrixapp/motrix-server:2.7.1` and `ghcr.io/agalwood/motrix-server:2.7.1`. After multi-platform runtime verification, the `2.7`, `2`, `stable`, and `latest` aliases advance to the verified digest. See the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.7.1/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.6.1...v2.7.1)\n\n\n## What's Changed\n* chore(release): prepare 2.7.1 by @agalwood in https://github.com/agalwood/Motrix/pull/2645\n\n\n**Full Changelog**: https://github.com/agalwood/Motrix/compare/v2.7.0...v2.7.1",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Motrix-2.6.1-x64.zip",
-        "size": 141350426,
-        "sha256": "c62406d10494f75d469cbedb9720bd630a4ad764257a5f52e9f8813f4c7cfcb9",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix-2.6.1-x64.zip",
+        "file": "Motrix-2.7.1-x64.zip",
+        "size": 141520122,
+        "sha256": "173581d1bf34ecb9e65f20afb756edc0543923979ab20580bf4d2ddbb10d5517",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Motrix-Setup-2.6.1-arm64.exe",
-        "size": 127453964,
-        "sha256": "b6b7be89b9cfa17a3d8511dfee563db7e1ca6857f33eb7ddc49b7940df86e236",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix-Setup-2.6.1-arm64.exe",
+        "file": "Motrix-Setup-2.7.1-arm64.exe",
+        "size": 127529832,
+        "sha256": "d0a5ff03db0ee2bf8d39a6714384bfe837f31d40cfec1394c9fed441a8660f09",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1-arm64.exe",
         "mirrors": []
       }
     ],
@@ -1488,11 +1488,11 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "17.5",
-    "released": "2026-12-14",
+    "version": "18.1",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/17.5",
-    "changelog": "## [17.5] - 2026-12-14\r\n- Fixed: Minor issue with the updater\r\n- Improved: Performance upgrades",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/18.1",
+    "changelog": "## [18.1] - 2026-12-19\r\n- Hotfix: Reverse Mouse wheel activation bug",
     "downloads": [],
     "mirrored": false
   },
@@ -2125,20 +2125,20 @@
     "mirrored": false
   },
   "vscode": {
-    "version": "1.151.0",
-    "released": "2026-12-15",
+    "version": "1.151.1",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.151.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/1.151.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 用户安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "VSCodeUserSetup-x64-1.151.0.exe",
+        "file": "VSCodeUserSetup-x64-1.151.1.exe",
         "size": null,
-        "sha256": "591833abd37e16767e97630dcd8a3d4695736b0ab813813864553e3c988ecc45",
-        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/VSCodeUserSetup-x64-1.151.0.exe",
+        "sha256": "d83d74ea0a886445c3860b73c7d4ca2ee8c346e89540f0419b4e122f9bb8f4da",
+        "official": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCodeUserSetup-x64-1.151.1.exe",
         "mirrors": []
       }
     ],
@@ -2351,20 +2351,20 @@
     "mirrored": false
   },
   "autohotkey": {
-    "version": "2.0.34",
-    "released": "2026-12-11",
+    "version": "2.0.35",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.34",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.35",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "AutoHotkey_2.0.34_setup.exe",
+        "file": "AutoHotkey_2.0.35_setup.exe",
         "size": null,
-        "sha256": "80fef4ecee94f04942445292c4d44089fd0a02810d7e33158b893027cdafd31a",
-        "official": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe",
+        "sha256": "f2ec36daffff4b3c27985700a9abe9936e1bd09031b2f30d2758bbae7ebdc7da",
+        "official": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe",
         "mirrors": []
       }
     ],
@@ -3326,20 +3326,20 @@
     "mirrored": false
   },
   "wox": {
-    "version": "2.5.2",
-    "released": "2026-12-14",
+    "version": "2.5.3",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.2",
-    "changelog": "Wox now supports sandboxed plugins, so you can review what a plugin needs to access before you install it. You can also save useful results to the launcher homepage, check which plugins are using memory or CPU, and enjoy seasonal holiday decorations. Learn more about sandboxed plugins in [Why Wox Is Adding WebAssembly Plugins](https://www.woxlauncher.com/blog/wasm-plugins.html).\n\n![Wox v2.5.2 Sandboxed Plugins and Plugin Processes cover](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/changelog-v2.5.2-sandboxed-plugins.png)\n\n- Add\n  - [`Sandboxed Plugins`] Install WebAssembly plugins that start with no direct access to your files or network. Review required permissions, choose which optional permissions to grant, and manage file and website access in Settings.\n  - [`Plugin Processes`] Existing Node.js and Python plugins can now start on demand and stop when idle. Turn on **Background running** in a plugin’s settings to keep it running. In **Plugin Processes**, see which plugins are running, check their memory and CPU use, and stop or restart them individually.\n    ![Plugin Processes](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/plugin_processes.png)\n  - [`Homepage`] Use **Add to homepage** to keep supported results alongside frequently used items. Open them from the empty search box, and see updated information for results that support live refresh.\n  - [`Action Panel`] Use actions from installed plugins directly on matching results from other plugins. For example, run a saved Shell command from a file result.\n  - [`Holiday Decorations`] Show seasonal decorations along the top of the launcher during holidays, starting with Winter Snowfall featuring falling snow and growing icicles that occasionally fall and regrow when Wox opens. Enabled by default; you can turn it off in **Settings > UI > Holiday decorations**.\n\n- Improve\n  - [`Launcher`] Choose your own keys for navigating results and actions, clearing the search box, and showing or hiding the preview pane. [#4804](https://github.com/Wox-launcher/Wox/issues/4804) [#4812](https://github.com/Wox-launcher/Wox/pull/4812) [@Tyarel8](https://github.com/Tyarel8)\n  - [`Plugin`] Turn on automatic updates for sandboxed plugins when an update needs no new permissions, and reinstall local `.wox` plugins directly when permissions do not change. Search stays more responsive when you type quickly, and plugin-defined trigger keywords keep working after a plugin goes idle.\n  - [`Language`] Support Arabic as a downloadable language in Settings. [#4783](https://github.com/Wox-launcher/Wox/pull/4783) [@moamen-ui](https://github.com/moamen-ui)\n  - [`AI`] Use the Antigravity CLI (`agy`) as an AI provider in Wox. [#4789](https://github.com/Wox-launcher/Wox/pull/4789) [@Autumn-Whisper](https://github.com/Autumn-Whisper)\n  - [`Clipboard`] Fetch website details only when a copied link is visible in the preview pane. Turn off **Website previews** to see only the copied text.\n  - [`Converter`] Use common currency names in conversions, such as `10k yen to eur` and `10 cad to yuan`. [#4805](https://github.com/Wox-launcher/Wox/issues/4805)\n  - [`Media Player`] Control audio from supported plugins through Media Player, and choose whether the now-playing icon appears in global search.\n  - [`Notes`] Notes moves to a separate plugin. Wox carries over existing note attachments for use with it.\n  - [`Performance`] Reduce memory use during screenshot capture, clipboard image handling, and text recognition on macOS.\n  - [`Hotkey`] Use a standalone Delete hold shortcut on KDE Wayland while keeping a normal tap for Delete.\n\n- Fix\n  - [`Plugin`] Roll back failed sandboxed plugin updates to the previous working version, keep scheduled plugin alarms reliable across restarts, and fix Node.js plugins that lost state after starting.\n  - [`File Search`] Show the correct Windows icons for common file types, preserve icons embedded in individual files, and rebuild the Windows fast index if it can no longer read file changes. [#4766](https://github.com/Wox-launcher/Wox/pull/4766) [#4803](https://github.com/Wox-launcher/Wox/pull/4803) [#4802](https://github.com/Wox-launcher/Wox/pull/4802) [@THUzxj](https://github.com/THUzxj) [@qianlifeng](https://github.com/qianlifeng) [@yiumanlenong](https://github.com/yiumanlenong)\n  - [`Paste`] Deliver pasted text to the previously active window more reliably from Clipboard and AI commands.\n  - [`Screenshot`] Prevent the recording countdown from appearing in recorded videos, and show the reason a screenshot failed when the system provides an error.\n  - [`Privacy`] Keep the running Wox session working when you open Wox again in Privacy Mode.\n  - [`macOS`] Open `wox://` links in the running app when launched from macOS.\n  - [`Linux`] Run the AppImage on distributions without `libfuse2` installed, keep GNOME clipboard and screenshot history working reliably, remember the last monitor selected for GNOME screenshots, and match the Glass toolbar backdrop when GNOME background blur is available. [#4735](https://github.com/Wox-launcher/Wox/issues/4735)\n\n- Store\n  - Plugin\n    - [Desearch](https://github.com/Desearch-ai/desearch-wox) Search the web and open ranked sources with matching passages. [#4786](https://github.com/Wox-launcher/Wox/pull/4786) [@Desearch-ai](https://github.com/Desearch-ai) [@Chkhikvadze](https://github.com/Chkhikvadze)\n    - [1Password](https://github.com/Autumn-Whisper/Wox.Plugin.1Password) Search 1Password vaults and securely copy passwords, usernames, and 2FA codes via 1Password CLI. [#4791](https://github.com/Wox-launcher/Wox/pull/4791) [@Autumn-Whisper](https://github.com/Autumn-Whisper)\n    - [Antigravity](https://github.com/Autumn-Whisper/Wox.Plugin.Antigravity) Search Antigravity conversations, monitor active agents, and open workspaces, artifacts, skills, and plugins. [#4792](https://github.com/Wox-launcher/Wox/pull/4792) [@Autumn-Whisper](https://github.com/A",
+    "release_url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.3",
+    "changelog": "Pin [live widgets](https://www.woxlauncher.com/blog/homepage-widgets.html) to your Wox homepage and run an interactive terminal in the preview pane. Cloud Sync can now sync favorite clipboard images and note attachments with end-to-end encryption.\n\n![Wox v2.5.3 Homepage Widgets cover](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/changelog-v2.5.3-homepage-widgets.png)\n\n- Add\n  - [`Homepage Widgets`] Pin a configurable grid of live cards (up to 5 rows and 20 cards) to the top of your homepage above frequent results, or turn off frequent results for a widget-only start page. Drag, resize, and configure cards in **Settings > General > Start page** (or search `widgets`), with built-in widgets for system load, memory, world clock, exchange rates, target dates, clipboard favorites, media controls, saved shell commands, and plugin processes, plus support for third-party plugin widgets, keyboard navigation, and auto-paging.\n    ![Homepage Widgets](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/homepage_widgets.webp)\n  - [`Interactive Shell`] Open a live terminal right inside the Shell preview (`> `) for Bash, Zsh, PowerShell, and interactive interpreters such as Python and Node.js. Sessions stay open while you browse results, save history grouped by day so you can reopen past sessions and continue working, and include text search, selection, and fullscreen viewing.\n    ![Interactive Shell](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/interactive_shell.webp)\n  - [`Local API`] Turn on the optional token-protected local API in Settings so scripts and local tools can query Wox, run actions, and install plugins without adding entries to your launcher or clipboard history. [#4813](https://github.com/Wox-launcher/Wox/issues/4813)\n\n- Improve\n  - [`Wox Doctor`] Show why `gtk-layer-shell` failed to load on Linux.\n  - [`Cloud Sync`] Sync favorited clipboard images and plugin attachments (such as Note attachments) with end-to-end encryption and on-demand downloads, and check usage or clean up files per plugin under **Cloud Storage** in Settings. Cloud Sync settings also support trials, one-time passes, and redeem codes, strengthen sync encryption and local-only privacy boundaries, and split cross-platform shortcut syncing into separate toggles for launch, query/result, and in-launcher shortcuts.\n    ![Cloud Storage](https://raw.githubusercontent.com/Wox-launcher/Wox/refs/heads/master/screenshots/cloud_sync_storage.webp)\n  - [`AI`] Pass custom JSON request parameters for each AI Command, use OpenAI's Responses API on OpenAI endpoints, and see model capabilities and estimated context usage in AI Chat with manual and automatic conversation compaction. [#4814](https://github.com/Wox-launcher/Wox/issues/4814)\n  - [`Plugin Store`] Filter plugins in `wpm install` by runtime or **Widgets**, reset active store filters in one click, and view star counts, downloads, runtime and widget badges, and widget layout previews in plugin details. Completed updates in `wpm update` now show a checkmark right away.\n  - [`Preview`] Preview PDF, audio, and video files natively in Wox, and view file attachment cards in Markdown notes and documents.\n  - [`Quick Jump`] Independently disable type-to-search or hide the search hint bar in file dialogs while keeping Quick Jump shortcuts active. [#4837](https://github.com/Wox-launcher/Wox/issues/4837)\n  - [`Converter`] Choose a default unit system (**Auto**, **Metric**, or **Imperial**) so conversions without an explicit target unit automatically use your preferred measurement system. [#4826](https://github.com/Wox-launcher/Wox/issues/4826)\n  - [`Calculator`] Support scientific notation expressions such as `2.7e4` and `1.5e-3`. [#4843](https://github.com/Wox-launcher/Wox/issues/4843)\n  - [`Browser`] Connect browser extensions directly through native browser messaging, register only for browsers already installed on macOS and Linux, and show a clear status notice when a browser is unsupported or sandboxed.\n  - [`Feedback`] Preview and include sanitized crash summaries in bug reports so you can report crashes without attaching raw logs or crash dumps. [#4769](https://github.com/Wox-launcher/Wox/issues/4769)\n  - [`Settings`] Read bundled open source licenses offline under **Settings > About > Open Source Licenses**, and give plugin and theme lists more room in a wider Settings window.\n  - [`Performance`] Reduce input and result redraw lag on Linux, and eliminate typing lag in the Windows Shell preview when sessions have long output history.\n  - [`macOS`] Raise the minimum supported macOS version to macOS 13.\n\n- Fix\n  - [`Notes`] Keep underlines, escaped punctuation, and links with parentheses intact when you reopen a note. [#4857](https://github.com/Wox-launcher/Wox/pull/4857) [#4861](https://github.com/Wox-launcher/Wox/pull/4861) [#4863](https://github.com/Wox-launcher/Wox/pull/4863) [@FranprzDev](https://github.com/FranprzDev)\n  - [`Calculator`] Treat the comma in expressions like `pow(2,1000)` as an argument separator and point to the correct error position after non-ASCII characters. [#4850](https://github.com/Wox-launcher/Wox/pull/4850) [@farisbasha](https://github.com/farisbasha) [#4852](https://github.com/Wox-launcher/Wox/pull/4852) [@751836594](https://github.com/751836594)\n  - [`Cloud Sync`] Pause syncing when your session expires, hide Cloud Storage for accounts without access, and prevent crashes when opening damaged encrypted attachments. [#4854](https://github.com/Wox-launcher/Wox/pull/4854) [@751836594](https://github.com/751836594)\n  - [`SVG`] Display icons sized in points or physical units at the correct size and ignore incomplete RGB color values. [#4855](https://github.com/Wox-launcher/Wox/pull/4855) [@FranprzDev](https://github.com/FranprzDev) [#4853](https://github.com/Wox-launcher/Wox/pull/4853) [@751836594](https://github.com/751836594)\n  - [`macOS`] Restore media con",
     "downloads": [
       {
         "label": "Windows x64 · 单文件 EXE",
         "platform": "Windows",
         "portable": true,
         "file": "wox-windows-amd64.exe",
-        "size": 57689392,
-        "sha256": "63efc103ac357e0956e6c949ea2c1fd15a1e253020e206ed25ed8f85d73132a9",
-        "official": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.2/wox-windows-amd64.exe",
+        "size": 63545648,
+        "sha256": "540566258527f4f3c3ade38dd50db3cb382aced292733126ea9772ea902ec1e7",
+        "official": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.3/wox-windows-amd64.exe",
         "mirrors": []
       }
     ],
