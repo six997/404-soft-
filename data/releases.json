@@ -4269,20 +4269,20 @@
     "source": "winget"
   },
   "starship": {
-    "version": "1.28.0",
-    "released": "2026-12-06",
+    "version": "1.28.1",
+    "released": "2026-12-19",
     "verified": "2026-12-19",
-    "release_url": "https://github.com/starship/starship/releases/tag/v1.28.0",
-    "changelog": "## [1.28.0](https://github.com/starship/starship/compare/v1.27.0...v1.28.0) (2026-12-06)\r\n\r\n**Security**: This release contains fixes for GHSA-pm3v-fg6w-qmc6, GHSA-r2hw-7cvg-2mf3, and GHSA-xx2g-fvcw-25r5.\r\n\r\n### Features\r\n\r\n* add support for Scaleway ([#7877](https://github.com/starship/starship/issues/7877)) ([1bd5ed4](https://github.com/starship/starship/commit/1bd5ed4ab48c0804c53140789a4386b058447ff1))\r\n* **aws:** display module when a credential server is in use ([#7874](https://github.com/starship/starship/issues/7874)) ([7dccf39](https://github.com/starship/starship/commit/7dccf39932da719ed3eea50b3c9e7a44777f9f04))\r\n* **battery:** add `paused_symbol` for paused charging state ([#7852](https://github.com/starship/starship/issues/7852)) ([122e31e](https://github.com/starship/starship/commit/122e31e3cfe1a21b96ae537cc22ffdac8c59767d))\r\n* improve rust version detection ([#7769](https://github.com/starship/starship/issues/7769)) ([cd5e597](https://github.com/starship/starship/commit/cd5e59797665e41b650be3fa66cea15dcda9c3d0))\r\n\r\n\r\n### Bug Fixes\r\n\r\n* **cli:** accept negative status code arguments ([#7823](https://github.com/starship/starship/issues/7823)) ([c7d513c](https://github.com/starship/starship/commit/c7d513ce6ae6838249100f246e0d48be45a78294))\r\n* **directory:** apply before_repo_root_style without repo_root_style ([#7928](https://github.com/starship/starship/issues/7928)) ([7a6426e](https://github.com/starship/starship/commit/7a6426ea6a097983dce2c91670f23c598d2fa176))\r\n* **fish:** correct helix keymap name in right prompt ([#7910](https://github.com/starship/starship/issues/7910)) ([#7911](https://github.com/starship/starship/issues/7911)) ([58421c9](https://github.com/starship/starship/commit/58421c94e45ea331f13f9dbd0c721d825199db68))\r\n* **git_commit:** return None on unborn HEAD when repo has no commits ([#7807](https://github.com/starship/starship/issues/7807)) ([a94a596](https://github.com/starship/starship/commit/a94a596c905ffcd55df7e2d043efd25bd1bbfc0c))\r\n* **golang:** trim experiment suffix from Go version ([#7842](https://github.com/starship/starship/issues/7842)) ([a1c7d97](https://github.com/starship/starship/commit/a1c7d9743b29ea7ab15dc0c9b6a39e57ceb5a343))\r\n* improve conditional-formatting across several modules ([#7895](https://github.com/starship/starship/issues/7895)) ([96f5516](https://github.com/starship/starship/commit/96f55161354af8ba03f2fb4e9917c906bb06551d))\r\n* **java:** Capture full Java version ([#7686](https://github.com/starship/starship/issues/7686)) ([950b14d](https://github.com/starship/starship/commit/950b14dbe409ecd3a44a27592b8a5e96a645a3ec))\r\n* **jujutsu:** Support bookmark names JJ surrounds with `\"` on printing ([#7824](https://github.com/starship/starship/issues/7824)) ([be4597d](https://github.com/starship/starship/commit/be4597d0bfac61091b97eabc699814af51490d8f))\r\n* **kubernetes:** show module when detect_env_vars matches alongside a scan config ([#7844](https://github.com/starship/starship/issues/7844)) ([18f5c6a](https://github.com/starship/starship/commit/18f5c6a3450198c2a81228bdb81df4620bc20c47))\r\n* **maven:** detect a project by its .mvn directory again ([#7859](https://github.com/starship/starship/issues/7859)) ([b21ea00](https://github.com/starship/starship/commit/b21ea00de16010a43c5a4843fa866354708ae741))\r\n* **php:** show the version when php is a batch file shim ([#7858](https://github.com/starship/starship/issues/7858)) ([279008f](https://github.com/starship/starship/commit/279008f5eb23e83249e829dbd316df7722c35513))\r\n* preserve queued entries when directory scans time out ([#7925](https://github.com/starship/starship/issues/7925)) ([eb6aed4](https://github.com/starship/starship/commit/eb6aed46bd964c012981cab5d7e4e76b5a235d6d))\r\n* remove terminal control characters from untrusted prompt text ([34258e4](https://github.com/starship/starship/commit/34258e45f7e76d4080ddda0fbf7d393918fea67e))\r\n* **zsh:** avoid glob grouping in ZSH_VERSION check for sh_glob compatibility ([#7806](https://github.com/starship/starship/issues/7806)) ([8cc4307](https://github.com/starship/starship/commit/8cc43075a23b9743055d1b07e98cc22d701ba90b))",
+    "release_url": "https://github.com/starship/starship/releases/tag/v1.28.1",
+    "changelog": "**Security**: This release contains fixes for GHSA-m9f3-8c77-j6v5 and GHSA-2jjw-h2m9-gg6v.\n\n### Fixed\n\n- *(security)* isolate erlang/elixir probes and harden nimble parsing\n- *(status)* treat $symbol as content in conditional groups ([#7960](https://github.com/starship/starship/pull/7960))\n- *(windows)* clear HANDLE_FLAG_INHERIT on starship stdio handles ([#7973](https://github.com/starship/starship/pull/7973))\n- *(hostname)* treat $ssh_symbol as content in conditional groups ([#7982](https://github.com/starship/starship/pull/7982))\n- replace yaml-rust2 with serde-saphyr ([#7945](https://github.com/starship/starship/pull/7945))\n\n### Other\n\n- *(deps)* lock file maintenance ([#7989](https://github.com/starship/starship/pull/7989))\n- *(deps)* update rust crate serde to 1.0.230\n- *(deps)* update rust crate indexmap to 2.15.0\n- *(deps)* lock file maintenance (v1-main) ([#7979](https://github.com/starship/starship/pull/7979))\n- *(deps)* update rust crate which to 8.0.7 ([#7956](https://github.com/starship/starship/pull/7956))\n- *(deps)* update rust crate rand to 0.10.5 (v1-main) ([#7968](https://github.com/starship/starship/pull/7968))\n- *(deps)* update rust crate unicode-segmentation to 1.14.0 (v1-main) ([#7966](https://github.com/starship/starship/pull/7966))\n- *(deps)* update rust crate jiff to 1.1.1\n- *(deps)* update rust crate serde_json to 1.0.157\n- *(deps)* update rust crate jsonc-parser to 0.34.2 ([#7953](https://github.com/starship/starship/pull/7953))\n- *(deps)* update rust crate anstream to 1.0.1 ([#7952](https://github.com/starship/starship/pull/7952))",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "starship-x86_64-pc-windows-msvc.zip",
-        "size": 4918289,
-        "sha256": "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227",
-        "official": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
+        "size": 5464282,
+        "sha256": "902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip",
         "mirrors": []
       },
       {
@@ -4290,9 +4290,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "starship-x86_64-pc-windows-msvc.msi",
-        "size": 6127616,
-        "sha256": "6b88a3f6fdc9950b9cb38a074bc45da8dbb799f24727596a02ac83faef2d0250",
-        "official": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.msi",
+        "size": 6692864,
+        "sha256": "32ac4690fceee61cb7d8e66232d6f8d8cc11fde13e26443fc291729cff371bc9",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.msi",
         "mirrors": []
       }
     ],
