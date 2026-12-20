@@ -3176,30 +3176,30 @@
     "mirrored": false
   },
   "ungoogled-chromium": {
-    "version": "159.0.8154.58-1.1",
-    "released": "2026-12-12",
+    "version": "159.0.8154.107-1.1",
+    "released": "2026-12-20",
     "verified": "2026-12-20",
-    "release_url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/tag/159.0.8154.58-1.1",
+    "release_url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/tag/159.0.8154.107-1.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
-        "size": 207323007,
-        "sha256": "2d0d7967644adf1c96c668bb998fef14ff631c7cfc6ccd9af451a7dd49326d83",
-        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_windows_x64.zip",
+        "file": "ungoogled-chromium_159.0.8154.107-1.1_windows_x64.zip",
+        "size": 207251687,
+        "sha256": "0d30d70c942aa8a9443174f472743bbad57592904d546ef0c9d6b642341979a5",
+        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.107-1.1/ungoogled-chromium_159.0.8154.107-1.1_windows_x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
-        "size": 133816832,
-        "sha256": "8429cd7d1dd5ea17125740231d7fe2f1cab537e30db237e4a96e492a9b2a3949",
-        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
+        "file": "ungoogled-chromium_159.0.8154.107-1.1_installer_x64.exe",
+        "size": 133815808,
+        "sha256": "ab9693d1c32533eb835448c272561a4588b0650a3170513dadba4c2ea950435b",
+        "official": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.107-1.1/ungoogled-chromium_159.0.8154.107-1.1_installer_x64.exe",
         "mirrors": []
       }
     ],
