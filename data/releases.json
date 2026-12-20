@@ -1343,10 +1343,10 @@
     "mirrored": false
   },
   "bandizip": {
-    "version": "8.02",
-    "released": "2026-12-17",
+    "version": "8.03",
+    "released": "2026-12-20",
     "verified": "2026-12-20",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.02",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.03",
     "changelog": "",
     "downloads": [
       {
@@ -1355,7 +1355,7 @@
         "portable": false,
         "file": "BANDIZIP-SETUP-STD-X64.EXE",
         "size": null,
-        "sha256": "57dd0361b19f3a3ab15a7339cbdcbd77acc5d5c119afe5ec3fcd36ba4df7f026",
+        "sha256": "2680c492e62ff3e09d886d5f66f87e0eca96df157bfb074e30b563da11d898a2",
         "official": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
         "mirrors": []
       }
@@ -2402,20 +2402,20 @@
     "mirrored": false
   },
   "cherry-studio": {
-    "version": "2.2.8",
-    "released": "2026-12-10",
+    "version": "2.2.9",
+    "released": "2026-12-20",
     "verified": "2026-12-20",
-    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.8",
-    "changelog": "## Downloads (v2.2.8)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.8 - Inline UI, Agent Sandbox, and Nano Banana 3\n\n✨ New Features\n- [Agent] AI replies in Assistant topics and Agent sessions can now include inline UI such as charts, key figures, progress, status overviews, and short forms whose Button sends your answers as the next message. Turn it off under Settings › Built-in Tools › Inline UI.\n- [Agent] Cherry Support runs local shell commands in a sandbox without asking for approval each time on macOS, on Linux and WSL2 with Bubblewrap and socat, and on Pi Durable through MXC. Commands that need network access or files outside the sandbox ask before leaving it.\n- [Paintings] Added Google Nano Banana 3 (gemini-nano-banana-3) with 8K output, adaptive auto aspect ratios, native transparent backgrounds, direct upscaling that requires a 2K input before 8K, layered SVG output, and a zoomable full-screen mask editor opened from a reference image.\n- [Devices] Device Connections splits Remote Relay from LAN or VPN direct access into independent controls, so both can run side by side with on-demand Relay or LAN QR pairing.\n- [Agent] The command approval card shows the command once with its working directory and lists the matched policy rules by name.\n- [Launchpad] The Usage page can be pinned as an app entry.\n\n🐛 Bug Fixes\n- [Chat] Queued follow-up messages no longer dispatch out of order or pause unexpectedly when another drain trigger fires during an in-flight send.\n- [Chat] Link preview cards load Open Graph images from sites that send a same-origin Cross-Origin-Resource-Policy, and hide broken previews instead of showing a placeholder.\n- [Mini Apps] cherry.storage now handles keys named like Object.prototype properties (such as constructor, toString, and __proto__) without IPC errors, and saved values persist across reads.\n- [Agent] Skills that are restricted to manual selection now work when chosen from the composer skill list, not only when typed as /skill:<name>.\n- [Agent] Pi Durable sessions, including forks, no longer get stuck unable to send, edit, or fork after a failed close.\n- [Agent] Closing a local ACP agent session no longer interrupts approval cancellation.\n- [Agent] Pending tool approvals are re-evaluated immediately when switching permission mode mid-turn.\n- [Agent] Claude Code sessions no longer load personal CLI instructions and rules from ancestor directories.\n- [Agent] The subscription usage panel no longer errors when a session is deleted or trashed.\n- [Agent] Bundled Claude shows its version with self-update prompts disabled, and disabled local agents no longer probe models or accounts while browsing Agent Services.\n- [Agent] The chat input placeholder follows a runtime language switch instead of keeping the previous locale.\n- [Models] Perplexity's built-in preset now uses the Agent API, fixing requests rejected after Perplexity retired the old endpoint, and surfaces verification errors.\n- [Models] AMD GPU Cloud context windows and input types are corrected, and Qwen4 35B-A3B plus three MiniCPM models are added.\n- [Models] The model health-check dialog lists and preselects only enabled models.\n- [MCP] MCP batch and protocol installs no longer fail when a server with the same name already exists.\n- [Notes] The slash-command menu finds commands in Turkish when the query is typed without diacritics.\n- [Notes] Creating a note or folder while a folder is selected, or from its context menu, places it inside that folder instead of the Notes root.\n- [Notes] Notes search counts notes that match both title and content in the \"Name\" total, so the summary matches the per-result labels.\n- [Notes] A stale folder selection is cleared after the folder is renamed or deleted.\n- [UI] Checkboxes, radio buttons, and Markdown task-list controls stay aligned with the first line of wrapped labels.\n- [Knowledge] The Top K default now matches retrieval behavior (10).\n- [Gateway] SSE adapters forward malformed tool-call JSON on string-argument protocols so agents can reject and self-correct instead of aborting the turn, and the gateway refuses to start on a port another instance already serves.\n- [Diagnostics] Cha",
+    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.9",
+    "changelog": "## Downloads (v2.2.9)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.9 - Bug fixes\n\n🐛 Bug Fixes\n- [Chat] When an assistant has no default model, you can now send or regenerate replies with the model you select.\n- [Backup] Nutstore now lists folders beyond the first page when you choose a backup directory.\n- [Knowledge] Long webpage snapshot names no longer end in a broken character when shortened.\n- [Notes] Cancelling an image upload or choosing a different image no longer inserts the previous image when it finishes loading.\n- [Notes] Tab and Shift+Tab now move focus out of the table action menu.\n- [Notes] Turkish command searches now match words containing a dotted capital İ.\n- [Markdown] Single-line `$$...$$` formulas now render as display math in task lists marked with an uppercase X or a tab.\n- [API Gateway] Chat Completions now accepts PDF attachments whose data URLs omit the media type.\n- [Profile] The avatar picker no longer closes immediately when reopened.\n\n</details>\n\n**Full Changelog**: https://github.com/CherryHQ/cherry-studio/compare/v2.2.8...v2.2.9\n",
     "downloads": [
       {
         "label": "Windows x64 · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Cherry-Studio-2.2.8-win-x64-portable.exe",
-        "size": 349918424,
-        "sha256": "7fa80c01e054c008e66c6ec8411beb9a7f711eedfd040881e9197f87e43e8b82",
-        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-x64-portable.exe",
+        "file": "Cherry-Studio-2.2.9-win-x64-portable.exe",
+        "size": 349929008,
+        "sha256": "7d82ac25c02d850e2065bfb125adb1d7ed482a35e07c5966fcfa6466dfa65ee6",
+        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-portable.exe",
         "mirrors": []
       }
     ],
@@ -6011,50 +6011,50 @@
     "mirrored": false
   },
   "clash-party": {
-    "version": "2.0.5",
-    "released": "2026-11-20",
+    "version": "2.0.6",
+    "released": "2026-12-20",
     "verified": "2026-12-20",
-    "release_url": "https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5",
-    "changelog": "# 2.0.5\n\n## 新功能\n\n- 简易模式合并到本地配置，支持直接以 Mihomo YAML 保存配置，并新增本地配置重新加载按钮\n- 新增 MCP 服务，支持配置端口及访问令牌\n- 订阅支持自定义主页，导入时自动填充订阅信息，并支持选择代理组\n- 新增 Tailscale 节点认证通知，可点击通知打开认证链接\n- 新增 InternetData 网络 IP 信息查询源\n- 支持配置可信订阅的 YAML 别名解析上限\n- 新增 Linux 便携 tarball 压缩包\n\n## 优化\n\n- 切换到本地配置时增加 DNS 覆写确认提示\n- 订阅到期日期跟随系统区域格式显示\n- 调整应用会话缓存位置，统一存放到缓存目录\n- 点击标题栏时自动收起已打开的菜单\n\n## 修复\n\n- 修复本地配置未正确继承受控设置、受控设置优先级及出站模式保留问题\n- 修复标准资源中代理集合缺失，以及更新代理集合后代理组未刷新的问题\n- 修复关闭 use-hosts 后仍保留 hosts 覆写的问题\n- 修复未加引号的 REALITY short-id 被错误解析为数字的问题\n- 修复 macOS 启动时 DNS 保护未刷新，以及内核已有权限时重复授权失败的问题\n- 修复 Windows 管理员重启时授权提示异常及取消授权后应用退出的问题\n- 修复 Windows 管理员权限检测超时后错误缓存结果的问题\n- 修复 Windows 内核清理可能影响其他程序或其他用户会话中内核进程的问题\n- 修复旧版 Windows 开机启动任务提示文件不存在的问题\n- 修复 Windows 轻量模式下关机后系统代理未关闭的问题\n- 修复 Windows 绝对资源路径识别及准备脚本路径包含空格时的问题\n\n## 安全\n\n- 限制外部链接可打开的协议\n- 避免原始错误日志泄露订阅令牌\n\n## 其他\n\n- 更新依赖\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-setup.exe) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-setup.exe)\n\n- 便携版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-portable.7z) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-portable.7z) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-portable.7z)\n\n\n#### Windows7/8：\n\n- 安装版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-setup.exe) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-setup.exe)\n\n- 便携版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-portable.7z) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-portable.7z)\n\n\n#### macOS 11+：\n\n- PKG：[Intel](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-x64.pkg) | [Apple Silicon](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-arm64.pkg)\n\n\n#### macOS 10.15+：\n\n- PKG：[Intel](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-x64.pkg) | [Apple Silicon](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-arm64.pkg)\n\n\n#### Linux：\n\n- DEB：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-amd64.deb) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.deb)\n\n- RPM：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x86_64.rpm) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.rpm)\n\n- PACMAN：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.pkg.tar.zst) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.pkg.tar.zst)\n\n- TAR.GZ：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.tar.gz) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.tar.gz)\n\n### 机场推荐：\n- 高性能海外机场，稳定首选：[https://狗狗加速.com](https://party.dginv.click/#/register?code=ARdo0mXx)",
+    "release_url": "https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6",
+    "changelog": "# 2.0.6\n\n## 新功能\n\n- MCP 支持一键导入 Agent，新增编辑和操作权限及操作免确认选项\n- Linux 支持预先授权内核使用 TUN 模式\n- macOS 支持设置菜单栏流量文字大小\n- 新增 IP2Location.io 网络 IP 信息查询源\n- 新增阿拉伯语支持\n\n## 优化\n\n- 应用设置按功能分组，支持折叠展开\n- 简化网络页面，切换 IP 信息查询源时保留延迟测试结果\n- 优化内核启动时的代理组加载及 API 断线重连\n- 改进 Wi-Fi 名称检测及网络切换识别\n- 默认开启静默更新\n- 精简安装包中的冗余文件\n\n## 修复\n\n- 修复订阅无法一键导入、导入内容不完整及切换后选中状态异常的问题\n- 修复下载订阅时自定义请求头未生效，以及部分订阅无法下载的问题\n- 修复订阅规则编辑器无法使用及 YAML 别名解析上限未生效的问题\n- 修复切换配置时本地编辑内容可能写入其他配置的问题\n- 修复本地配置中节点来源解绑后仍残留代理集合及引用的问题\n- 修复代理集合缓存更新后代理组未刷新的问题\n- 修复 Sub-Store 本地代理集合导入及订阅链接解析问题\n- 修复 JavaScript 覆写脚本末尾缺少换行时不生效的问题\n- 修复连续重启内核时重启请求丢失或旧内核未退出的问题\n- 修复系统唤醒或监听端口短暂异常时 TUN 配置被重置的问题\n- 修复轻量模式下 PAC 设置未生效的问题\n- 修复 Windows 远程桌面连接或显卡切换后窗口白屏的问题\n- 修复 Windows 管理员模式下 Sub-Store 页面显示异常的问题\n- 修复 Windows 7 下本地配置编辑及 MCP 服务兼容性问题\n- 修复 macOS 下 TUN 系统 DNS 设置异常及菜单栏流量文字被截断的问题\n\n## 安全\n\n- Linux 改用由 systemd 按需启动的辅助服务为 TUN 模式提权，移除内核的 setuid 权限\n\n## 其他\n\n- 更新依赖\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-setup.exe) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-setup.exe) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-setup.exe)\n\n- 便携版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-portable.7z) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-portable.7z) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-portable.7z)\n\n\n#### Windows7/8：\n\n- 安装版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-setup.exe) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-setup.exe)\n\n- 便携版：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-portable.7z) | [32位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-portable.7z)\n\n\n#### macOS 11+：\n\n- PKG：[Intel](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-x64.pkg) | [Apple Silicon](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-arm64.pkg)\n\n\n#### macOS 10.15+：\n\n- PKG：[Intel](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-x64.pkg) | [Apple Silicon](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-arm64.pkg)\n\n\n#### Linux：\n\n- DEB：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-amd64.deb) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.deb)\n\n- RPM：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x86_64.rpm) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.rpm)\n\n- PACMAN：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.pkg.tar.zst) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.pkg.tar.zst)\n\n- TAR.GZ：[64位](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.tar.gz) | [ARM64](https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.tar.gz)\n\n### 机场推荐：\n- 高性能海外机场，稳定首选：[https://狗狗加速.com](https://party.dginv.click/#/register?code=ARdo0mXx)",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "clash-party-windows-2.0.5-x64-portable.7z",
-        "size": 177057188,
-        "sha256": "1d06b90dcf7bfd0e75dd97392629e68fc96b3096f1213b4c37cc943d82e666f2",
-        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-portable.7z",
+        "file": "clash-party-windows-2.0.6-x64-portable.7z",
+        "size": 178010880,
+        "sha256": "4e88c2d0aef548eef74c902992deb647436ec6a3711e27f5bc1205b384f518df",
+        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-portable.7z",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "clash-party-windows-2.0.5-x64-setup.exe",
-        "size": 209864254,
-        "sha256": "f496eb22f3af1f65e99b447b25d287d3e95d31e7838c4d6e3c3475b41f79c48c",
-        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe",
+        "file": "clash-party-windows-2.0.6-x64-setup.exe",
+        "size": 208676899,
+        "sha256": "6ae9dada62538ab3f0e2f71c937bc957def48f3c60d72867f500b4599bd804f1",
+        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-setup.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "clash-party-macos-2.0.5-arm64.pkg",
-        "size": 246082466,
-        "sha256": "3c2c595d7ac7c3df295da6c32ab6b970d31d2aa9c746b489daabc2851114d080",
-        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-arm64.pkg",
+        "file": "clash-party-macos-2.0.6-arm64.pkg",
+        "size": 242487032,
+        "sha256": "ebfdda1ce16f1784c23c35c44f014a09142bb4a64f584bcb1981cf4cd8290840",
+        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-arm64.pkg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "clash-party-macos-2.0.5-x64.pkg",
-        "size": 264392791,
-        "sha256": "c12c59b82191a151df9e16248c2d3033a3c54b188da96b4aa1ba24c16008f2ca",
-        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-x64.pkg",
+        "file": "clash-party-macos-2.0.6-x64.pkg",
+        "size": 261152321,
+        "sha256": "a6a92500c455d9f9876b94a6f70fa84fd9f2758a59c136270021042ce6683bca",
+        "official": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-x64.pkg",
         "mirrors": []
       }
     ],
