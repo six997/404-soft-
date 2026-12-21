@@ -767,20 +767,20 @@
     "source": "winget"
   },
   "firefox": {
-    "version": "162.0.1",
-    "released": "2026-12-15",
+    "version": "162.0.2",
+    "released": "2026-12-21",
     "verified": "2026-12-21",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/162.0.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/162.0.2",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Firefox Setup 162.0.1.exe",
+        "file": "Firefox Setup 162.0.2.exe",
         "size": null,
-        "sha256": "bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9",
-        "official": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/en-US/Firefox%20Setup%20162.0.1.exe",
+        "sha256": "5c5920bc40f1bc130adfefa1a97ccf39153f9fac7ebcacbb40788f605a7d7b93",
+        "official": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/win64/en-US/Firefox%20Setup%20162.0.2.exe",
         "mirrors": []
       }
     ],
@@ -2402,20 +2402,20 @@
     "mirrored": false
   },
   "cherry-studio": {
-    "version": "2.2.9",
-    "released": "2026-12-20",
+    "version": "2.2.10",
+    "released": "2026-12-21",
     "verified": "2026-12-21",
-    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.9",
-    "changelog": "## Downloads (v2.2.9)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.9 - Bug fixes\n\n🐛 Bug Fixes\n- [Chat] When an assistant has no default model, you can now send or regenerate replies with the model you select.\n- [Backup] Nutstore now lists folders beyond the first page when you choose a backup directory.\n- [Knowledge] Long webpage snapshot names no longer end in a broken character when shortened.\n- [Notes] Cancelling an image upload or choosing a different image no longer inserts the previous image when it finishes loading.\n- [Notes] Tab and Shift+Tab now move focus out of the table action menu.\n- [Notes] Turkish command searches now match words containing a dotted capital İ.\n- [Markdown] Single-line `$$...$$` formulas now render as display math in task lists marked with an uppercase X or a tab.\n- [API Gateway] Chat Completions now accepts PDF attachments whose data URLs omit the media type.\n- [Profile] The avatar picker no longer closes immediately when reopened.\n\n</details>\n\n**Full Changelog**: https://github.com/CherryHQ/cherry-studio/compare/v2.2.8...v2.2.9\n",
+    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.10",
+    "changelog": "## Downloads (v2.2.10)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.10 - Agent Workbench, Scheduled Tasks and Extensions Center\n\n✨ New Features\n- [Work] Each scheduled run works in a separate background session. Choose a conversation for reports, review recent runs and missed runs, and continue chatting from a report. Linked conversations are hidden from Work by default. Turn on Scheduled tasks in the source filter to show them.\n- [Agent] Ask an Agent to pause or resume a task, check its run history or explain why it paused. Existing heartbeat schedules are converted to scheduled tasks. Deleting a task keeps its conversation. When deleting a conversation, you can choose whether to delete its tasks too.\n- [Work] Arrange files, terminals and change reviews in a workbench for each tab. Dock panels on the right or at the bottom, search terminal output by command and review file changes from a single turn.\n- [Projects] Start with an empty project, a local folder or a Git repository. Use a Git worktree to isolate changes and follow setup progress in the conversation. The GitHub plugin lets you review pull requests, inspect diffs and ask an Agent for help from the review page.\n- [Extensions] Discover and manage Agents, Skills, MCP servers and plugins in the Extensions Center. Scan local tools for existing extensions, install from links or files, and select multiple skills from a repository.\n- [Navigation] Switch between sidebar and tab navigation. Choose floating or connected tabs in Labs. Create custom groups and drag conversations between them.\n- [Chat] Replies can include images alongside interactive charts and controls. Open EPUB books directly in the file preview.\n- [Models] GPT-6.3 Astra accepts audio and video on supported providers. The composer checks attachment formats and sizes before sending. Code CLI adds an Oh My Pi preset.\n- [Backup] Choose a local start time for automatic backups. Subsequent backups follow the interval you set. Leave the time blank to keep using the interval alone.\n- [MCP] Agents can track long-running MCP tasks and receive server events. Requests for more information appear in the conversation that started the task.\n- [Devices] Device Connections is now Phone Remote, a standalone app in the sidebar and Launchpad. It is pinned to the sidebar once after updating, can be unpinned, and is still available in Settings.\n- [Chat] Cherry AI subscribers whose reply fails on another provider (bad key, quota, rate limit, region, unavailable model, or outage) now see a \"Use a subscription model\" strip above the composer in chats and agent sessions; picking a model switches the conversation to it.\n- [Agent] The Agent session sidebar adds a Status grouping mode that sorts sessions into Needs you, Active, and Done, with Done collapsed by default. Use the session context menu to mark a conversation done or active again; sending a new message reopens a completed session.\n- [Agent] Pi Durable Auto can read files outside the workspace and generate images without confirmation; read-only shell commands no longer prompt just for home paths, and unattended Agents can list Agents and check or cancel their own tasks. Review Auto permissions and image provider costs if you rely on the previous prompts.\n- [Gateway] The API gateway, Code tools, and BabelDOC PDF translation now offer only the Cherry Cloud models enabled for gateway use on your account. If a saved model is unavailable, choose another model.\n\n🐛 Bug Fixes\n- [Chat] Fixed empty turns in Gemini conversations caused by blank reasoning blocks. OpenAI-compatible streams now ignore keepalive messages wrapped as response data.\n- [Notes] Creating or renaming a note with a title ending in .md no longer adds the extension twice.\n- [Cherry Cloud] When the free daily model limit is reached, the chat and Agent composers now show the free-limit notice with a Subscribe button instead of only an error. The notice wraps instead of being cut off, no longer overlaps the Agent project selector, and its text is shorter and names the subscription plan.\n- [Chat] Scrolled session and topic list rows no longer bleed through and overlap the si",
     "downloads": [
       {
         "label": "Windows x64 · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Cherry-Studio-2.2.9-win-x64-portable.exe",
-        "size": 349929008,
-        "sha256": "7d82ac25c02d850e2065bfb125adb1d7ed482a35e07c5966fcfa6466dfa65ee6",
-        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-portable.exe",
+        "file": "Cherry-Studio-2.2.10-win-x64-portable.exe",
+        "size": 322708424,
+        "sha256": "2986a51e7aec7963a7b478c8caba1e948aa8d989a37e24572be1233b13798d86",
+        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-win-x64-portable.exe",
         "mirrors": []
       }
     ],
@@ -3816,20 +3816,20 @@
     "mirrored": false
   },
   "croc": {
-    "version": "11.7.4",
-    "released": "2026-12-16",
+    "version": "11.7.5",
+    "released": "2026-12-21",
     "verified": "2026-12-21",
-    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.4",
-    "changelog": "## What's Changed\r\n* feat: add dynamic message by @schollz in https://github.com/schollz/croc/pull/1515\r\n* fix: improve machine IDs by @schollz in https://github.com/schollz/croc/pull/1514\r\n* fix: use the configured proxy for receive link configuration by @ynaamane in https://github.com/schollz/croc/pull/1516\r\n* fix: regression by @schollz in https://github.com/schollz/croc/pull/1517\r\n* fix: honor --socks5 and --connect given before send or store by @ynaamane in https://github.com/schollz/croc/pull/1518\r\n* fix: exfat stored downloads saving by @schollz in https://github.com/schollz/croc/pull/1521\r\n* feat: improve banner Fixes #1519 by @schollz in https://github.com/schollz/croc/pull/1523\r\n* fix: keep the --rename destination across a reconnect by @ynaamane in https://github.com/schollz/croc/pull/1522\r\n* fix: read files in blocks while sending by @obay in https://github.com/schollz/croc/pull/1524\r\n* fix: keep idle gateway connections open through proxies by @obay in https://github.com/schollz/croc/pull/1525\r\n* fix: streamling transfers by @schollz in https://github.com/schollz/croc/pull/1527\r\n\r\n## New Contributors\r\n* @obay made their first contribution in https://github.com/schollz/croc/pull/1524\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.3...v11.7.4",
+    "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.5",
+    "changelog": "## What's Changed\r\n* fix: keepalive by @schollz in https://github.com/schollz/croc/pull/1528\r\n* fix: count folders correctly when --exclude is used by @PohpeDJH in https://github.com/schollz/croc/pull/1529\r\n* fix: count folders after filtering by @schollz in https://github.com/schollz/croc/pull/1531\r\n* fix: update reconnect test commands and correct CLI comments by @siraben in https://github.com/schollz/croc/pull/1541\r\n* chore: update deps by @schollz in https://github.com/schollz/croc/pull/1532\r\n* fix: preserve clientAuth when closing control conn before Tailcat attach by @751836594 in https://github.com/schollz/croc/pull/1533\r\n* fix: prevent tar size overflow and trailing-slash duplicate entries by @751836594 in https://github.com/schollz/croc/pull/1537\r\n* fix: prune expired admission entries during rejected join attempts by @751836594 in https://github.com/schollz/croc/pull/1534\r\n* fix: validate relay --port, --transfers, and --ports before starting listeners by @751836594 in https://github.com/schollz/croc/pull/1539\r\n* fix: filter invalid relay candidates from receive link config by @751836594 in https://github.com/schollz/croc/pull/1538\r\n* fix: socket by @cyclone-github, thank you!! in https://github.com/schollz/croc/pull/1542\r\n* refactor: remove unused UseShortOptionHandling support by @751836594 in https://github.com/schollz/croc/pull/1536\r\n\r\n## New Contributors\r\n* @PohpeDJH made their first contribution in https://github.com/schollz/croc/pull/1529\r\n* @siraben made their first contribution in https://github.com/schollz/croc/pull/1541\r\n* @751836594 made their first contribution in https://github.com/schollz/croc/pull/1533\r\n\r\n**Full Changelog**: https://github.com/schollz/croc/compare/v11.7.4...v11.7.5",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "croc_v11.7.4_Windows-64bit.zip",
-        "size": 13463102,
-        "sha256": "5c1befeafe1d4e6fa6d232a1f2ac330e6664b16b81c9cd8cf979bae215372f96",
-        "official": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-64bit.zip",
+        "file": "croc_v11.7.5_Windows-64bit.zip",
+        "size": 13421647,
+        "sha256": "5cf2b6903f8eff22d4f75d565a012380c6af6d7e91ea1c441bcf34d213cd0372",
+        "official": "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Windows-64bit.zip",
         "mirrors": []
       }
     ],
