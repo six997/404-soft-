@@ -982,20 +982,20 @@
     "mirrored": false
   },
   "baidu-netdisk": {
-    "version": "8.11.2",
-    "released": "2026-12-08",
+    "version": "8.11.7",
+    "released": "2026-12-20",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baidu/BaiduNetdisk/8.11.2",
-    "changelog": "1. 百度网盘全新升级\n2. 【群聊体验】群聊支持多文件下载，批量保存更高效\n3. 【看点体验】看点体验优化，内容浏览更顺畅\n4. 【基础体验】回收站新增\"清空所选条目\"入口，修复多项已知问题\n5. 【本地视频】新增 AI 笔记、简单学习功能，让学习更高效",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baidu/BaiduNetdisk/8.11.7",
+    "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "BaiduNetdisk_8.11.2.101.exe",
+        "file": "BaiduNetdisk_8.11.7.101.exe",
         "size": null,
-        "sha256": "a887e6df70f79a17a8afaa66775d6f9e4b7ddd09c5fd99bb70900a5c075f1b68",
-        "official": "https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.11.2.101.exe",
+        "sha256": "743cd53655044f026e017d579a1cfbf4e43d71f6be88bb95faebbde01f70e13d",
+        "official": "https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.11.7.101.exe",
         "mirrors": []
       }
     ],
@@ -3206,30 +3206,30 @@
     "mirrored": false
   },
   "stretchly": {
-    "version": "1.22.1",
-    "released": "2026-08-13",
+    "version": "1.23.0",
+    "released": "2026-12-23",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/hovancik/stretchly/releases/tag/v1.22.1",
-    "changelog": "## [1.22.1] - 2026-08-13\r\n### Fixed\r\n- tray icon system theme now follows the Windows mode used by the taskbar instead of the default app mode\r\n- Do Not Disturb no longer stays active when Windows Focus Assist is unsupported\r\n- improve LXQt DND detection\r\n- snap build\r\n\r\n### Changed\r\n- updated many translations",
+    "release_url": "https://github.com/hovancik/stretchly/releases/tag/v1.23.0",
+    "changelog": "## [1.23.0] - 2026-12-24\r\n### Added\r\n- `hideSyncPreferences` preference to hide Sync Preferences from the tray menu\r\n- `breakBackgroundImage` and `breakImageFolder` advanced preferences for random local background images in Mini and Long breaks, loaded at startup with logged fallback on failure\r\n- `pauseBreaksDurations` advanced preference to customize timed pause options and their shortcuts\r\n- CLI commands to postpone, skip and finish the current break\r\n- advanced preferences for custom break sounds\r\n- `forceX11OnWayland` advanced preference to restart with the X11 backend on Wayland, so breaks show on all monitors\r\n- `currentTimeInBreaksFormat` advanced preference to set the format of current time in breaks, e.g. to show date and weekday\r\n- `currentTimeInBreaksFontSize` advanced preference to change the clock's font size in breaks\r\n- CLI command and shortcut to start the last break again\r\n- `useKioskMode` advanced preference (macOS) to show full screen breaks in a window covering the screen instead of kiosk mode, without the Space animation\r\n- new Mini and Long break ideas to help avoid dry eyes\r\n\r\n### Fixed\r\n- detect Do Not Disturb on macOS 27 and later using active Focus assertions, with Full Disk Access guidance when access is denied\r\n- open preferences windows now show restored values immediately\r\n- fix styling when using different Mini and Long break colors\r\n- fix maximum postpones controls saving incorrect counts in Advanced Preferences\r\n- fix debug file and folder links when paths contain HTML special characters\r\n- fix custom break images when the user data path contains URL special characters\r\n- fix snap startup crash\r\n- improve Linux desktop integration\r\n- time-to-break tray icon no longer requests a missing number icon when more than 99 minutes remain\r\n- fix natural breaks pausing breaks while the user is active on Linux Wayland (e.g. KDE Plasma): the fallback idle time detection is no longer used once system idle time is known to work\r\n\r\n### Changed\r\n- Advanced Preferences and Sync Preferences are available from the tray menu\r\n- renamed Contributor Preferences to Advanced Preferences\r\n- renamed break preferences to use `miniBreak` and `longBreak`, and end-sound preferences to `miniBreakEndSound` and `longBreakEndSound`; existing settings migrate automatically\r\n- tray menu shows configured shortcuts beside matching actions\r\n- macOS Ventura (13) or later is now required\r\n- macOS app bundles are now ad-hoc signed\r\n- updated many translations",
     "downloads": [
       {
         "label": "Windows · 单文件 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Stretchly-Portable-1.22.1.exe",
-        "size": 162622373,
-        "sha256": "afa072c79d95b09b56bffdbd36d15bacae37fd22c81e8621f4c82c65be015ea2",
-        "official": "https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Portable-1.22.1.exe",
+        "file": "Stretchly-Portable-1.23.0.exe",
+        "size": 159735105,
+        "sha256": "eb07165c6d1a7c357d36964c1d5d1441a1d3892884246e18551bd3f49890e8f9",
+        "official": "https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-Portable-1.23.0.exe",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Stretchly-Setup-1.22.1.exe",
-        "size": 162872000,
-        "sha256": "1aae9d7e65df1e3d46df8ce05018544a43f41f996094a64c201a80d0be621d05",
-        "official": "https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Setup-1.22.1.exe",
+        "file": "Stretchly-Setup-1.23.0.exe",
+        "size": 177443504,
+        "sha256": "5a0850120f3f69cedb89d0ba927be7e7a6967c852cfd0e1891b5b4593020a55e",
+        "official": "https://github.com/hovancik/stretchly/releases/download/v1.23.0/Stretchly-Setup-1.23.0.exe",
         "mirrors": []
       }
     ],
@@ -4188,20 +4188,20 @@
     "mirrored": false
   },
   "rainmeter": {
-    "version": "5.0.1.5402",
-    "released": "2026-12-20",
+    "version": "5.0.2.5423",
+    "released": "2026-12-23",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.1.5402",
-    "changelog": "December 20, 2026 release of Rainmeter 5.0.1\r\n\r\n[Changelog](https://www.rainmeter.net/changes-5.0/) · [Rainmeter manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
+    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.2.5423",
+    "changelog": "December 24, 2026 release of Rainmeter 5.0.2\r\n\r\n[Release Notes](https://www.rainmeter.net/changes-5.0/) · [Version History](https://docs.rainmeter.net/history/) · [Manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Rainmeter-5.0.1.exe",
-        "size": 1595080,
-        "sha256": "c03d776519863cf9e73a56cbce4316f34604834f5fe9af791f2d6946d7c98120",
-        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.1.5402/Rainmeter-5.0.1.exe",
+        "file": "Rainmeter-5.0.2.exe",
+        "size": 1595440,
+        "sha256": "949d14cdae5c8713f0cf2e6f856334e65d3e6c623e85cadbf62a20002e2d3478",
+        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.2.5423/Rainmeter-5.0.2.exe",
         "mirrors": []
       }
     ],
@@ -4299,20 +4299,20 @@
     "mirrored": false
   },
   "clink": {
-    "version": "1.9.37",
-    "released": "2026-11-23",
+    "version": "1.9.38",
+    "released": "2026-12-23",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/chrisant996/clink/releases/tag/v1.9.37",
-    "changelog": "- Fixed an almost unobservable issue where `clink-select-complete` could briefly draw any text after the inserted match using the selection color by mistake, and then redraw it using correct colors, resulting in a quick flicker.\r\n- Fixed [#918](https://github.com/chrisant996/clink/issues/918); crash during history search after delete a history entry.\r\n",
+    "release_url": "https://github.com/chrisant996/clink/releases/tag/v1.9.38",
+    "changelog": "- Fixed #920; `glob-complete-word` and other globbing completion commands operate against context-sensitive completion generators, but should always operate only against the file system for compatibility with bash.\r\n- Fixed #923; staggered match rows for `clink set match.` in very wide terminal windows.\r\n- Fixed #924; `cmd.auto_answer` stops working after the console language changes.\r\n",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "clink.1.9.37.7ac257_setup.exe",
-        "size": 2869728,
-        "sha256": "fc98637f7aed51d152dd08f0d0edb8de63e5cd6ebccdb4a469924f98cd979f1e",
-        "official": "https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257_setup.exe",
+        "file": "clink.1.9.38.b2497f_setup.exe",
+        "size": 2869328,
+        "sha256": "15939887926a1d2ec738a032d3cbdd3ef928359a7930182b40619f5dd99df85a",
+        "official": "https://github.com/chrisant996/clink/releases/download/v1.9.38/clink.1.9.38.b2497f_setup.exe",
         "mirrors": []
       }
     ],
@@ -5499,20 +5499,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.2.0.15",
-    "released": "2026-12-18",
+    "version": "1.2.1.9",
+    "released": "2026-12-23",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.0.15",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.1.9",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.2.0.15_release.exe",
+        "file": "DoubaoIME_Installer_1.2.1.9_release.exe",
         "size": null,
-        "sha256": "111e6183cbf67d59231dea2329dd2ac675be548de909c00c06da2be2e1c59cab",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.0.15_release.exe",
+        "sha256": "268de9e75b965512bfdccc2f8270c4b88f8cf827c48b452a12f82e91dc513e4a",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.9_release.exe",
         "mirrors": []
       }
     ],
@@ -5861,30 +5861,30 @@
     "mirrored": false
   },
   "exclave": {
-    "version": "0.17.85",
-    "released": "2026-12-15",
+    "version": "0.17.86",
+    "released": "2026-12-23",
     "verified": "2026-12-23",
-    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85",
-    "changelog": "- Update mieru to v3.41.0 and add support for so-called \"TCP fragment traffic pattern\".\r\n\r\nmieru chose to introduce a [breaking change](https://github.com/enfein/mieru/releases/tag/v3.41.0) in the current protocol version rather than in the next major protocol version. This unfortunately means that Exclave <= 0.17.28 will be rejected by mita server >= v3.41.0.\r\n\r\nThe author of mieru claimed that a [vulnerability](https://github.com/enfein/mieru/issues/339) affecting all mieru versions was found in mieru UDP proxy protocol, which leads to traffic identification. Unfortunately, no details have not been disclosed yet. The author of mieru urged users to stop using mieru UDP proxy protocol and use mieru TCP protocol instead. The author of mieru claimed that it requires a breaking change in the next major protocol version to fix this vulnerability, but there is no ETA. ",
+    "release_url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.86",
+    "changelog": "- Bug fixes.\r\n- X25519 and P-256 key exchanges are deprioritized in SSH (https://github.com/golang/crypto/commit/e051483b303a6d3aec9e50d50ccae8d4e4588a39).\r\n- Better work with subscriptions with self-signed certificate (co-authored-by [Jonnyan404](https://github.com/Jonnyan404)).\r\n- When ALPN is not \"h3\" or \"http/1.1\", XHTTP now uses HTTP version based on the actual negotiation result of ALPN.",
     "downloads": [
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.85-arm64-v8a.apk",
-        "size": 25464344,
-        "sha256": "972d2fd1d642958a6beca4b1720f40af56572ced69afc41ea76d1f8a5842b8b1",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-arm64-v8a.apk",
+        "file": "Exclave-0.17.86-arm64-v8a.apk",
+        "size": 25691092,
+        "sha256": "1412b9e631282c5a3567ebb63499e093df88aa41f8795cb46f46323e91ccffbf",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.86/Exclave-0.17.86-arm64-v8a.apk",
         "mirrors": []
       },
       {
         "label": "Android · armv7 APK",
         "platform": "Android",
         "portable": false,
-        "file": "Exclave-0.17.85-armeabi-v7a.apk",
-        "size": 26129658,
-        "sha256": "092e9be97f3c559a88b407666c4e503aa6af8f52f2f7876adf68c13e102d352b",
-        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-armeabi-v7a.apk",
+        "file": "Exclave-0.17.86-armeabi-v7a.apk",
+        "size": 26337530,
+        "sha256": "a67b684b92f4acbd3f4ac347a60b925181073db4e3da45c08f04c0d13aa3b17e",
+        "official": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.86/Exclave-0.17.86-armeabi-v7a.apk",
         "mirrors": []
       }
     ],
