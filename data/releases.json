@@ -900,20 +900,20 @@
     "mirrored": false
   },
   "qbittorrent": {
-    "version": "5.3.1",
-    "released": "2026-11-24",
+    "version": "5.3.2",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/qBittorrent/qBittorrent/5.3.1",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/qBittorrent/qBittorrent/5.3.2",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "qbittorrent_5.3.1_x64_setup.exe",
+        "file": "qbittorrent_5.3.2_x64_setup.exe",
         "size": null,
-        "sha256": "836d0f415fdf195cb861a3bc88ac603d2bf4480f78a334d512ad0e458e7c8db5",
-        "official": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download",
+        "sha256": "be11da32eeaedba833c0c05a01f763f0528c41afd020addfdf0f5c9b8d2f0984",
+        "official": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.2/qbittorrent_5.3.2_x64_setup.exe/download",
         "mirrors": []
       }
     ],
@@ -1189,20 +1189,20 @@
     "source": "winget"
   },
   "crystaldiskinfo": {
-    "version": "9.9.5",
-    "released": "2026-11-15",
+    "version": "9.9.6",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskInfo/9.9.5",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskInfo/9.9.6",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "CrystalDiskInfo9_9_5.exe",
+        "file": "CrystalDiskInfo9_9_6.exe",
         "size": null,
-        "sha256": "17cf38131d89003c666d499ccb62b5b9418b0127d7f362aeefeaa048481a8912",
-        "official": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
+        "sha256": "85debcd404e7670f686247c9a0e5e9c41c36ba54b63742b6a7ed0469c25a1514",
+        "official": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.6/CrystalDiskInfo9_9_6.exe/download",
         "mirrors": []
       }
     ],
@@ -1210,20 +1210,20 @@
     "source": "winget"
   },
   "crystaldiskmark": {
-    "version": "9.0.3",
-    "released": "2026-05-23",
+    "version": "9.0.4",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskMark/9.0.3",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskMark/9.0.4",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "CrystalDiskMark9_0_3.exe",
+        "file": "CrystalDiskMark9_0_4.exe",
         "size": null,
-        "sha256": "1a255154e116a533f86535bc362f101e32d6171604cde9b6b554335856917e5e",
-        "official": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.exe",
+        "sha256": "d20b900f98c1ebc3f252a3587eb8635aaf73db789069bbbdf10f0988e6878f93",
+        "official": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.exe/download",
         "mirrors": []
       }
     ],
@@ -2483,20 +2483,20 @@
     "source": "winget"
   },
   "playnite": {
-    "version": "10.67",
-    "released": "2026-12-09",
+    "version": "10.68",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.67",
-    "changelog": "Fixed:\r\n\r\n* Automatic backup doesn't automatically create backup folder if it doesn't exist \r\n* Playnite incorrectly regaining input focus even when in background during display settings change \r\n* Emulation database lookup failing on Turkish locale (by @irfankarabacak) \r\n* Updated Eden emulator profile (by @Lucide) \r\n* DOSBox-X emulator profile startup not working (by @jesper-soderlind) \r\n* Possible crash related to plugin web view use \r\n\r\nSDK:\r\n\r\n* Added `IsDisposed` property to `IWebView`\r\n",
+    "release_url": "https://github.com/JosefNemec/Playnite/releases/tag/10.68",
+    "changelog": "New:\r\n\r\n* Plugins failing to load because of Smart App Control are now reported with specific error message mentioning SAC \r\n* Folder scan dialog allows to rename entries before importing them \r\n\r\nFixed:\r\n\r\n* Updated web view dependency \r\n\r\nSDK:\r\n\r\n* protobuf-net.dll is no longer stripped when using Toolbox to package plugins \r\n",
     "downloads": [
       {
         "label": "Windows · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "10.67.7z",
-        "size": 138728645,
-        "sha256": "d92495a3ab665b0d2268329bb5524320f8c4c82e5dda823ead6d3d4743361071",
-        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.67/10.67.7z",
+        "file": "10.68.7z",
+        "size": 142699959,
+        "sha256": "c452afea2dfe5029ca65f9b81a18db2e2a7087c67031cd9df59e8a64f7eb4d10",
+        "official": "https://github.com/JosefNemec/Playnite/releases/download/10.68/10.68.7z",
         "mirrors": []
       }
     ],
@@ -4228,20 +4228,20 @@
     "mirrored": false
   },
   "fancontrol": {
-    "version": "290",
-    "released": "2026-12-22",
+    "version": "291",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V290",
-    "changelog": "* Unhandled exceptions can now be silenced until the next app restart.\r\n* Fix some UI elements clipping\r\n* Decrease service start delay\r\n* Add Hawk driver option via LHM",
+    "release_url": "https://github.com/Rem0o/FanControl.Releases/releases/tag/V291",
+    "changelog": "* Fix Memory/RAM upstream issue that could cause BSOD",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "FanControl_290_net_10_0_Installer.exe",
-        "size": 23817096,
-        "sha256": "e6588dd67f545917892a71f19b7489a3503777d31064ecedf6e18d7e24220cba",
-        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V290/FanControl_290_net_10_0_Installer.exe",
+        "file": "FanControl_291_net_10_0_Installer.exe",
+        "size": 23827568,
+        "sha256": "bffc1c4459f85b3e6a763438db51398574dcfcaa1c74a8b97120c2e5289c14e0",
+        "official": "https://github.com/Rem0o/FanControl.Releases/releases/download/V291/FanControl_291_net_10_0_Installer.exe",
         "mirrors": []
       }
     ],
@@ -4551,20 +4551,20 @@
     "mirrored": false
   },
   "wetype": {
-    "version": "3.0.4.27",
-    "released": "2026-12-18",
+    "version": "3.0.5.10",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.4.27",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.5.10",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "WeTypeSetup_3.0.4.27_3.exe",
+        "file": "WeTypeSetup_3.0.5.10_3.exe",
         "size": null,
-        "sha256": "1627ebbba98cb154ab7dcc028500d93a11d568f357630f9939632e267711ef99",
-        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.4.27_3.exe",
+        "sha256": "41225e14c34819704ac6e987445d10afcea6cc630282aa288106891b3783a76c",
+        "official": "https://download.z.weixin.qq.com/app/win/WeTypeSetup_3.0.5.10_3.exe",
         "mirrors": []
       }
     ],
@@ -4723,20 +4723,20 @@
     "mirrored": false
   },
   "siyuan": {
-    "version": "3.9.0",
-    "released": "2026-12-10",
+    "version": "3.9.1",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
-    "changelog": "## Upgrade notice\n\nExisting flashcards migrate automatically to the new format, preserving review progress and history. If you sync flashcards across devices, upgrade every device you use to review them to v3.9.0 or later before resuming reviews. [Migration details](https://github.com/siyuan-note/siyuan/issues/10471)\n\n## Overview\n\nWatch the release overview: [YouTube](https://youtu.be/krAJR5624xw)\n\n### Flashcards\n\nA single source can generate several cards, each with its own review schedule. Create grouped cloze, forward, and reverse flashcards, and organize them with tags, color flags, and suspension. Cards that belong to several decks share one review schedule, and scheduling presets let you set different review limits. The statistics view shows review progress and upcoming reviews.\n\n### Encrypted notebooks\n\nEnable encrypted notebooks in Settings - Authentication - Encrypted Notebook and set a master password. SiYuan stores and syncs the notebooks’ documents, assets, and database definitions in encrypted form. You can lock a notebook by closing it or set it to lock after inactivity. Keep your master password and key backup somewhere safe. Publishing and flashcards are unavailable in encrypted notebooks. [Encrypted notebooks](https://github.com/siyuan-note/siyuan/issues/18034)\n\n### AI and external integrations\n\nSiYuan DeepSeek lets eligible users access DeepSeek in Agent and AI Edit without a separate DeepSeek API key. It is rolling out to selected users in the mainland China data center and bills by token usage. Official integrations are also available for ChatGPT and Codex, Google Antigravity, Doubao, and QwenWork.\n\n### Document history\n\nDocument history can show changes from the previous version.\n\n## Changelogs\n\nBelow are the detailed changes in this version.\n\n### Feature\n\n* [Support grouped cloze flashcards](https://github.com/siyuan-note/siyuan/issues/7417)\n* [Support suspending and resuming flashcards](https://github.com/siyuan-note/siyuan/issues/8832)\n* [Support color flags for flashcards](https://github.com/siyuan-note/siyuan/issues/10233)\n* [Support flashcard tags](https://github.com/siyuan-note/siyuan/issues/10453)\n* [Support encrypted notebooks](https://github.com/siyuan-note/siyuan/issues/18034)\n\n### Enhancement\n\n* [Add flashcard review statistics](https://github.com/siyuan-note/siyuan/issues/10438)\n* [Support multiple flashcard scheduling presets](https://github.com/siyuan-note/siyuan/issues/10491)\n* [Let a flashcard belong to multiple decks and share one review schedule](https://github.com/siyuan-note/siyuan/issues/11207)\n* [Improve locating the current document during flashcard review](https://github.com/siyuan-note/siyuan/issues/19063)\n* [Support configuring the default way to open flashcard reviews](https://github.com/siyuan-note/siyuan/issues/19189)\n* [Support viewing and restoring flashcard source history](https://github.com/siyuan-note/siyuan/issues/19344)\n* [Support finding and removing invalid flashcards in bulk](https://github.com/siyuan-note/siyuan/issues/19347)\n* [Requeue cards that become due for relearning during a review session](https://github.com/siyuan-note/siyuan/issues/19353)\n* [Skip empty paragraphs during quick flashcard creation](https://github.com/siyuan-note/siyuan/issues/19509)\n* [Support outline navigation during flashcard review](https://github.com/siyuan-note/siyuan/issues/19640)\n* [Support showing the top bar and native window controls in one row on HarmonyOS](https://github.com/siyuan-note/siyuan/issues/21665)\n* [Add an official SiYuan plugin for Doubao](https://github.com/siyuan-note/siyuan/issues/21666)\n* [Add an official SiYuan plugin for ChatGPT and Codex](https://github.com/siyuan-note/siyuan/issues/21695)\n* [Show changes from the previous version in document history](https://github.com/siyuan-note/siyuan/issues/21710)\n* [Add an official SiYuan connector for QwenWork](https://github.com/siyuan-note/siyuan/issues/21756)\n* [Add an official SiYuan plugin for Google Antigravity](https://github.com/siyuan-note/siyuan/issues/21762)\n* [Improve case-insensitive Unicode matching in the document picker](https://github.com/siyuan-note/siyuan/issues/21880)\n* [Support Zig syntax highlighting in code blocks](https://github.com/siyuan-note/siyuan/issues/21938)\n* [Add SiYuan DeepSeek as a built-in AI provider in a limited rollout](https://github.com/siyuan-note/siyuan/issues/21955)\n\n### Bugfix\n\n* [Replacing a selected inline formula can stall IME input](https://github.com/siyuan-note/siyuan/issues/21662)\n* [Redundant recovery writes can slow down document editing](https://github.com/siyuan-note/siyuan/issues/21671)\n* [S3 and WebDAV sync uploads can overwrite existing objects when overwriting is disabled](https://github.com/siyuan-note/siyuan/issues/21700)\n* [Opening an external link without a compatible app can crash SiYuan on Android](https://github.com/siyuan-note/siyuan/issues/21708)\n* [Default plugin shortcuts do not work after startup](https://github.com/siyuan-note/siyuan/issues/21711)\n* [Dragging to fill a database primary-key column cannot be undone](https://github.com/siyuan-note/siyuan/issues/21720)\n* [Daily notes cannot be created from templates on iOS](https://github.com/siyuan-note/siyuan/issues/21805)\n* [Stale cloud snapshots can cause synced assets to go missing](https://github.com/siyuan-note/siyuan/issues/21827)\n* [Full manual sync does not show file changes before confirmation](https://github.com/siyuan-note/siyuan/issues/21885)\n* [Undo and Redo in the macOS Edit menu do not work](https://github.com/siyuan-note/siyuan/issues/21932)\n* [Locking editing immediately after changing a document title can prevent saving and closing the document](https://github.com/siyuan-note/siyuan/issues/21956)\n* [A truncated context summary can interrupt an Agent turn](https://github.com/siyuan-note/siyuan/issues/21964)\n* [Sync conflict copies of top-level notebook documents are hidden from the document tree](https://github.com/siyuan-note/siyuan/issues/2197",
+    "release_url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1",
+    "changelog": "## Overview\n\nWatch the release overview: [Bilibili](https://www.bilibili.com/video/BV1w6U2zGE8q/) · [Xiaohongshu](https://www.xiaohongshu.com/discovery/item/6b2b3574000000001b02a4fb?source=webshare&xhsshare=pc_web&xsec_token=YBRIft6L5ZuAbGOdoXs5b7EtdH4JNxOXZxR8Ys466p5rk=&xsec_source=pc_share) · [Douyin](https://v.douyin.com/WGWlGgw97H8/) · [WeChat Channels](https://weixin.qq.com/sph/AxJwJ2VXO) · [Zhihu](https://zhuanlan.zhihu.com/p/2119013917422900076) · [YouTube](https://youtu.be/1S_2qg3QMEc)\n\nThis release adds database charts, supports batch import of Anki packages from a folder, and makes multi-line flashcards easier to create and edit.\n\nIt also improves startup and sync performance and fixes repeated uploads during S3 sync across devices.\n\nPasting large numbers of blocks and loading large documents are now smoother, and you can change the current flashcard’s deck assignments without leaving review.\n\n## Changelogs\n\nThe following are the detailed changes in this version.\n\n### Enhancement\n\n* [Support creating charts from database data](https://github.com/siyuan-note/siyuan/issues/21873)\n* [Keep the pinned document section fixed at the top of the document panel](https://github.com/siyuan-note/siyuan/issues/22183)\n* [Lock all encrypted notebooks with a keyboard shortcut](https://github.com/siyuan-note/siyuan/issues/22181)\n* [Improve performance when pasting, browsing, and deleting large numbers of blocks](https://github.com/siyuan-note/siyuan/issues/22174)\n* [Support Swedish as an interface language](https://github.com/siyuan-note/siyuan/pull/22153)\n* [Support opening external app links when connected to a remote kernel](https://github.com/siyuan-note/siyuan/issues/22146)\n* [Improve repository error messages for sync and backup](https://github.com/siyuan-note/siyuan/issues/22141)\n* [Support creating and editing title-only callouts](https://github.com/siyuan-note/siyuan/issues/22140)\n* [Support changing the current flashcard’s deck assignments during review](https://github.com/siyuan-note/siyuan/issues/22135)\n* [Support folding and expanding callouts](https://github.com/siyuan-note/siyuan/issues/22134)\n* [Support batch importing Anki packages from a folder](https://github.com/siyuan-note/siyuan/issues/22115)\n* [Improve multi-line flashcard creation and editing](https://github.com/siyuan-note/siyuan/issues/22114)\n* [Improve deck creation and sidebar filters in Card Management](https://github.com/siyuan-note/siyuan/issues/22057)\n* [Improve the mobile flashcard review layout](https://github.com/siyuan-note/siyuan/issues/22016)\n* [Support filtering only top-level items in nested database views](https://github.com/siyuan-note/siyuan/issues/22110)\n* [Improve database sub-item display and creation](https://github.com/siyuan-note/siyuan/issues/22092)\n* [Improve startup and data sync performance](https://github.com/siyuan-note/siyuan/issues/22058)\n* [Improve startup sync retries when the workspace is busy](https://github.com/siyuan-note/siyuan/issues/22095)\n* [Improve encrypted notebook key recovery and error messages after synchronization](https://github.com/siyuan-note/siyuan/issues/22059)\n* [Improve the visual experience of the built-in themes](https://github.com/siyuan-note/siyuan/issues/22056)\n* [Support automatic interface language and text direction selection](https://github.com/siyuan-note/siyuan/pull/22117)\n* [Support an option to choose a workspace at startup in the desktop app](https://github.com/siyuan-note/siyuan/issues/22076)\n* [Improve the readability of long document tab titles](https://github.com/siyuan-note/siyuan/issues/22073)\n* [Improve the readability of long titles in the document panel](https://github.com/siyuan-note/siyuan/issues/22242)\n* [Hide floating dock panels when the pointer leaves the window](https://github.com/siyuan-note/siyuan/issues/22071)\n* [Support a separate font size for expanded backlinks and mentions](https://github.com/siyuan-note/siyuan/issues/22048)\n* [Support adding rows when pasting beyond the end of a table](https://github.com/siyuan-note/siyuan/issues/22010)\n* [Support setting a default maximum width for newly uploaded images](https://github.com/siyuan-note/siyuan/pull/22063)\n* [Support inline previews for JPEG XL images](https://github.com/siyuan-note/siyuan/issues/22020)\n* [Support SiYuan block URIs in Mermaid diagrams](https://github.com/siyuan-note/siyuan/issues/22070)\n* [Support Word export with bundled Pandoc on Windows ARM64](https://github.com/siyuan-note/siyuan/issues/22121)\n* [Support KDE window button layouts, Breeze styling, and NixOS development builds](https://github.com/siyuan-note/siyuan/pull/22111)\n* [Support AppImage update metadata and zsync downloads](https://github.com/siyuan-note/siyuan/issues/22064)\n* [Improve display cutout and rounded corner handling on Android](https://github.com/siyuan-note/siyuan/issues/22009)\n* [Improve the fused toolbar and window dragging on HarmonyOS](https://github.com/siyuan-note/siyuan/issues/22034)\n* [Support automatic layout switching in floating and split-screen windows on HarmonyOS tablets](https://github.com/siyuan-note/siyuan/issues/22120)\n* [Improve UI scaling in floating windows on HarmonyOS tablets](https://github.com/siyuan-note/siyuan/issues/22123)\n* [Add official SiYuan plugin for DeepSeek Harness](https://github.com/siyuan-note/siyuan/issues/22025)\n\n### Bugfix\n\n* [S3 sync repeatedly uploads unchanged file records across devices](https://github.com/siyuan-note/siyuan/issues/22012)\n* [Local file system sync fails on macOS exFAT volumes](https://github.com/siyuan-note/siyuan/issues/22027)\n* [Anki packages in the current export format fail to import](https://github.com/siyuan-note/siyuan/issues/22011)\n* [Cannot delete another flashcard tag after deleting the first one](https://github.com/siyuan-note/siyuan/issues/22013)\n* [Saved layouts are missing from the main menu](https://github.com/siyuan-note/siyuan/issues/22045)\n* [macOS window buttons are misaligned in compact mode](https://github.c",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "siyuan-3.9.0-win.exe",
-        "size": 247121080,
-        "sha256": "99f23d0cfc768d8661e8996d21325b2d5f0962157c842661fbb376fb79c08aa0",
-        "official": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-win.exe",
+        "file": "siyuan-3.9.1-win.exe",
+        "size": 249340896,
+        "sha256": "9f7627cfcb6d19ff504c75f47c6c46606a118a2a8d7b0a363cf059c699bba5fd",
+        "official": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win.exe",
         "mirrors": []
       }
     ],
@@ -5711,20 +5711,20 @@
     "mirrored": false
   },
   "keepassdx": {
-    "version": "4.6.2",
-    "released": "2026-12-13",
+    "version": "4.6.3",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
-    "changelog": " * Fix lock button in notification #2853\r\n * Fix unwanted lock after reload or merge #2852 \r\n\r\nBuild Free\r\nMD5 : 1eac15813765a88637911a314e97d908\r\nSHA1 : e0ebab180ebae9761e23c7170c1c0cf31f3fc53d\r\nSHA256 : e56623b8ae5fb618e0c8db4346879ae276391a72e8d106d785d2a10fd4d0bbe0\r\nCRC32 : dadb4a97\r\n\r\nBuild Libre\r\nMD5 : fd3c5f9bbd47b70834a7b67699a2b013\r\nSHA1 : 70ceb0c283528a5939068d17339e22ea0a155e9c\r\nSHA256 : cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af\r\nCRC32 : 5e627055",
+    "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
+    "changelog": " * Support Passkeys ES384 and ES512 #2850 (@yusei36)\r\n * Fix Passkey signature during manual selection #2857 #2858 (@miakh)\r\n * Fix Magikeyboard ApplicationId detection #2847 (@esammier)\r\n * Fix calling autofill app identity (@Er0ga)\r\n * Fix populating Magikeyboard with arbitrary data (@Er0ga)\r\n * Fix Searchable option #2871 (@Alfiant)\r\n * Change dynamic KDF memory limit to 98% #2864 (@MykeHalk) \r\n\r\nBuild Free\r\nMD5 : 465477de71ace1c871902090a56ece1e\r\nSHA1 : 217dc542a0bc4c14d88aa017f57befc297637f2e\r\nSHA256 : 57910c13233b90b298aaa2b688bf266a22c2a0b7f4c5f28b379a6f9dfc4647b4\r\nCRC32 : a237dfbc\r\n\r\nBuild Libre\r\nMD5 : 167b56bdc6452b2b2accad7c84d20921\r\nSHA1 : 1650d1234bba319781e85d080863a04c5ce0f2de\r\nSHA256 : a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5\r\nCRC32 : a38a6ad9",
     "downloads": [
       {
         "label": "Android · Libre 版 APK",
         "platform": "Android",
         "portable": false,
-        "file": "KeePassDX-4.6.2-libre.apk",
-        "size": 16359011,
-        "sha256": "cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
-        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.2/KeePassDX-4.6.2-libre.apk",
+        "file": "KeePassDX-4.6.3-libre.apk",
+        "size": 16374273,
+        "sha256": "a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5",
+        "official": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
         "mirrors": []
       }
     ],
@@ -5891,30 +5891,30 @@
     "mirrored": false
   },
   "clash-meta-android": {
-    "version": "2.11.38",
-    "released": "2026-12-12",
+    "version": "2.11.39",
+    "released": "2026-12-24",
     "verified": "2026-12-24",
-    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
-    "changelog": "## What's Changed\n* Fix VPN hotspot routing with private-network bypass enabled. by @Raspberry-Monster in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/863\n\n## New Contributors\n* @Raspberry-Monster made their first contribution in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/864\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.37...v2.11.38",
+    "release_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39",
+    "changelog": "## What's Changed\n* fix: retry scheduled profile update after a failure by @viktorvich in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/894\n* Update Dependencies by @clash-meta-maintainer[bot] in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/892\n\n## New Contributors\n* @viktorvich made their first contribution in https://github.com/MetaCubeX/ClashMetaForAndroid/pull/894\n\n**Full Changelog**: https://github.com/MetaCubeX/ClashMetaForAndroid/compare/v2.11.38...v2.11.39",
     "downloads": [
       {
         "label": "Android · 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.38-meta-universal-release.apk",
-        "size": 123124556,
-        "sha256": "197b331c0b15288e6cfc7515ed83c24863ff3b094e69a2c5942ef67016547a11",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk",
+        "file": "cmfa-2.11.39-meta-universal-release.apk",
+        "size": 131599159,
+        "sha256": "a67c69c290692f3b9fb6e97671e8b61d0b7e31c8acdaccfcc038f3f077149149",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-universal-release.apk",
         "mirrors": []
       },
       {
         "label": "Android · arm64 APK",
         "platform": "Android",
         "portable": false,
-        "file": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
-        "size": 47842472,
-        "sha256": "8bb175599698c65590a16f58a0398e9ceef7c356a9cc6ba6b75edca007ea72ca",
-        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk",
+        "file": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+        "size": 50107935,
+        "sha256": "1c35ee84dde491883e0a9df8200bb76a29481156333c3328ebe3c7b26033736b",
+        "official": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-arm64-v8a-release.apk",
         "mirrors": []
       }
     ],
