@@ -2331,20 +2331,20 @@
     "source": "winget"
   },
   "lazygit": {
-    "version": "0.68.0",
-    "released": "2026-12-12",
+    "version": "0.69.0",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
-    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at v0.68.0 -->\r\n\r\n## Highlights of this Release\r\n\r\n### 1. Much better support for large repositories\r\n\r\nThis is a major leap towards working much better with large repositories. Previously, lazygit worked well in small to medium-sized repos, but in really large ones it was basically unusable:\r\n- The awkward 300 commits limit is gone. Previously, lazygit would only load the newest 300 commits, to keep startup fast and memory usage low. But when you navigated to near the end of those 300, or pressed `/` to search, it would load the remaining ones — all of them, all at once. This made everything slow and sluggish from then on, and used tons of memory. Now it loads all commits in the background immediately, without making the initial startup any slower, and without using significant amounts of memory.\r\n- In a branchy history, the commit graph was useless. In a repository with lots of merges (e.g. the linux kernel repo), the graph could easily become hundreds of columns wide, which made it impossible to read any commit subjects, and made the graph generally useless. This is improved by cutting long vertical lines in the graph, similar to how gitk does it. See [here](https://github.com/jesseduffield/lazygit/pull/6311) for an example screenshot.\r\n- If a large repo doesn't have a commit-graph file, lazygit now offers to write one, which greatly speeds up the initial start time. This is only really needed for git versions before 2.54; from then on, git takes care of creating the file automatically.\r\n\r\n### 2. Blame support\r\n\r\nNo, I didn't add a traditional blame view to lazygit (the one where every source line gets annotated with blame information), as I don't find this very useful: in many cases, the last commit that touched a line is not the most interesting one, e.g. because it was just a rename of some symbol. You often want to hop back into history multiple times to find the interesting change, and lazygit allows you to do that for individual lines:\r\n- In a diff, select a `-` line (or a context line) and hit `<enter>`, this takes you to the previous commit that changed that line, and selects the line in its diff. If that wasn't the commit you wanted to see, go up to the corresponding `-` line of that change and press `<enter>` on it to hop further back into history. Use `<alt+left>` and `<alt+right>` to jump back and forward between the places you landed at.\r\n- This is also available via the new `--blame` command-line argument, but that's mostly useful for IDE integration; see the new VS Code extension (below) for an example. It allows you to select a code line in VS Code and jump to the last commit that changed it right from there.\r\n\r\n### 3. Editor integration support\r\n\r\nLazygit includes a few changes that make it possible for editors or IDEs to provide better lazygit integration. An example of such an integration is the new [VS Code extension](https://marketplace.visualstudio.com/items?itemName=stefanhaller.vscode-lazygit): it allows you to show the log of a file, or of a range of lines, right from the editor without having to restart lazygit.\r\n\r\n## The Changes in Detail\r\n\r\n### Features ✨\r\n* Add a line blame feature (\"Show origin of line\" in the diff view) by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6322\r\n* Add a --blame option that shows where a line of a file came from by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6324\r\n* Add --listen and --server for sending --blame and --filter to a running lazygit by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6327\r\n* Add --line-range for showing the history of a range of lines of a file by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6330\r\n### Enhancements 🔥\r\n* Allow more than one prefix for skipping hooks by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6282\r\n* Close the keybindings menu with the key that opens it by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6305\r\n* Add --base-config-file and --override-config-file for editor integrations by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6308\r\n* Use the detailed commit graph automatically in Rex by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6309\r\n* Cut lines of the commit graph that lead to commits far below into arrows by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6311\r\n* Load all commits of the commits panel in the background by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6316\r\n* Load the commits of the sub-commits panel in the background by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6318\r\n* Add keys to go back and forward through the blame jumps by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6323\r\n* Wait for a key before quitting with an error if LAZYGIT_PAUSE_ON_ERROR is set by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6325\r\n* Write the focus state of lazygit's terminal to a file for editor integrations by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6331\r\n* Add a key to show the message of a commit in a popup over its diff by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6332\r\n* Allow turning off update checks with `update.days: 0` by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6333\r\n* Copy items to the clipboard with ctrl+o in the worktrees, stash and remotes panels by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6334\r\n* Copy a range of selected items to the clipboard with ctrl+o by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6335\r\n* Go to a search match that arrives while commits are still loading by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6337\r\n### Fixes 🔧\r\n* Fix the paths in the diff of an untracked file when diff.mnemonicPrefix is set by @stefanhaller in https:",
+    "release_url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at v0.69.0 -->\r\n\r\n## Highlights of this Release\r\n\r\n### Nicer diffs\r\n\r\nLazygit now has a builtin diff renderer similar to delta, so you get a pleasing visual appearance out of the box without having to install and configure an external diff renderer. Using delta might still be useful for users who want syntax highlighting, which the builtin one doesn't have, or side-by-side diffs.\r\n\r\n### Separate sections for staged and unstaged changes\r\n\r\nThe files panel now shows the files with unstaged changes and the files with staged changes in two separate sections. A file that has both appears in both sections, and the main view shows only the changes of the selected row's section. Pressing `>` or `<` lets you quickly jump between the sections. If you prefer the single list of files, you can get it back by adding the following to your config:\r\n\r\n```yml\r\ngui:\r\n  separateStagedAndUnstagedFiles: false\r\n```\r\n\r\n### Fixed and improved the \"whole graph\" view\r\n\r\nThe whole git graph (`ctrl+l` -> 'Toggle show whole git graph' in the commits view) was broken in many ways, to the point that I was considering removing that mode. But seeing that it is apparently used by so many people I decided to fix it instead, so now I no longer have to advise against using it.\r\n\r\nAlso, I found its default of showing all local and remote branches and all tags not to be very useful in large repositories, so I made this more flexible; you now have several options to choose from, beginning with showing just the upstream of the checked out branch, all the way up to everything. The default is in the middle: it shows all local branches and their upstreams; I find this to be the more useful choice in many cases. If you want to see all of them by default as before, you can do so by adding the following to your config:\r\n\r\n```yml\r\ngit:\r\n  log:\r\n    wholeGraphBranches: all\r\n```\r\n\r\nIn addition, you can hand-pick branches or tags that you want to see in the graph; to do this, press `e` on a branch or tag to toggle its visibility. The choice is remembered even after lazygit quits.\r\n\r\n### Better branch logs\r\n\r\nIn the branches panel, lazygit shows a log of the selected branch in the main view. Previously this was the raw output of a `git log` command (customizable with a config). This didn't look very good; in particular, the graph that git approximates with the `git log --graph` command is not nearly as nice as lazygit's commits panel graph, at least in terminals that support `gui.commitGraphStyle: detailed`.\r\n\r\nTo improve this, lazygit now renders the branch log itself, using the graph from the commits panel. This is always one line per commit, so it no longer shows the commit message bodies that were previously shown by default; if you prefer to see these, you can get the previous behavior back with this config entry:\r\n\r\n```yaml\r\ngit:\r\n  branchLogs:\r\n    - customLogCommand: git log --graph --color=always --decorate --date=relative --pretty=medium {{branchName}} --\r\n      wrapLines: false\r\n```\r\n\r\nYou can also configure several branch logs now, and cycle through them with `|` and `\\` like with diff renderers.\r\n\r\n### Blaming improvements\r\n\r\nThe previous release added blaming, and this release brings a few improvements in that area:\r\n- When blaming a line took you to a commit that wasn't the one you wanted to see, you had to arrow-up to select a deleted line before you could hit `enter` again; this is no longer necessary, you can press `enter` on the added line that you landed at, and it will take you back into history from there by finding the corresponding deleted line for you.\r\n- Sometimes you will land at a commit that moved the code from elsewhere in the file, or from a different file; in this case you need to find the corresponding deleted line yourself so that you can continue to blame from there. There is a new command `M` that helps with this, trying to find the line by similarity and cycling through multiple likely candidates when you press it repeatedly.\r\n- You can now blame the \"ours\" or \"theirs\" hunks of a merge conflict; this can be very helpful for understanding the conflict by finding out where the conflicting lines came from.\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at master -->\r\n\r\n## The Changes in Detail\r\n\r\n### Enhancements 🔥\r\n* Improvements to the Show origin of line command by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6372\r\n* Add a command to find the matching line of a diff by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6373\r\n* Support the \"Show origin of line\" command for the hunks of a conflict by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6375\r\n* Discard staged lines in the main view instead of unstaging them by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6377\r\n* Add \"Discard only staged changes\" to the discard menu of the files panel by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6378\r\n* Show staged and unstaged files in separate sections by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6398\r\n* Show the decorations of commits in the colors of git log by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6381\r\n* Cycle through several logs in the main view of the branches panel by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6385\r\n* Show the log of branches with lazygit's own commit graph by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6386\r\n* Show only branches and tags in the whole git graph by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6388\r\n* Find the head commit more easily in the whole git graph by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6392\r\n* Show branch names in the whole git graph by @stefanhaller in https://github.com/jesseduffield/lazygit/pull/6394\r\n* Choose which branches the whole git graph shows ",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "lazygit_0.68.0_windows_x86_64.zip",
-        "size": 8167824,
-        "sha256": "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8",
-        "official": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
+        "file": "lazygit_0.69.0_windows_x86_64.zip",
+        "size": 8493176,
+        "sha256": "b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96",
+        "official": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip",
         "mirrors": []
       }
     ],
@@ -3606,30 +3606,30 @@
     "mirrored": false
   },
   "trilium": {
-    "version": "0.108.1",
-    "released": "2026-12-11",
+    "version": "0.109.0",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1",
-    "changelog": "# v0.108.1\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\nThis is a maintenance release of 0.108, mostly for the mobile app that 0.108.0 introduced. The app now sets up sync with a server password that contains accented letters, a note created inside a protected note on a phone is protected as well, and repairing a sync mismatch from a phone can no longer erase large files on the sync server.\n\nIt also fixes two security issues of limited reach, in shared notes and in safe import. Updating is recommended for an instance that shares notes or imports archives from others.\n\nThe other fixes cover a server that crashed at startup when unpacked over an older installation, Docker containers that opened an empty document after an upgrade, and freezes in the tree, in revisions and in collections. Devices on 0.108.0 keep syncing with this version, so they can be updated in any order.\n\n## 🐞 Bugfixes\n\n1.  Server: [The server crashed at startup with `addon.initialize is not a function` when 0.108.0 was unpacked over an older installation.](https://github.com/TriliumNext/Trilium/issues/12886)\n2.  [Outdated docker image](https://github.com/TriliumNext/Trilium/issues/12223)\n\n<details>\n    <summary>Share (1)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11261\">API Reference is blank</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Sync (2)</summary>\n    <ol>\n        <li>Repairing a sync mismatch from a device that had not downloaded every large file could erase the content of those files on the sync server.</li>\n        <li>The mobile app and the in-browser version rejected a sync server password that contained accented letters such as é or č. (<a href=\"https://github.com/TriliumNext/Trilium/issues/13031\">#13031</a>, <a href=\"https://github.com/TriliumNext/Trilium/issues/13114\">#13114</a>)</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Server (2)</summary>\n    <ol>\n        <li>Docker containers whose volume was mounted at <code>/home/node/.local/share/trilium-data</code> opened a new, empty document after an upgrade instead of the existing notes.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/13110\">The Docker container piled up defunct processes left behind by the host's health checks until it was restarted.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Tree (2)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12883\">Inside a protected note, the &lt;kbd&gt;+&lt;/kbd&gt; button of the mobile note navigator, <em>Insert child note</em> in the mobile note menu and <em>Create new note</em> in the breadcrumb created an unprotected note.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12711\">After using &quot;Expand subtree&quot;, reloading Trilium sent hundreds of requests and froze until they finished.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Code (1)</summary>\n    <ol>\n        <li>Opening the revisions of a large code note with many changes froze the application.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Collections (1)</summary>\n    <ol>\n        <li>A calendar, board or geo map collection froze the browser when a saved search somewhere below it found the collection itself.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Text editor (1)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12939\">Text list styling is not saved</a></li>\n    </ol>\n</details>\n\n## 🔒️ Security improvements\n\n1.  A note behind share credentials, used as a `~shareHtml` snippet or `~shareTemplate`, was shown on public shared pages.\n2.  Safe import let some dangerous content of an imported archive through.\n",
+    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0",
+    "changelog": "# v0.109.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\n> [!WARNING]\n> **Docker users: check your volume path before pulling this image.** If your volume is mounted at `/home/node/.local/share/trilium-data` and you have run v0.106 to v0.108, those versions did not use your volume: they stored the notes you wrote since that upgrade inside the container, and pulling a new image deletes them. Before pulling, stop the container (without removing it) and copy its whole data directory out with `docker stop <container>` and `docker cp <container>:/home/node/trilium-data ./trilium-data-recent`, then change the path after the colon in your volume mount to `/home/node/trilium-data`. Since v0.108.1, Trilium refuses to start when your notes are at the old path and there are none at the new one, instead of opening an empty document.\n\nYou can now manage tasks in Trilium, set reminders on your notes and get notifications. The new Task List collection, in beta, groups tasks by due date or by priority, and tasks can repeat. Trilium shows a notification for a reminder or a task that is due, and can also forward it by email or to your phone.\n\nCode blocks in text notes have the color schemes and code folding of code notes, and syntax highlighting for 48 more languages. Canvas notes have a new toolbar, which also fits on phones, and large note maps are much faster.\n\nFor e-paper screens, a new E-ink mode shows a plain white theme without animations. On Onyx Boox tablets, writing by hand has as little delay as in the tablet's own notes app. You can also import your notes from Samsung Notes, including the handwritten ones, and link to a note from other applications on the desktop.\n\nThis release also has many security fixes, in sync, sign-in, shared pages and the display of notes that come from others. Updating is recommended for everyone.\n\n## 💡 Key highlights\n\n### Notifications\n\nTrilium now has [notifications](https://docs.triliumnotes.org/user-guide/concepts/notifications), listed under a bell in the tab bar, or in the launch bar on a phone. They come from Trilium and from your scripts, and sync between your devices. Clicking one opens its note.\n\nImportant notifications can be forwarded by email, to a webhook (such as a push service for your phone) or to a script. Forwarding is set up on the new _Notifications_ page of the settings.\n\n### Reminders\n\nYou can now set [reminders](https://docs.triliumnotes.org/user-guide/concepts/notifications/reminders) on any note, with _Set reminder..._ in the note menu. Calendar events can have reminders before they start or when they end. Reminders can repeat.\n\nA reminder shows a notification that you can snooze or dismiss, and that can be forwarded to your phone. _Reminders_ in the global menu lists the reminders of all your notes.\n\nReminders also work offline. Dismissing or snoozing one on a device does the same on the others after a sync.\n\n### Import from Samsung Notes\n\nNotes saved from Samsung Notes as `.sdocx` files can now be [imported](https://docs.triliumnotes.org/user-guide/concepts/import-export/import-from-apps/samsung-notes), one at a time or many at once. Typed notes become text notes with their formatting, images and voice recordings. Notes with handwriting become handwriting notes, with their strokes and the PDF pages they were written on.\n\n### E-ink screens and Boox tablets\n\nThe [Appearance settings](https://docs.triliumnotes.org/user-guide/concepts/themes) have a new _E-ink mode_, with a plain white theme, black edges, and no animations or shadows. The setting applies only to the current device.\n\nOn Onyx Boox tablets, the mobile app turns this mode on by default. Writing in a [handwriting note](https://docs.triliumnotes.org/user-guide/note-types/handwriting) has as little delay as in the tablet's own notes app, and the page-turn buttons change the page of the note.\n\n### Links to notes from other applications\n\nThe desktop application now opens [`trilium://` links](https://docs.triliumnotes.org/user-guide/advanced-usage/app-links), so you can link to a note from other applications, such as a task manager or an email. To get a link, select _Copy link to note_ in the note menu, in a tab's menu or in the note tree.\n\nLinks can also open a search, today's journal note, or a place inside a note, such as a heading or a PDF page.\n\n### Task List (beta)\n\n[Task List](https://docs.triliumnotes.org/user-guide/collections/task-list) is a new collection that shows its notes as a list of tasks, grouped by due date or by priority. Each task is a note, so it can contain text, links and attachments. You can edit it in a pane beside the list.\n\nTasks can repeat, for example every Tuesday and Friday. Trilium shows a notification when a task is due. You can also switch an existing collection or a saved search to a task list.\n\n### New code blocks\n\n[Code blocks](https://docs.triliumnotes.org/user-guide/note-types/text/developer-formatting/code-blocks) in text notes now use the same editor as code notes, with its color schemes and code folding. They support syntax highlighting for 48 more languages, and editing large blocks is faster.\n\n![A JavaScript code block with line numbers, a fold arrow and the name of its language](https://raw.githubusercontent.com/TriliumNext/Trilium/37a65b59d5e2e6f8f1c2353895fc8dd8bad43311/docs/User%20Guide/User%20Guide/Note%20Types/Text/Developer-specific%20formatting/Code%20blocks_image.png)\n\nWord wrap, line numbers and tab width can be set for each block. A block can also be made read-only, or shown in a resizable box beside the text.\n\nThis was previously an experimental feature called _Extended code blocks_.\n\n#",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "TriliumNotes-v0.108.1-windows-x64.zip",
-        "size": 228835018,
-        "sha256": "607b7c859898cb903da954e3de1a16bd18f89dc253cd6588e24333b0684b16c3",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-x64.zip",
+        "file": "TriliumNotes-v0.109.0-windows-x64.zip",
+        "size": 230373840,
+        "sha256": "e50645e7cbe94db4976f5cefd9582ab43a9d6490686b1766f314763be9517b10",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TriliumNotes-v0.108.1-windows-x64.exe",
-        "size": 224535200,
-        "sha256": "e42e2e44f9f38b986c7a9a011c8895e954e3b79bab1ba22b917ff2f0e011bd1b",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-x64.exe",
+        "file": "TriliumNotes-v0.109.0-windows-x64.exe",
+        "size": 225989280,
+        "sha256": "ee69133a8072791bb41ac3b44432acc1a9aaf141b8758ab6c0c90dbdb43c233c",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.exe",
         "mirrors": []
       }
     ],
@@ -6341,20 +6341,20 @@
     "mirrored": false
   },
   "gui-for-singbox": {
-    "version": "1.29.0",
-    "released": "2026-11-10",
+    "version": "1.30.0",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0",
-    "changelog": "Auto-generated release from GitHub Actions.\n",
+    "release_url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.30.0",
+    "changelog": "Auto-generated release from GitHub Actions.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "GUI.for.SingBox-windows-amd64.zip",
-        "size": 6499416,
-        "sha256": "8af71af43e25ddfe5e4f60e264efa46e94968d84ff9fbf81e477e746e03d2a95",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-windows-amd64.zip",
+        "size": 6497042,
+        "sha256": "bfd67102827ea73a2e9c3a4654494f0fdf70d2eb8a79ae2e9141f4b01f62419e",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-amd64.zip",
         "mirrors": []
       },
       {
@@ -6362,9 +6362,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.SingBox-darwin-arm64.zip",
-        "size": 5568133,
-        "sha256": "c1656182b1ea8014946305ceab3c91f729ee6ca288bef686c97e4e0c558be4c2",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-darwin-arm64.zip",
+        "size": 5461651,
+        "sha256": "b2fb6b8d3ba95e467cc8ed34e0599c8f986d0ee8fa935523c1d5f94569997bda",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-darwin-arm64.zip",
         "mirrors": []
       },
       {
@@ -6372,29 +6372,29 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.SingBox-darwin-amd64.zip",
-        "size": 6131948,
-        "sha256": "614dc6b8a809c1c2ad387d1eabbe00ade9bce70440a138e8b75c8159e5c49add",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-darwin-amd64.zip",
+        "size": 6025427,
+        "sha256": "8610de0d419497f462442b78254e1eb48c90d38998a899f11998f419dd20487f",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-darwin-amd64.zip",
         "mirrors": []
       }
     ],
     "mirrored": false
   },
   "gui-for-clash": {
-    "version": "1.29.0",
-    "released": "2026-11-10",
+    "version": "1.30.0",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.29.0",
-    "changelog": "Auto-generated release from GitHub Actions.\n",
+    "release_url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.30.0",
+    "changelog": "Auto-generated release from GitHub Actions.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "GUI.for.Clash-windows-amd64.zip",
-        "size": 6627370,
-        "sha256": "9a2db3efa2a3761d4126dce8bf4b54b806044a23fd655f9bb87605c5c58fb93e",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-windows-amd64.zip",
+        "size": 6660770,
+        "sha256": "49ed0cd6f0adb1423fd9ff0179932274d54903302981c493b0f6aed1b9ec626f",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-amd64.zip",
         "mirrors": []
       },
       {
@@ -6402,9 +6402,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.Clash-darwin-arm64.zip",
-        "size": 5594047,
-        "sha256": "f7544ca07f2abd61cd812687d5f33ab544bbf105f6cd1ddd6b6c1edd91c750ab",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-darwin-arm64.zip",
+        "size": 5625827,
+        "sha256": "078a82aab9043f7b546131a4b3b4c0b67dfdbd79b059fae7512bd419d35dec6e",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-darwin-arm64.zip",
         "mirrors": []
       },
       {
@@ -6412,9 +6412,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.Clash-darwin-amd64.zip",
-        "size": 6156037,
-        "sha256": "3e0f96011386cd4abfd0faba27a39ee682583790d6df1fc614888f15088e7d60",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.29.0/GUI.for.Clash-darwin-amd64.zip",
+        "size": 6191477,
+        "sha256": "fb6067cafddef382f04e4abfb5994d6815dfb0c6b9790a3423857c2021f87048",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-darwin-amd64.zip",
         "mirrors": []
       }
     ],
