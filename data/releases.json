@@ -2402,20 +2402,20 @@
     "mirrored": false
   },
   "cherry-studio": {
-    "version": "2.2.11",
-    "released": "2026-12-23",
+    "version": "2.2.12",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.11",
-    "changelog": "## Downloads (v2.2.11)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.11 - Plugin Controls, New Models and Window Fixes\n\n✨ New Features\n- [Extensions] Manage built-in Agent tools and skills individually in Extensions, with per-tool automatic approval. Tool settings show readable titles next to call names, disabling a plugin removes its guidance and revokes its tools in active sessions, and Smart Approval, Full Access and Plan apply the matching MCP rules. Claude and Pi honor the same server-wide Agent restrictions.\n- [Usage] Usage moved to Settings › Preferences with a source switcher that brings local Agent usage together, a per-agent summary panel, an infinite-scrolling Requests page and Excel/CSV export.\n- [Models] Added Claude Opus 5.6 and Sonnet 5.6 with adjustable reasoning effort and Claude Code support. Also added a Qwen Token Plan provider preset and Kimi K3.2 Flash for Kimi Code with image and video input.\n- [Chat] Drag pinned models into your preferred order in the model picker; the order is kept across restarts.\n- [Agents] New agents get a random avatar shape and color, and existing agents still on the default sprout receive their own stable avatar.\n- [Archive] An optional Archive entry in the Launchpad and sidebar lets you open, restore or permanently delete archived items without going through Settings.\n- [Agents] Pi Durable can resume a reply automatically when a background Bash command finishes.\n\n🐛 Bug Fixes\n- [Chat] Question and tool approval shortcuts work from the conversation tab again, with Enter and Escape for approvals while typing in editors and dialogs is preserved. Detached chats ask before discarding an unsent draft, restored replies stop repeating the same compaction warning, and tool headers no longer grab text selection.\n- [Chat] Models that cannot serve a chat request are no longer offered, and an already selected one explains why and stops the request. Conversation naming failures show a localized reason with the original error under details.\n- [Context] The /context panel reports window usage correctly, and agent auto-compaction uses the full model context window, surfaces compaction failures without blocking chat and warns when the compression model is unavailable.\n- [Models] Copied GitHub Copilot providers authenticate again, and copied DashScope Qwen and Zhipu providers keep their temperature limits. Gemini-backed relays accept tool schemas again (including empty additionalProperties and numeric thinking levels), providers that reject reasoning with tools can retry without it, and adaptive-thinking requests no longer carry an invalid budget.\n- [Usage] Billing scales all CherryIN off-peak rate buckets, keeps default DeepSeek and CherryIN schedules when a model's runtime id is empty, and settles cache-write, tier and image rates correctly. Cherry Cloud models and subscription usage no longer stay empty or loading when the service responds slowly.\n- [MCP] Expired remote HTTP sessions reinitialize after a 404 health probe instead of halting retries. Detached MCP tasks no longer trigger spurious wakeups, and late or duplicate events no longer overwrite a stop or error reason.\n- [Scheduled Tasks] Run history loads beyond 500 records, failed runs describe the cause in the interface language, and the view follows renames, rebinding and tab switches. One-time tasks no longer fire with hidden seconds from the date-time picker, and the cron tool reports unknown arguments instead of ignoring them.\n- [Knowledge] Narrow knowledge-base lists reveal full source type, status, update time and sortable column names on hover and keyboard focus, keep the focused row visible across layout changes, and let clicks pass through to headers. Notes can now use a custom folder whose path shares a prefix with the managed folders.\n- [Work] The Filters submenu and Show menu stay reachable and correct their labels after language changes in narrow or zoomed windows.\n- [Phone Remote] Small and zoomed windows keep pairing instructions, download controls, the connection method and the iOS QR code visible, and desktop identity recovery now works in detached windows.\n- [Archive] Nar",
+    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12",
+    "changelog": "## Downloads (v2.2.12)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.12 - Local Models, Agent Workspace and Interface Refinements\n\n✨ New Features\n- [Local Models] Run GGUF chat models locally with hardware-aware recommendations and NPU detection, resumable parallel downloads with mirror speed probing, and a redesigned Local Models library.\n- [Models] Providers appear as independent rows in Model Services even when they share a preset; reorder each row or add another instance from its menu.\n- [Models] Added Gemini Helium to the Gemini provider and Hunyuan 4.1 Flash to the OpenRouter catalog.\n- [Chat] Added a \"Show message header\" setting; with headers hidden in bubble style the assistant name shows in the conversation top bar, and merged imported replies gain copy and export actions.\n- [Chat] Live process groups default to a compact header with a one-line latest-step preview, with a Message Settings option to expand every live step, and completed multi-step turns collapse into a single Processed group.\n- [Agent] Agents can emit progress commentary and message phases (commentary, partial answer, final answer) with per-agent editable guidance and matching display, copy and auto-read.\n- [Agent] Pending cross-session deliveries queue above the composer, delivered messages show as a timeline marker, and session read/search jump cards stay in tool history with real titles.\n- [Agent] The tool timeline shows Write/Edit filenames, edit ranges and line counts, and batched web fetch rows show favicon and URL source chips.\n- [Agent] Added a create-project action to the Project section header.\n- [Agent] Locally installed agent CLIs can now be upgraded inside the app with native self-upgrade, npm/pnpm/bun support, and Homebrew guidance.\n- [Labs] Added an experimental Minimal mode with an Agent home, searchable conversation history and a compact launchpad; Efficiency mode stays the default.\n- [Avatar] The avatar picker now has separate Avatar, Emoji and Upload tabs, and Cherry IP avatars can use a custom color.\n- [Notifications] The notification center is now separate from OS delivery: completions no longer appear there but still show in-app toasts and background OS notifications.\n- [Cloud] After signing in to Cherry Cloud, default models still on a Cherry-provided or unset model switch silently to the free default model; activating a paid plan no longer changes your default model.\n- [Onboarding] The first-run Cherry Cloud sign-in option now requires privacy consent, and eligible users can choose CherryIN, skip setup or configure another provider.\n- [Git] Added worktree session defaults: start new sessions from remote, a per-project default workspace mode, and session/fork choices limited to Current checkout or New worktree.\n- [GitHub] Repository admins can force-merge blocked pull requests with explicit confirmation.\n- [Extensions] Plugin npm tarballs are verified against the signed catalog before installation.\n\n🐛 Bug Fixes\n- [Models] Fixed provider connection and model detection for base URLs without a scheme or with an uppercase scheme, aggregator Gemini lookups, invalid date or listing suffixes in model IDs, and namespaced reasoning IDs.\n- [Models] Fixed copied Qwen and OVMS providers losing thinking toggles, streaming tool calls from non-standard relays, DeepSeek thinking replay across providers, Anthropic thinking budgets exceeding the max tokens, third-party Responses endpoints, and developer-role rejections on OpenAI-compatible endpoints.\n- [Local Models] Fixed the missing thinking toggle for local chat models and hardened llama-server restart, abort cleanup and response parsing.\n- [Chat] Abort and drain in-flight replies before clearing topic messages, keep newer unsent drafts, keep the draft when Enter finds no matching MCP server, reduce redraws while streaming, stop avatar animation after interrupted turns, and keep the token details summary visible while its details scroll.\n- [Search] Keep emoji and other astral characters intact in snippets, remove angle brackets from email autolinks only for bracketed queries, speed up short-term message search, and keep digit-bearing Chromium ne",
     "downloads": [
       {
         "label": "Windows x64 · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Cherry-Studio-2.2.11-win-x64-portable.exe",
-        "size": 323408040,
-        "sha256": "bddbc53ac9d20f21c3988b074f2bf444c37195654e09b94d3f50f7430acfec9c",
-        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-win-x64-portable.exe",
+        "file": "Cherry-Studio-2.2.12-win-x64-portable.exe",
+        "size": 324353328,
+        "sha256": "9e21b5af5da63110478e437346487555ee2e20b7a9cdb2c765b2f64f48a90d24",
+        "official": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe",
         "mirrors": []
       }
     ],
@@ -5499,20 +5499,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.2.1.9",
-    "released": "2026-12-23",
+    "version": "1.2.1.12",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.1.9",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.1.12",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.2.1.9_release.exe",
+        "file": "DoubaoIME_Installer_1.2.1.12_release.exe",
         "size": null,
-        "sha256": "268de9e75b965512bfdccc2f8270c4b88f8cf827c48b452a12f82e91dc513e4a",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.9_release.exe",
+        "sha256": "2a99b83f0a7d1a78e9a06f931f863775f92900b56ebfbc61c55d353076518b86",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.12_release.exe",
         "mirrors": []
       }
     ],
@@ -6511,20 +6511,20 @@
     "mirrored": false
   },
   "clashx-meta": {
-    "version": "1.4.48",
-    "released": "2026-11-13",
+    "version": "1.4.50",
+    "released": "2026-12-25",
     "verified": "2026-12-25",
-    "release_url": "https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.48",
-    "changelog": "**Full Changelog**: https://github.com/MetaCubeX/ClashX.Meta/compare/v1.4.47...v1.4.48",
+    "release_url": "https://github.com/MetaCubeX/ClashX.Meta/releases/tag/v1.4.50",
+    "changelog": "**Full Changelog**: https://github.com/MetaCubeX/ClashX.Meta/compare/v1.4.49...v1.4.50",
     "downloads": [
       {
         "label": "macOS · ZIP",
         "platform": "macOS",
         "portable": true,
         "file": "ClashX.Meta.zip",
-        "size": 90450023,
-        "sha256": "53b8384423507aa305d9411dc2643c0e5ef02da442ff97d307602341301eca12",
-        "official": "https://github.com/MetaCubeX/ClashX.Meta/releases/download/v1.4.48/ClashX.Meta.zip",
+        "size": 95054641,
+        "sha256": "49a11f8f72d90cb1b6812b9c8aea268656f4916ca34990a96ce2d9e2bd947f4b",
+        "official": "https://github.com/MetaCubeX/ClashX.Meta/releases/download/v1.4.50/ClashX.Meta.zip",
         "mirrors": []
       }
     ],
