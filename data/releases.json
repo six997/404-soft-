@@ -654,7 +654,7 @@
   "telegram": {
     "version": "7.5.4",
     "released": "2026-12-22",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.5.4",
     "changelog": "",
     "downloads": [
@@ -685,7 +685,7 @@
   "discord": {
     "version": "1.0.9275",
     "released": "2026-12-18",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Discord/Discord/1.0.9275",
     "changelog": "",
     "downloads": [
@@ -748,7 +748,7 @@
   "chrome": {
     "version": "159.0.8154.113",
     "released": "2026-12-17",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/159.0.8154.113",
     "changelog": "",
     "downloads": [
@@ -790,7 +790,7 @@
   "edge": {
     "version": "159.0.4402.70",
     "released": "",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge/159.0.4402.70",
     "changelog": "",
     "downloads": [
@@ -811,7 +811,7 @@
   "brave": {
     "version": "159.1.101.68",
     "released": "2026-12-22",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave/159.1.101.68",
     "changelog": "",
     "downloads": [
@@ -923,7 +923,7 @@
   "fdm": {
     "version": "6.37.0.7199",
     "released": "2026-11-10",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SoftDeluxe/FreeDownloadManager/6.37.0.7199",
     "changelog": "",
     "downloads": [
@@ -1086,7 +1086,7 @@
   "todesk": {
     "version": "4.7.4.3",
     "released": "2024-07-25",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/y/Youqu/ToDesk/4.7.4.3",
     "changelog": "",
     "downloads": [
@@ -1107,7 +1107,7 @@
   "parsec": {
     "version": "150.104.1.0",
     "released": "",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Parsec/Parsec/150.104.1.0",
     "changelog": "",
     "downloads": [
@@ -1149,7 +1149,7 @@
   "gpu-z": {
     "version": "2.72.0",
     "released": "2026-11-19",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TechPowerUp/GPU-Z/2.72.0",
     "changelog": "",
     "downloads": [
@@ -1345,7 +1345,7 @@
   "bandizip": {
     "version": "8.03",
     "released": "2026-12-20",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bandisoft/Bandizip/8.03",
     "changelog": "",
     "downloads": [
@@ -1386,7 +1386,7 @@
   "geek-uninstaller": {
     "version": "1.6.1.201",
     "released": "2026-12-10",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GeekUninstaller/GeekUninstaller/1.6.1.201",
     "changelog": "",
     "downloads": [
@@ -1407,7 +1407,7 @@
   "bcuninstaller": {
     "version": "6.3.0.0",
     "released": "2026-09-07",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Klocman/BulkCrapUninstaller/6.3.0.0",
     "changelog": "",
     "downloads": [
@@ -1519,7 +1519,7 @@
   "bitwarden": {
     "version": "2026.11.2",
     "released": "2026-12-17",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bitwarden/Bitwarden/2026.11.2",
     "changelog": "",
     "downloads": [
@@ -1561,7 +1561,7 @@
   "cryptomator": {
     "version": "1.20.0",
     "released": "2026-12-17",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cryptomator/Cryptomator/1.20.0",
     "changelog": "",
     "downloads": [
@@ -1582,7 +1582,7 @@
   "potplayer": {
     "version": "26.10.21.0",
     "released": "2026-11-02",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Daum/PotPlayer/26.10.21.0",
     "changelog": "",
     "downloads": [
@@ -1716,7 +1716,7 @@
   "qq-music": {
     "version": "22.22",
     "released": "",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/QQMusic/22.22",
     "changelog": "【播放器】新增 AI 特效播放器\n【皮肤中心】个性主题增加特效广场",
     "downloads": [
@@ -1819,7 +1819,7 @@
   "krita": {
     "version": "5.3.5.0",
     "released": "2026-11-18",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Krita/5.3.5.0",
     "changelog": "",
     "downloads": [
@@ -1923,7 +1923,7 @@
   "libreoffice": {
     "version": "26.8.4.1",
     "released": "2026-12-18",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheDocumentFoundation/LibreOffice/26.8.4.1",
     "changelog": "",
     "downloads": [
@@ -2056,7 +2056,7 @@
   "calibre": {
     "version": "9.21.0",
     "released": "2026-12-18",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/calibre/calibre/9.21.0",
     "changelog": "",
     "downloads": [
@@ -2210,7 +2210,7 @@
   "heidisql": {
     "version": "12.23.0.7453",
     "released": "2026-12-05",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HeidiSQL/HeidiSQL/12.23.0.7453",
     "changelog": "",
     "downloads": [
@@ -2312,7 +2312,7 @@
   "putty": {
     "version": "0.85.0.0",
     "released": "2026-08-14",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PuTTY/PuTTY/0.85.0.0",
     "changelog": "",
     "downloads": [
@@ -2353,7 +2353,7 @@
   "autohotkey": {
     "version": "2.0.35",
     "released": "2026-12-19",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.35",
     "changelog": "",
     "downloads": [
@@ -3928,7 +3928,7 @@
   "pdf24": {
     "version": "11.36.1",
     "released": "",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.1",
     "changelog": "",
     "downloads": [
@@ -4250,7 +4250,7 @@
   "hwmonitor": {
     "version": "1.68",
     "released": "2026-09-14",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CPUID/HWMonitor/1.68",
     "changelog": "",
     "downloads": [
@@ -4553,7 +4553,7 @@
   "wetype": {
     "version": "3.0.5.10",
     "released": "2026-12-24",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeType/3.0.5.10",
     "changelog": "",
     "downloads": [
@@ -5159,7 +5159,7 @@
   "mkvtoolnix": {
     "version": "103.0.0",
     "released": "2026-10-18",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MoritzBunkus/MKVToolNix/103.0.0",
     "changelog": "",
     "downloads": [
@@ -5292,7 +5292,7 @@
   "wireshark": {
     "version": "5.0.1",
     "released": "2026-12-16",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WiresharkFoundation/Wireshark/5.0.1",
     "changelog": "",
     "downloads": [
@@ -5375,7 +5375,7 @@
   "palminput": {
     "version": "3.3.0.1030",
     "released": "2026-08-24",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/3/360/PalmInput/3.3.0.1030",
     "changelog": "1. 双拼支持全拼显示，适配 9 种方案\n2. 修复自定义短语导入、隐藏失效问题\n3. 修复手动升级重复触发，提升稳定性",
     "downloads": [
@@ -5438,7 +5438,7 @@
   "qq-wubi": {
     "version": "2.4",
     "released": "2021-09-28",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/QQWubi/2.4",
     "changelog": "1. 修复设置修改不生效的问题\n2. 修复个人设置内容丢失的问题\n3. 适配“高分屏”，优化状态栏、写作窗口等显示效果\n4. 修复中文状态下无法使用英文标点的问题\n5. 修复大写锁定状态下无法使用 shift 切换中英文的问题",
     "downloads": [
@@ -5501,7 +5501,7 @@
   "doubao-ime": {
     "version": "1.2.1.12",
     "released": "2026-12-25",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.1.12",
     "changelog": "",
     "downloads": [
@@ -5572,7 +5572,7 @@
   "google-japanese-input": {
     "version": "3.35.6350.0",
     "released": "2026-11-02",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/JapaneseIME/3.35.6350.0",
     "changelog": "",
     "downloads": [
