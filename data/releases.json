@@ -1488,11 +1488,11 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "18.1",
-    "released": "2026-12-19",
+    "version": "18.2",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/18.1",
-    "changelog": "## [18.1] - 2026-12-19\r\n- Hotfix: Reverse Mouse wheel activation bug",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/18.2",
+    "changelog": "## [18.2] - 2026-12-29\r\n- New: Auditing tab scans for drifts and tweak status\r\n- New: Power Plans is now available, with ability to enable Ultimate performance plan\r\n- New: Uninstall OneDrive option is now back and more reliable than before\r\n- New: Global search box has been added for easier access to tweaks\r\n- Improved: Tweaks that relied on .reg and .bat files are now fully migrated in code\r\n- Improved: Activity logs is more accurate and expanded\r\n- Improved: Some visual bugs are fixed and UX is improved",
     "downloads": [],
     "mirrored": false
   },
@@ -1735,20 +1735,20 @@
     "source": "winget"
   },
   "screentogif": {
-    "version": "2.43.3",
-    "released": "2026-12-28",
+    "version": "2.43.4",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/NickeManarin/ScreenToGif/releases/tag/2.43.3",
-    "changelog": "# What's new?\r\n\r\n* Allow mousewheel scrolling in frame list by @corvinsz in https://github.com/NickeManarin/ScreenToGif/pull/1475\r\n\r\n### Fixed:\r\n\r\n* Remove misleading duration unit in Statistics by @NikitaMGrimm in https://github.com/NickeManarin/ScreenToGif/pull/1485\r\n* Fix crash when canceling video import by @NikitaMGrimm in https://github.com/NickeManarin/ScreenToGif/pull/1484\r\n* Save the automated tasks list when a task is ticked or unticked (#1487) by @instigator21 in https://github.com/NickeManarin/ScreenToGif/pull/1501\r\n* Add an option to hide taskbar icons by @metergames in https://github.com/NickeManarin/ScreenToGif/pull/1489\r\n* Keep the editor panel title in the selected language (#1206) by @instigator21 in https://github.com/NickeManarin/ScreenToGif/pull/1503\r\n* Fix next argument being skipped when -region fails to parse by @lingyicute in https://github.com/NickeManarin/ScreenToGif/pull/1504\r\n* Use colored add and remove icons in automated tasks by @MORTEM3845 in https://github.com/NickeManarin/ScreenToGif/pull/1493\r\n* Fix GDI resource leak when drawing selection frames by @MORTEM3845 in https://github.com/NickeManarin/ScreenToGif/pull/1492\r\n* Fix MaximumBounds calculation for reversed monitor arrangements by @fz0000 in https://github.com/NickeManarin/ScreenToGif/pull/1449\r\n* Fix clipped editor dropdown options by @bugs0000 in https://github.com/NickeManarin/ScreenToGif/pull/1508\r\n* Fix WebP export with FFmpeg 9 by @tiidall in https://github.com/NickeManarin/ScreenToGif/pull/1510\r\n* Spanish: translate missing Options, Recorder and Editor strings by @matedor159 in https://github.com/NickeManarin/ScreenToGif/pull/1509\r\n* Fix APNGs made by FFmpeg being imported as a single frame by @Claniel in https://github.com/NickeManarin/ScreenToGif/pull/1516\r\n* Portuguese: translate missing strings by @azevedo1z in https://github.com/NickeManarin/ScreenToGif/pull/1515\r\n* Fix AVIF exports on FFmpeg versions without vsync by @leopalmieri-spec in https://github.com/NickeManarin/ScreenToGif/pull/1513\r\n* Fix wrong frame delays in Gifski exports by @luimnae in https://github.com/NickeManarin/ScreenToGif/pull/1514\r\n* Fix wrong colors in videos exported with FFmpeg by @Claniel in https://github.com/NickeManarin/ScreenToGif/pull/1517",
+    "release_url": "https://github.com/NickeManarin/ScreenToGif/releases/tag/2.43.4",
+    "changelog": "# What's new?\r\n\r\n* The MSI and portable EXE variants of the app were crashing on staret due to a bug in .NET 11.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "ScreenToGif.2.43.3.Portable.x64.zip",
-        "size": 77534565,
-        "sha256": "c948ccac81783dec81416301a8e8618ed157d5f2cf3023dfe2626f0cef2b0a2f",
-        "official": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.x64.zip",
+        "file": "ScreenToGif.2.43.4.Portable.x64.zip",
+        "size": 74759644,
+        "sha256": "4681fa7c0b6df37c63d663e79b9a83c7661da02ea977d8c63e84b75d42e3b06d",
+        "official": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip",
         "mirrors": []
       }
     ],
@@ -6341,20 +6341,20 @@
     "mirrored": false
   },
   "gui-for-singbox": {
-    "version": "1.30.0",
-    "released": "2026-12-25",
+    "version": "2.0.0-dev",
+    "released": "2026-12-27",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.30.0",
-    "changelog": "Auto-generated release from GitHub Actions.",
+    "release_url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v2.0.0-dev",
+    "changelog": "Auto-generated release from GitHub Actions.\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "GUI.for.SingBox-windows-amd64.zip",
-        "size": 6497042,
-        "sha256": "bfd67102827ea73a2e9c3a4654494f0fdf70d2eb8a79ae2e9141f4b01f62419e",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-amd64.zip",
+        "size": 6755452,
+        "sha256": "736e1eb52305cd2e44a6b6c01f94b1bccd7b7493d58ee0b78f06e4066ef66b18",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v2.0.0-dev/GUI.for.SingBox-windows-amd64.zip",
         "mirrors": []
       },
       {
@@ -6362,9 +6362,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.SingBox-darwin-arm64.zip",
-        "size": 5461651,
-        "sha256": "b2fb6b8d3ba95e467cc8ed34e0599c8f986d0ee8fa935523c1d5f94569997bda",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-darwin-arm64.zip",
+        "size": 5694548,
+        "sha256": "5d04008fae8d5d5bb48b3ed01d7ae02f7952fbed177b176a1d1dc7f2a0a6fffd",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v2.0.0-dev/GUI.for.SingBox-darwin-arm64.zip",
         "mirrors": []
       },
       {
@@ -6372,29 +6372,29 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.SingBox-darwin-amd64.zip",
-        "size": 6025427,
-        "sha256": "8610de0d419497f462442b78254e1eb48c90d38998a899f11998f419dd20487f",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-darwin-amd64.zip",
+        "size": 6274189,
+        "sha256": "0fe3d4f6e970bf3a57b182dee2ff1b252be4f7a8e452db75ed005cbdcbf04d42",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v2.0.0-dev/GUI.for.SingBox-darwin-amd64.zip",
         "mirrors": []
       }
     ],
     "mirrored": false
   },
   "gui-for-clash": {
-    "version": "1.30.0",
-    "released": "2026-12-25",
+    "version": "2.0.0-dev",
+    "released": "2026-12-27",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v1.30.0",
-    "changelog": "Auto-generated release from GitHub Actions.",
+    "release_url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/tag/v2.0.0-dev",
+    "changelog": "Auto-generated release from GitHub Actions.\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "GUI.for.Clash-windows-amd64.zip",
-        "size": 6660770,
-        "sha256": "49ed0cd6f0adb1423fd9ff0179932274d54903302981c493b0f6aed1b9ec626f",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-amd64.zip",
+        "size": 6918198,
+        "sha256": "7e91782fa13aea4b9c9c8c6baecf45c2516a8bf886951609fc0d84ea25daa372",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-amd64.zip",
         "mirrors": []
       },
       {
@@ -6402,9 +6402,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.Clash-darwin-arm64.zip",
-        "size": 5625827,
-        "sha256": "078a82aab9043f7b546131a4b3b4c0b67dfdbd79b059fae7512bd419d35dec6e",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-darwin-arm64.zip",
+        "size": 5913615,
+        "sha256": "dc0dc959d3707df54288ca45b6f8e8a6f7b5480fe6baf2a6e7645c7abbaeffde",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-darwin-arm64.zip",
         "mirrors": []
       },
       {
@@ -6412,9 +6412,9 @@
         "platform": "macOS",
         "portable": false,
         "file": "GUI.for.Clash-darwin-amd64.zip",
-        "size": 6191477,
-        "sha256": "fb6067cafddef382f04e4abfb5994d6815dfb0c6b9790a3423857c2021f87048",
-        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-darwin-amd64.zip",
+        "size": 6492873,
+        "sha256": "b0bb121c23278334cf21ce5283ac354830a315c2a8223643f004e80a795ccf5e",
+        "official": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-darwin-amd64.zip",
         "mirrors": []
       }
     ],
