@@ -610,10 +610,10 @@
     "mirrored": false
   },
   "wechat": {
-    "version": "4.2.2.13",
-    "released": "2026-12-24",
+    "version": "4.2.2.16",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.2.13",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/WeChat/Universal/4.2.2.16",
     "changelog": "",
     "downloads": [
       {
@@ -622,7 +622,7 @@
         "portable": false,
         "file": "WeChatWin_4.2.2.exe",
         "size": null,
-        "sha256": "b844de4f3a13c3bca14b5946fac657c91cc4a2bfaa7f61fa227cfd9e28bb58e3",
+        "sha256": "6712eddbd45b1f6bec94990f3ffb462643bc7401515e92fbdef7b8c7984c1b00",
         "official": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe",
         "mirrors": []
       }
@@ -704,20 +704,20 @@
     "source": "winget"
   },
   "feishu": {
-    "version": "8.12.7",
-    "released": "2026-12-21",
+    "version": "8.13.8",
+    "released": "2026-12-28",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.12.7",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.13.8",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Feishu-win32_x64-8.12.7-signed.exe",
+        "file": "Feishu-win32_x64-8.13.8-signed.exe",
         "size": null,
-        "sha256": "b95155a9b899f60078e40198e1aa0af4231929ebad7c004c06966e64ca501072",
-        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/651175d9/Feishu-win32_x64-8.12.7-signed.exe",
+        "sha256": "5838f35fc09b0f69864138fa3e6b9d252cebbaf6455056c9391e4466c496bdfe",
+        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/254fb2db/Feishu-win32_x64-8.13.8-signed.exe",
         "mirrors": []
       }
     ],
@@ -1468,20 +1468,20 @@
     "source": "winget"
   },
   "powertoys": {
-    "version": "0.103.3551",
-    "released": "2026-12-22",
+    "version": "0.103.3622",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
-    "changelog": "![Hero image of what's new in version 0.103](https://github.com/user-attachments/assets/a8a7a07f-d272-4829-bca7-314962178f2c)\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | sha256 hash |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.103.3551.0-x64.exe][ptUserX64] | FA51B2C2760458A2D699C0D80DD3D5024368986C26CDCB00981717F14DED8C60 |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.103.3551.0-arm64.exe][ptUserArm64] | 976045DE8646A46BB04C61320288C0A6B5097618FE8254F06D480321C822CE6A |\r\n| Machine wide - x64 | [PowerToysSetup-0.103.3551.0-x64.exe][ptMachineX64] | 6EC94B191A316722BEB02034FB001B7B6E1304CB77DDFCEAC946708E9336149E |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.103.3551.0-arm64.exe][ptMachineArm64] | 445C98BFDA4B3196CFC21942BC1C1CBC75A9B265B57DF2B044F02E83FD9E155D |\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe\r\n\r\n##\r\n\r\n#### Highlights\r\n\r\nFor 0.103, we've been heads down on **making PowerToys faster** and **fixing crashes and hangs**, and we updated a lot of our infrastructure along the way. Most of this work happens under the hood, but you should feel it: PowerToys now does less work at startup and runs more reliably day to day. There's plenty of new stuff too, including a **Command Palette tray menu**, a redesigned **Performance Monitor**, **Paste as JPG** in Advanced Paste, and a **WinUI 3 Workspaces editor** with a command line to match.\r\n\r\n> [!IMPORTANT]\r\n> **Microsoft Store users:** If you installed PowerToys through the Microsoft Store, the 0.103 update might not show up yet. We're working on a fix.\r\n>\r\n> **Mouse Without Borders:** Update PowerToys on all connected PCs to the same version. This release can't connect to older versions. You can keep your existing pairing key.\r\n\r\n## 🔄 A big reliability push\r\n\r\nA lot of the 276 pull requests in this release went into the parts of PowerToys you don't see: performance, stability, and the infrastructure underneath. Here are the main improvements:\r\n\r\n- **Improved performance:** PowerToys now only loads the utilities you've turned on, so it does less work at startup and in File Explorer's right-click menus.\r\n- **Fewer crashes and hangs:** We fixed more than two dozen crashes and hangs across PowerToys, Settings, Command Palette, and individual utilities.\r\n- **Sturdier command-line tools:** Several of the PowerToys [command-line tools](https://learn.microsoft.com/windows/powertoys/command-line-tools) now report invalid options clearly instead of crashing.\r\n- **Better accessibility:** Settings and Shortcut Guide work better with the keyboard and screen readers.\r\n- **Updated foundations:** PowerToys moved to .NET 11, and more of the suite moved from WPF to WinUI 3.\r\n\r\nWe also worked through the issue backlog and closed hundreds of issues that were already fixed or no longer apply, so it's easier to see what's still open.\r\n\r\nPRs: [#52057](https://github.com/microsoft/PowerToys/pull/52057), [#51433](https://github.com/microsoft/PowerToys/pull/51433), [#51944](https://github.com/microsoft/PowerToys/pull/51944), [#52335](https://github.com/microsoft/PowerToys/pull/52335), [#50948](https://github.com/microsoft/PowerToys/pull/50948), and [#52054](https://github.com/microsoft/PowerToys/pull/52054) (Thanks, [@jiripolasek](https://github.com/jiripolasek), [@MarioHewardt](https://github.com/MarioHewardt), [@Alb11747](https://github.com/Alb11747), and [@snickler](https://github.com/snickler)!)\r\n\r\n## ⚡ Command Palette: improved file search, a tray menu, and a new Performance Monitor\r\n\r\n### Improved file search\r\n\r\nFinding files from Command Palette got easier. When you search from the home page, matching **files from the Windows index** now show up right in the results, along with **Windows Settings** and **PowerToys commands**, grouped into sections by where they come from. WinGet search also carries your query over when you open its results page.\r\n\r\n<img width=\"680\" height=\"554\" alt=\"FileSearch\" src=\"https://github.com/user-attachments/assets/f63f83f4-b7f3-44ea-9b55-8e65676b808e\" />\r\n\r\nPRs: [#51861](https://github.com/microsoft/PowerToys/pull/51861), [#52092](https://github.com/microsoft/PowerToys/pull/52092), [#52094](https://github.com/microsoft/PowerToys/pull/52094), [#52095](https://github.com/microsoft/PowerToys/pull/52095), [#52096](https://github.com/microsoft/PowerToys/pull/52096), [#52097](https://github.com/microsoft/PowerToys/pull/52097), and [#52554](https://github.com/microsoft/PowerToys/pull/52554)\r\n\r\n### Tray menu\r\n\r\nClicking the Command Palette tray icon now opens a **tray menu**: a small flyout of quick-action buttons, a bit like Quick Settings in Windows. Pin commands and pages to it with **Pin to** > **Tray menu**, and your most-used actions are one click away without opening the main window. Pinned pages open in their own flyout right from the tray. Prefer the old behavior? Set **Tray icon click action** to **Open command palette** in Settings. Right-clicking the icon still shows the classic menu.\r\n\r\n<img width=\"430\" height=\"363\" alt=\"TrayMenu\" src=\"https://github.com/user-attachments/assets/d9032f7d-b040-45ee-ab7a-b6a19ab05f90\" />\r\n\r\nPRs: [#51689](https://github.com/microsoft/PowerToys/pull/51689) and [#51690](https://github.com/microsoft/PowerToys/pull/51690)\r\n\r\n### Performance Monitor\r\n\r\n**Performance Monitor** got a full redesign. CPU, memory, GPU, disk, network, and battery each have a richer card with live history charts and more detail. A new **Overview** card shows everything at once, with a sparkline of the last minute for each metric, and you can add it to",
+    "release_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622",
+    "changelog": "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by default. See the [v0.103.3551 release notes](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551) for the full list of changes in PowerToys v0.103.\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | sha256 hash |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.103.3622.0-x64.exe][ptUserX64] | `F401C5FBE76AD0CAE0245748773B60F38C0018B258909E068B7BAE5064AFE3D8` |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.103.3622.0-arm64.exe][ptUserArm64] | `88F250CCC2780E9AD062AD4D1BC37F8EC08D1E550DF14F40F0A4FD58102B8EBD` |\r\n| Machine wide - x64 | [PowerToysSetup-0.103.3622.0-x64.exe][ptMachineX64] | `85FD478A7BFE3AA88106881A099EB59895242035DCBA013C0167475CF556B8F7` |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.103.3622.0-arm64.exe][ptMachineArm64] | `0D55902A84F15BBC375022B8DE6170E762B85744FD3B71D2C2F8493B8B86B5FC` |\r\n\r\n## Highlights\r\n\r\n### Mouse Without Borders\r\n\r\n- Fixes unhandled `COMException` and `UnauthorizedAccessException` crashes in `InputInjector` during startup and mouse movement by falling back to `SendInput`, preventing repeated TCP disconnect/reconnect loops, in [#51392](https://github.com/microsoft/PowerToys/pull/51392). Thanks, [@wandugu](https://github.com/wandugu)!\r\n- Resolves canonical target paths during named-pipe peer verification so Mouse Without Borders clipboard sharing and Settings IPC continue working when PowerToys or user profile directories reside under NTFS junctions or symlinks, in [#53114](https://github.com/microsoft/PowerToys/pull/53114).\r\n- Identifies the LocalSystem account using its well-known SID instead of the localized English `\"system\"` string, fixing service-mode launch and user resolution on non-English Windows installations, in [#53164](https://github.com/microsoft/PowerToys/pull/53164).\r\n\r\n### PowerDisplay\r\n\r\n- Disables refresh-rate control by default for newly discovered monitors and existing configurations without an explicit preference, while preserving explicit user opt-ins, in [#53035](https://github.com/microsoft/PowerToys/pull/53035).\r\n\r\n### Development\r\n\r\n- Hardens Mouse Without Borders Windows 11 Sandbox CI setup timeouts and idle-stub cleanup, in [#53206](https://github.com/microsoft/PowerToys/pull/53206).\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 用户安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "PowerToysUserSetup-0.103.3551.0-x64.exe",
-        "size": 315693640,
-        "sha256": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60",
-        "official": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
+        "file": "PowerToysUserSetup-0.103.3622.0-x64.exe",
+        "size": 315682184,
+        "sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
+        "official": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe",
         "mirrors": []
       }
     ],
@@ -2351,20 +2351,20 @@
     "mirrored": false
   },
   "autohotkey": {
-    "version": "2.0.35",
-    "released": "2026-12-19",
+    "version": "2.0.36",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.35",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AutoHotkey/AutoHotkey/2.0.36",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "AutoHotkey_2.0.35_setup.exe",
+        "file": "AutoHotkey_2.0.36_setup.exe",
         "size": null,
-        "sha256": "f2ec36daffff4b3c27985700a9abe9936e1bd09031b2f30d2758bbae7ebdc7da",
-        "official": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_setup.exe",
+        "sha256": "af6463d84e5b94592b5a1d7b3d8b4918c87c1be96f6ce7a5953a719c436d9e84",
+        "official": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.36/AutoHotkey_2.0.36_setup.exe",
         "mirrors": []
       }
     ],
@@ -2585,20 +2585,20 @@
     "mirrored": false
   },
   "sogou-input": {
-    "version": "16.11.0.6387",
-    "released": "2026-11-26",
+    "version": "16.12.0.7313",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sogou/SogouInput/16.11.0.6387",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sogou/SogouInput/16.12.0.7313",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "_sogou_pinyin_16.11.0.6387_0.exe",
+        "file": "_sogou_pinyin_16.12.0.7313_0.exe",
         "size": null,
-        "sha256": "5005766151d4173afd7ffb54a43c76601c2d4afa788d56a088aca21aae1c30a4",
-        "official": "https://ime.gtimg.com/pc/build/_sogou_pinyin_16.11.0.6387_0.exe",
+        "sha256": "6c2004938d9eb0c52952c2e730e8b4c93ab94e9d93c3afcaafc32e94fbeb5437",
+        "official": "https://ime.gtimg.com/pc/build/_sogou_pinyin_16.12.0.7313_0.exe",
         "mirrors": []
       }
     ],
@@ -2986,20 +2986,20 @@
     "mirrored": false
   },
   "xpipe": {
-    "version": "25.4",
-    "released": "2026-12-17",
+    "version": "25.5",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.4",
-    "changelog": "- Add support for the Antigravity CLI as an agent\n- Docked sessions of the integrated Windows RDP client can now be switched to fullscreen with a new button in the remote desktop window\n- The sidebar is now located on the left side by default. Existing users are asked once on startup where they want it\n- Fix RDP connections through PAM proxies with composite usernames were split into a domain and username\n- Fix dialogs of a fullscreen RDP session bringing the remote desktop window in front of the session\n- Fix docked RDP sessions briefly showing white areas while repainting\n- Fix the Windows SSH key file permission fix failing for accounts where the username could not be resolved, e.g. Entra ID accounts\n- Fix GitHub Copilot CLI failing to launch when its settings could not be changed, e.g. with older versions\n- Fix waiting for shell output using a full CPU core, which could freeze startup on systems with few cores\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
+    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.5",
+    "changelog": "## Security\n\n- Fix opening external ssh:// URLs from a website in XPipe via the quick connect functionality being able to inject ssh ProxyCommands into the effective connection config when passed in the username field. The effective severity of this vulnerability for users is low unless you tend to click and confirm opening suspiciously looking ssh:// URLs from untrusted websites (Thanks to @euriconicacio for the report)\n- Explicitly set xpipe data dir permissions on Linux to 0700 in case the user home ~ was not 0700 (Thanks to @PanagiotisDrakatos for the report)\n\n## Agents\n\n- Add support for the Warp Agent CLI as an agent\n- Add support for Pi as an agent\n- The Hermes and Codex agent integrations now have an option to choose which profile to use for agent sessions\n- The agent integrations now have an option to relax the isolation of agent sessions, which gives them access to the agent memories and skills\n- Fix Grok agent sessions still being able to use built-in tools on the local system\n\n## Other\n\n- This release implements a lot of rendering performance improvements with the hope of not breaking anything while doing so\n- Add support in the key generator for post-quantum SSH keys with ML-DSA-44 + ED25519 (requires OpenSSH 10.6) and ML-DSA-87 + ECDSA P-384 (requires OpenSSH 10.7)\n- Add support for generating ECDSA P-384 and ECDSA P-384-SK SSH keys. The latter requires OpenSSH 10.7\n- Add support for Ratspace as a terminal on Linux, including tabs and split view\n- Add a new display setting to reduce color accents, which shows connection colors only as a stripe on the left side instead of coloring the entire box\n- The sidebar now indicates when a connection or file browser tab in another view is busy\n- Identities now have a password option for systems that expect the password and an MFA code to be entered together. It asks for the code on login and appends it to the password\n- SSH prompts for MFA codes are now always shown to you instead of being answered with the configured password\n- The SSH key file selection now suggests the private keys from your local .ssh directory and automatically selects the passphrase prompt for encrypted keys\n- The dialog to apply an identity to a host now shows a warning when the OpenSSH version on the system likely doesn't support the SSH key type\n- The integrated Windows RDP client now respects a configured desktop resolution when smart sizing is enabled or dynamic resolution is disabled\n- The selfh.st icons repository now only downloads the required icon files, which reduces the download size and disk usage\n- It now shows an error on Windows when GPG commit signing for the git vault interferes with the used SSH agent\n\n## Fixes\n\n- Fix one invalid host entry in an SSH config file breaking the refresh for all of its hosts\n- Fix CLI and MCP connections to XPipe failing after a few days when a temporary file cleaner removed the authentication file\n- Fix Rex terminal sessions not properly working in some cases\n- Fix Tailscale asking for the sudo password on macOS. On Linux, it is now only asked when your user is not set as the Tailscale operator\n- Fix docker asking for the sudo password when the daemon was not running\n- Fix libvirt asking for the sudo password for remote URIs and for members of the libvirtd group on NixOS\n- Fix docker containers not being listed with newer docker versions when the compose plugin was not installed\n- Fix the zip option in the file browser being available when zip was not installed on the system\n- Fix connection entries not updating correctly when their configuration could no longer be loaded\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "xpipe-portable-windows-x86_64.zip",
-        "size": 173096630,
-        "sha256": "eb047ec507ef4a8403d0d24541a13676254f9b34ed57dfd77eed5070a10af840",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-x86_64.zip",
+        "size": 174596606,
+        "sha256": "6cc971fba5b7c4cac9dd4769e84aa2bb0ee0096a53f39ca36c551db44230230d",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-portable-windows-x86_64.zip",
         "mirrors": []
       },
       {
@@ -3007,9 +3007,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "xpipe-installer-windows-arm64.msi",
-        "size": 128544768,
-        "sha256": "1bbd08e0b0f21873c3a03d52ca8f80a795170581664b4cf47b5b2b6dc848e82d",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-installer-windows-arm64.msi",
+        "size": 128565248,
+        "sha256": "9a52f6c96d24888682904b373f527da17d2a502ebd8931742c6d74f5e3530aba",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-installer-windows-arm64.msi",
         "mirrors": []
       }
     ],
@@ -3796,20 +3796,20 @@
     "mirrored": false
   },
   "frp": {
-    "version": "0.72.1",
-    "released": "2026-12-11",
+    "version": "0.73.0",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/fatedier/frp/releases/tag/v0.72.1",
-    "changelog": "## Improvements\n\n* Reduced CPU and memory overhead when forwarding UDP packets with the binary codec.\n\n## Fixes\n\n* Fixed a port allocation race in frps where two proxies could be assigned the same port when a proxy reused its reserved port.\n* frps now releases listeners that were already opened when service initialization fails.\n* Fixed tcpmux and HTTP virtual-host listeners not closing their underlying listener when the muxer failed to start, and made WebSocket listener shutdown release the underlying listener.\n* Fixed `pprof_enable` in the legacy server configuration being ignored unless dashboard TLS was enabled.\n* xtcp now only serves QUIC connections from the peer address obtained during NAT hole punching.\n* Fixed frps delaying new WebSocket and KCP client connections while it waited for the first byte of an idle connection.\n* Fixed HTTP vhost requests that match no route being forwarded to the reverse proxy; they now receive a 404 response directly.\n* frps now closes a multiplexed connection that opens more than two streams before login or that does not complete login within 30 seconds, and bounds the time it spends writing pre-login error replies.\n* Fixed tcpmux httpconnect proxies ignoring `httpPassword` when `httpUser` was empty, so no authentication was performed; either configured field now enables authentication.\n* Updated yamux to v0.3.1, which rejects window updates that would overflow a stream's send window.\n* Fixed xtcp visitor `allowUsers` not being enforced when the hole punching session was created directly.\n\n",
+    "release_url": "https://github.com/fatedier/frp/releases/tag/v0.73.0",
+    "changelog": "## Performance\n\n* **HTTP & short connections**: **~2x HTTP proxy QPS** (keep-alive p99 latency **-90%+**) and **+35%–50% TCP short-connection rate** via HTTP/vhost routing, TLS config caching, heartbeat, and metrics hot-path optimizations.\n* **Memory & multiplexing (`yamux` v0.4.2, `golib` v0.8.5)**: **~89% lower `frpc` peak heap** (**~47%** on `frps`) under concurrent slow streams and **+10%–20% higher encrypted multiplexed TCP throughput**, via pooled receive buffers, dynamic stream windows, coalesced frame writes, and zero-allocation stream encryption.\n* **UDP & SUDP forwarding**: **20%–48% lower CPU usage** with up to **+35% higher default `v1` throughput**, and **~2x throughput with `transport.wireProtocol = \"v2\"`**, via pooled packet queues, reusable buffers, coalesced work-connection writes, and bounded session eviction.\n\n*Measured in loopback L2 benchmarks comparing v0.72.1 and v0.73.0; real-world gains depend on network conditions and configuration.*\n\n## Features\n\n* Added `timeoutSeconds` (default `30`) to frps HTTP server plugins, along with connection pooling defaults, response body limits, and lifecycle context cancellation.\n* Streaming proxies now report traffic metrics incrementally during active connections (every 5 seconds by default) instead of waiting until disconnect.\n* Release archives now include build provenance attestations verifiable via `gh attestation verify`.\n\n## Improvements\n\n* Added a default 10-second timeout for OIDC requests and `auth.tokenSource` resolution so slow or hung providers do not block startup or login indefinitely.\n* Cached parsed SSH `authorized_keys` in the SSH tunnel gateway.\n* Reduced redundant and expected-disconnect log noise and aligned log levels across frpc and frps.\n\n## Fixes\n\n* Fixed frps sending duplicate work connection requests on pool misses during bursts.\n* Fixed HTTP gzip compression (`static_file` and dashboard assets) mishandling error, empty, `HEAD`, `Range`, pre-compressed, and hijacked responses, and allowed `HEAD` requests in `static_file`.\n* Fixed read timeouts breaking compressed or encrypted HTTP keep-alive/WebSocket connections, and fixed QUIC connection failures on dual-stack UDP sockets.\n* Fixed `tcpmux` (`httpconnect`) authentication to reject unauthenticated requests with `407` before `200 OK` and preserve pipelined bytes after `CONNECT`.\n* Fixed `http_proxy` streaming/full-duplex handling and `http2http` forwarding of `X-Forwarded-*` headers; fixed HTTP health checks using environment proxy variables and proxy plugin leaks on health-check recovery.\n* Fixed `--dashboard_tls_mode` CLI flag handling, literal directory matching for `includes`, bandwidth limit overflow validation, and trailing blank lines/comments in SSH `authorizedKeysFile`.\n* Improved XTCP reliability (reusing NAT-punched UDP sockets for KCP, bounded probe/accept waits) and fixed shutdown hangs, concurrency races, and frpc web UI status/store issues.\n\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "frp_0.72.1_windows_amd64.zip",
-        "size": 14477457,
-        "sha256": "a84999c49c57a6a984b294b569b4432529a526d3772e213da21eb8a2802f4e25",
-        "official": "https://github.com/fatedier/frp/releases/download/v0.72.1/frp_0.72.1_windows_amd64.zip",
+        "file": "frp_0.73.0_windows_amd64.zip",
+        "size": 14692534,
+        "sha256": "446f015639edb81cb8eb9da14b5f12801fa16f3e29b697f0961e269a120444c8",
+        "official": "https://github.com/fatedier/frp/releases/download/v0.73.0/frp_0.73.0_windows_amd64.zip",
         "mirrors": []
       }
     ],
@@ -5499,20 +5499,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.2.1.12",
-    "released": "2026-12-25",
+    "version": "1.2.2.15",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.1.12",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.2.15",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.2.1.12_release.exe",
+        "file": "DoubaoIME_Installer_1.2.2.15_release.exe",
         "size": null,
-        "sha256": "2a99b83f0a7d1a78e9a06f931f863775f92900b56ebfbc61c55d353076518b86",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.1.12_release.exe",
+        "sha256": "bd2bf2451985646145a4a286dfd138c33e997e0a1ed132e16428286797cb9592",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.2.15_release.exe",
         "mirrors": []
       }
     ],
@@ -6201,50 +6201,50 @@
     "mirrored": false
   },
   "throne": {
-    "version": "1.4.7",
-    "released": "2026-12-17",
+    "version": "1.5.0",
+    "released": "2026-12-29",
     "verified": "2026-12-29",
-    "release_url": "https://github.com/throneproj/Throne/releases/tag/1.4.7",
-    "changelog": "* Add IKEv2 profiles\n* Add Generic MASQUE support\n* Add Compound test **1**\n* Add Arabic translation\n* Add a group list to the tab strip and Go to running profile\n* Add animations and a Refined table style\n* Rework test progress and add test summaries\n* Split per-app traffic statistics into Proxy and Direct\n* Improve protocol support, share link and Clash import\n* Improve AdBlock\n* Improve screen reader accessibility\n* Bundle the rule-sets of the route presets\n* Use a monochrome menu bar icon on macOS by default **2**\n* Fix Tun mode DNS and a kill switch freeze on macOS\n* Fix DNS servers given by IP on Windows 7 and 8.1\n* Update sing-box, Xray, Mieru and Go to 1.27.5\n* Update Qt to 6.12.1 and Go to 1.27.5 in the legacy builds **3**\n* Replace the system-Qt Linux packages with a build from source **4**\n* Fixes and Improvements\n\n**1**:\nCompound test, in the profile context menu, runs the URL test, then Service Check and the speed test on the profiles that pass.\n\n**2**:\nTurn off Basic Settings > Appearance > Monochrome tray icon to bring back the colored icon.\n\n**3**:\nThe `macoslegacy` build now requires macOS 11 or newer; 1.4.6 is the last version for macOS 10.15.\n\n**4**:\nThe APT and RPM repositories now carry the packages that include Qt, which also run on Debian 10, Ubuntu 20.04 and RHEL 8. To use the Qt of your system, for example for fcitx, build Throne from source with `make`, as the [installation guide](https://throneproj.github.io/get_started/installation/#build-linux) describes.\n\n\n---\n\nJoin [Throne's Telegram channel](https://t.me/ThroneProj) for announcements and community support. If Throne is useful to you, consider [supporting its development](https://github.com/throneproj/Throne/blob/dev/.github/donate/Donate.md).\n\n**Download based on your OS:**\n\n<table>\n    <thead align=left>\n        <tr>\n            <th>OS</th>\n            <th>Download</th>\n        </tr>\n    </thead>\n    <tbody align=left>\n        <tr>\n            <td>Windows</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-universal-installer.exe\"><img src=\"https://img.shields.io/badge/Setup-Universal-0078D4.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64-2B88D8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-arm64.zip\"><img src=\"https://img.shields.io/badge/Portable-ARM64-5AA9E6.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windowslegacy64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64%20legacy-6B7F95.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows32.zip\"><img src=\"https://img.shields.io/badge/Portable-x86-94A3B8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>macOS</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-arm64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Apple%20Silicon-000000.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64-00A9E0.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macoslegacy-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64%20(legacy)-7FCDEB.svg?logo=apple\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Debian / Ubuntu</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-amd64.deb\"><img src=\"https://img.shields.io/badge/DEB-x64-A81D33.svg?logo=debian\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-arm64.deb\"><img src=\"https://img.shields.io/badge/DEB-ARM64-A81D33.svg?logo=debian\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Fedora / openSUSE</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-amd64.rpm\"><img src=\"https://img.shields.io/badge/RPM-x64-294172.svg?logo=fedora\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-arm64.rpm\"><img src=\"https://img.shields.io/badge/RPM-ARM64-294172.svg?logo=fedora\"></a>\n            </td>\n        </tr>\n        <tr>",
+    "release_url": "https://github.com/throneproj/Throne/releases/tag/1.5.0",
+    "changelog": "* Add NetBird, SSTP and Sudoku profiles\n* Add stalling server detection to URL tests and the auto selector **1**\n* Test the running profile the same way as the URL test **2**\n* Add Proxy handshake through to WireGuard and WARP MASQUE profiles **3**\n* Add undo and multiple selection to the route editor\n* Add recently closed connections to the Connections tab\n* Add WireGuard `.conf` export\n* Add log file limits\n* Add Brazilian Portuguese translation\n* Allow auto selectors as routing rule outbounds\n* Allow Tailscale as a routing profile endpoint\n* Allow filtering the auto selector by Service Check results\n* Allow reordering groups in Manage Groups\n* Improve the built-in routing profiles and their DNS\n* Rename Routing Settings to Network Settings\n* Remove the Refined table style\n* Merge the legacy builds into the main ones **4**\n* Fix high CPU usage in Tun mode\n* Fix Throne quitting by itself after a right-click on the tray icon on Windows\n* Fix a crash when moving profiles to another group\n* Fix blurry text on scaled displays on Windows\n* Update sing-box and Xray\n* Fixes and Improvements\n\n**1**:\nSome networks freeze a connection after about 16 KB, so a server could pass the URL test and still be unusable. Such servers now show Stalls instead of a latency. Turn it off through Basic Settings > Testing > Detect stalling servers.\n\n**2**:\nClicking the status bar to test the running profile now measures like the URL test: it leaves out the time to connect and checks for stalling. It takes longer than before, but the result is comparable to the Latency column.\n\n**3**:\nOnly the handshake goes through the selected profile, for networks that block it; the traffic goes straight to the server.\n\n**4**:\nThe regular x64 and x86 Windows builds now run on Windows 7 SP1 and newer, and the macOS builds on macOS 11 and newer. Older systems now get the same builds as everyone else, with the latest Qt and Go, which makes them more secure and up to date.\n\n\n---\n\nJoin [Throne's Telegram channel](https://t.me/ThroneProj) for announcements and community support. If Throne is useful to you, consider [supporting its development](https://github.com/throneproj/Throne/blob/dev/.github/donate/Donate.md).\n\n**Download based on your OS:**\n\n<table>\n    <thead align=left>\n        <tr>\n            <th>OS</th>\n            <th>Download</th>\n        </tr>\n    </thead>\n    <tbody align=left>\n        <tr>\n            <td>Windows</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows-universal-installer.exe\"><img src=\"https://img.shields.io/badge/Setup-Universal-0078D4.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows64.zip\"><img src=\"https://img.shields.io/badge/Portable-x64-2B88D8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows-arm64.zip\"><img src=\"https://img.shields.io/badge/Portable-ARM64-5AA9E6.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows32.zip\"><img src=\"https://img.shields.io/badge/Portable-x86-94A3B8.svg?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgxMS40djExLjRIMHptMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHptMTIuNiAwSDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>macOS</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-arm64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Apple%20Silicon-000000.svg?logo=apple\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-Intel%20x64-00A9E0.svg?logo=apple\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Debian / Ubuntu</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-debian-amd64.deb\"><img src=\"https://img.shields.io/badge/DEB-x64-A81D33.svg?logo=debian\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-debian-arm64.deb\"><img src=\"https://img.shields.io/badge/DEB-ARM64-A81D33.svg?logo=debian\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Fedora / openSUSE</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-fedora-amd64.rpm\"><img src=\"https://img.shields.io/badge/RPM-x64-294172.svg?logo=fedora\"></a><br>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-fedora-arm64.rpm\"><img src=\"https://img.shields.io/badge/RPM-ARM64-294172.svg?logo=fedora\"></a>\n            </td>\n        </tr>\n        <tr>\n            <td>Linux (portable)</td>\n            <td>\n                <a href=\"https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-linux-amd64.zip\"><img src=\"https://img.shields.io/badge/ZIP-x64-F84E29.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Throne-1.4.7-windows64.zip",
-        "size": 58717384,
-        "sha256": "0d5934d6dcf7a380bcb7c27fdddc57203ef2617244396d6ff0ff2a790207d9d6",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows64.zip",
+        "file": "Throne-1.5.0-windows64.zip",
+        "size": 56554725,
+        "sha256": "438e967c7dadbcd9e99af46d099fce8d674230f999af133ba9d8487c76aef820",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows64.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Throne-1.4.7-windows-universal-installer.exe",
-        "size": 155943896,
-        "sha256": "2639fc2a118c875e1f18a2ebe7903981c48968f5930ee17d3ecfd4c9f938dd2a",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-universal-installer.exe",
+        "file": "Throne-1.5.0-windows-universal-installer.exe",
+        "size": 114123759,
+        "sha256": "8300f903e4b86390706c2366a856473bda0e9e25f58f435c4874ad6a5458bcb8",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows-universal-installer.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · ZIP",
         "platform": "macOS",
         "portable": false,
-        "file": "Throne-1.4.7-macos-arm64.zip",
-        "size": 57114528,
-        "sha256": "9f00f6c10a93bc08e850afb56d537998a5ff054f653f65d9c77e426575436e18",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-arm64.zip",
+        "file": "Throne-1.5.0-macos-arm64.zip",
+        "size": 57824825,
+        "sha256": "cb70e794fd964ab70341e1ce6eada8f7e4abc0af5f4bd30188892b6555a8c0cb",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-arm64.zip",
         "mirrors": []
       },
       {
         "label": "macOS Intel · ZIP",
         "platform": "macOS",
         "portable": false,
-        "file": "Throne-1.4.7-macos-amd64.zip",
-        "size": 63518247,
-        "sha256": "e747532a88c7c7615cc9fcc0b6e2fa5a244cd2c440c58df31e7b3551e7438d32",
-        "official": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-amd64.zip",
+        "file": "Throne-1.5.0-macos-amd64.zip",
+        "size": 63514747,
+        "sha256": "ca28db1ba57afa78d2ad9a15548b1388536132ccbf3905c11e3259294daf2f27",
+        "official": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-amd64.zip",
         "mirrors": []
       }
     ],
