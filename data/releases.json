@@ -725,20 +725,20 @@
     "source": "winget"
   },
   "tencent-meeting": {
-    "version": "3.50.0.441",
-    "released": "2026-12-09",
+    "version": "3.51.1.404",
+    "released": "2026-12-29",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentMeeting/3.50.0.441",
-    "changelog": "【截屏录屏防护上线】\n上线截屏录屏防护功能，开启后能够有效防止会议内容截屏录屏，敏感信息不外泄。\n【多机位参会】\n多端入会可同时开启视频，实现“多机位”视角，立体呈现参会人。",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/TencentMeeting/3.51.1.404",
+    "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TencentMeeting_0300000000_3.50.0.441_x86_64.publish.exe",
+        "file": "TencentMeeting_0300000000_3.51.1.404_x86_64.publish.exe",
         "size": null,
-        "sha256": "9bb9a0a5e2a0241d3f9997e9298759cb04fe44aab577e51929d34f7134cf91dd",
-        "official": "https://updatecdn.meeting.qq.com/cos/95d008a86700804484d09909d359e00a/TencentMeeting_0300000000_3.50.0.441_x86_64.publish.exe",
+        "sha256": "764130234e8d683c00af518c38ea2e1b56852145626084d6814cc6e57b7d677e",
+        "official": "https://updatecdn.meeting.qq.com/cos/c342024d6e00c6a6fbfaa4ae53e54447/TencentMeeting_0300000000_3.51.1.404_x86_64.publish.exe",
         "mirrors": []
       }
     ],
@@ -850,30 +850,30 @@
     "mirrored": false
   },
   "motrix": {
-    "version": "2.7.2",
-    "released": "2026-12-23",
+    "version": "2.7.3",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.7.2",
-    "changelog": "# Motrix 2.7.2\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/v2.7.2/docs/release-notes/2.7.2.zh-CN.md)\n\n## Changes since 2.7.1\n\n- **Download history** now shows one stopped download per GID after a restart. The bundled [aria2 1.37.0-motrix.29](https://github.com/motrixapp/aria2/releases/tag/v1.37.0-motrix.29) filters duplicates before pagination and keeps both stopped counters in sync with the visible list. Existing SQLite history records stay intact.\n- **Removing failed HTTP downloads** also clears a matching transfer that the engine restored in a paused state. This works when keeping partial files, deleting them or clearing failed tasks in bulk. Motrix checks that the transfer belongs to the task before removing it.\n- **Plugins** read saved settings at runtime on Desktop and Server. Unset fields use the defaults in the plugin manifest.\n- **Motrix Web** fits phone screens and closes the navigation drawer when you switch pages.\n- **fnOS** now explains how to enable browser extensions and when pairing is available. Extensions are off by default. In the Motrix app settings in fnOS, enable extension connections, enter the extension and Motrix Web URLs, save and restart Motrix.\n- **Dependency updates** include Electron 45.8.2, Vite 8.4.5, ws 8.23.4 and fixes for forms, interface components and translations. The JSON-RPC dependency stays at 9.0.3.\n\n## Upgrade and installation\n\n**Back up your profile and downloads before upgrading.** The engine continues to use SQLite schema 6. Keep your pre-upgrade database backup if you may need to return to an older engine. For Motrix v1, follow the [migration guide](https://github.com/agalwood/Motrix/blob/v2.7.2/docs/legacy-migration.md).\n\nDesktop builds support macOS 13 or later, Windows 10 or later and Linux on x64 and ARM64. Official macOS packages require signing and notarization. Windows NSIS installers and ZIP archives are unsigned and may trigger SmartScreen. Download them from the official release.\n\nBoth the stable (`latest*.yml`) and beta (`beta*.yml`) update feeds receive 2.7.2. Snap rolls out through edge, candidate and stable. Flatpak bundles and Native Host companions are separate downloads.\n\nServer images are `docker.io/motrixapp/motrix-server:2.7.2` and `ghcr.io/agalwood/motrix-server:2.7.2`. After runtime verification on both architectures, the `2.7`, `2`, `stable` and `latest` aliases advance to the verified digest. See the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.7.2/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.7.1...v2.7.2)\n\n\n## What's Changed\n* fix(plugin): read saved settings and manifest defaults at runtime by @agalwood in https://github.com/agalwood/Motrix/pull/2654\n* fix(web): respect phone widths and close the drawer on navigation by @agalwood in https://github.com/agalwood/Motrix/pull/2656\n* fix(fnos): explain extension pairing setup and availability by @agalwood in https://github.com/agalwood/Motrix/pull/2657\n* fix(tasks): retire restored http transfers before deletion by @agalwood in https://github.com/agalwood/Motrix/pull/2658\n* fix(engine): bundle aria2 motrix.29 for consistent stopped history by @agalwood in https://github.com/agalwood/Motrix/pull/2661\n* chore(release): prepare 2.7.2 with dependency updates by @agalwood in https://github.com/agalwood/Motrix/pull/2664\n\n\n**Full Changelog**: https://github.com/agalwood/Motrix/compare/v2.7.1...v2.7.2",
+    "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.7.3",
+    "changelog": "# Motrix 2.7.3\n\nEnglish | [简体中文](https://github.com/agalwood/Motrix/blob/v2.7.3/docs/release-notes/2.7.3.zh-CN.md)\n\n## Changes since 2.7.2\n\n- **Tracker filtering** now excludes `track3r.site` from health checks and the trackers Motrix adds to new public BitTorrent tasks. The built-in rule matches that exact hostname across ports and protocols, even when a remote blacklist fails to sync. Blacklist filtering is on by default. Existing tasks and trackers embedded in torrents stay unchanged.\n- **Download progress** is saved every 10 seconds, including when SQLite is enabled. On Windows, Motrix also asks the engine to save the session before quitting.\n- **HTTP retries** pick up changes to the global proxy, including a switch to a direct connection, for tasks that inherit it. Task-specific settings stay intact. The bundled [aria2 1.37.0-motrix.30](https://github.com/motrixapp/aria2/releases/tag/v1.37.0-motrix.30) also fixes error 8 when restarting some interrupted transfers of unknown length.\n- **Media downloads** show the measured connection count across active audio and video segments when available. Motrix limits parallel requests for small streams and uses the processing color while assembling and merging media.\n- **Desktop** keeps the resized New Task window within the current display’s work area. Sidebar links no longer start a drag operation. Relative times round consistently when switching between minutes, hours and days.\n\n## Upgrade and installation\n\n**Back up your profile and downloads before upgrading.** The engine continues to use SQLite schema 6. Keep your pre-upgrade database backup if you may need to return to an older engine. For Motrix v1, follow the [migration guide](https://github.com/agalwood/Motrix/blob/v2.7.3/docs/legacy-migration.md).\n\nDesktop builds support macOS 13 or later, Windows 10 or later and Linux on x64 and ARM64. Official macOS packages require signing and notarization. Windows NSIS installers and ZIP archives are unsigned and may trigger SmartScreen. Download them from the official release.\n\nBoth the stable (`latest*.yml`) and beta (`beta*.yml`) update feeds receive 2.7.3. Snap rolls out through edge, candidate and stable. Flatpak bundles and Native Host companions are separate downloads.\n\nServer images are `docker.io/motrixapp/motrix-server:2.7.3` and `ghcr.io/agalwood/motrix-server:2.7.3`. After runtime verification on both architectures, the `2.7`, `2`, `stable` and `latest` aliases advance to the verified digest. See the [Docker Server guide](https://github.com/agalwood/Motrix/blob/v2.7.3/docs/docker-server.md).\n\n[Full changelog](https://github.com/agalwood/Motrix/compare/v2.7.2...v2.7.3)\n\n\n## What's Changed\n* fix(engine): save progress every 10 seconds, also with SQLite on by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2669\n* fix(engine): let aria2 save its progress when Motrix quits on Windows by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2667\n* fix(downloads): show purple progress bar during media processing by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2674\n* fix(add-task): keep New Task window on screen when it grows by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2672\n* feat(downloads): show the real number of connections for Yt-dlp downloads by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2670\n* perf(downloads): speed up small video downloads on the Auto profile by @MuhammedNihaalP in https://github.com/agalwood/Motrix/pull/2671\n* fix(renderer): move relative times to the next unit after rounding by @farisbasha in https://github.com/agalwood/Motrix/pull/2682\n* fix(sidebar): prevent native dragging of navigation links by @lancy69 in https://github.com/agalwood/Motrix/pull/2660\n* chore(engine): bundle aria2 motrix.30 by @agalwood in https://github.com/agalwood/Motrix/pull/2690\n* fix(downloads): use the current proxy for inherited http retries by @agalwood in https://github.com/agalwood/Motrix/pull/2665\n* fix(trackers): blacklist track3r.site before health probes by @agalwood in https://github.com/agalwood/Motrix/pull/2691\n* chore(release): prepare 2.7.3 by @agalwood in https://github.com/agalwood/Motrix/pull/2693\n\n## New Contributors\n* @MuhammedNihaalP made their first contribution in https://github.com/agalwood/Motrix/pull/2669\n* @farisbasha made their first contribution in https://github.com/agalwood/Motrix/pull/2682\n* @lancy69 made their first contribution in https://github.com/agalwood/Motrix/pull/2660\n\n**Full Changelog**: https://github.com/agalwood/Motrix/compare/v2.7.2...v2.7.3",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "Motrix-2.7.2-x64.zip",
-        "size": 141529698,
-        "sha256": "3bab7e50ea9b4b3f97fad23d7aa0d2d8378db8d24de876aa18e00972a57f38f5",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix-2.7.2-x64.zip",
+        "file": "Motrix-2.7.3-x64.zip",
+        "size": 141535132,
+        "sha256": "00d447ac1311adc2b25234dd625169448f56327e74d1570aa02c221b0fb3be8f",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-2.7.3-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Motrix-Setup-2.7.2-arm64.exe",
-        "size": 127557415,
-        "sha256": "b4357df6f517ebc4d0a262601f18a951ebecfa0d1e271ac4626db37fce8ec825",
-        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix-Setup-2.7.2-arm64.exe",
+        "file": "Motrix-Setup-2.7.3-arm64.exe",
+        "size": 127561335,
+        "sha256": "6e56b04957555c07b4eca8b88a1ed74fdd7d23f8f15f0c0f4f85a6477c771570",
+        "official": "https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-Setup-2.7.3-arm64.exe",
         "mirrors": []
       }
     ],
@@ -1488,11 +1488,11 @@
     "mirrored": false
   },
   "optimizer": {
-    "version": "18.2",
-    "released": "2026-12-29",
+    "version": "18.3",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/18.2",
-    "changelog": "## [18.2] - 2026-12-29\r\n- New: Auditing tab scans for drifts and tweak status\r\n- New: Power Plans is now available, with ability to enable Ultimate performance plan\r\n- New: Uninstall OneDrive option is now back and more reliable than before\r\n- New: Global search box has been added for easier access to tweaks\r\n- Improved: Tweaks that relied on .reg and .bat files are now fully migrated in code\r\n- Improved: Activity logs is more accurate and expanded\r\n- Improved: Some visual bugs are fixed and UX is improved",
+    "release_url": "https://github.com/hellzerg/optimizer/releases/tag/18.3",
+    "changelog": "## [18.3] - 2026-12-30\r\n- Hotfix: Missing tasks and services are skipped in Auditing and Activity Logs as passed\r\n- Hotfix: Power Plans UX bugs\r\n- Hotfix: Disclaimer dialog text clipping addressed",
     "downloads": [],
     "mirrored": false
   },
@@ -4028,30 +4028,30 @@
     "mirrored": false
   },
   "7-zip": {
-    "version": "26.06",
-    "released": "2026-11-07",
+    "version": "26.07",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/ip7z/7zip/releases/tag/26.06",
-    "changelog": "### 7-Zip 26.06\r\n- Improved support for split files created by \"split\" utility in Linux.\r\n- Some bugs and vulnerabilities were fixed.\r\n",
+    "release_url": "https://github.com/ip7z/7zip/releases/tag/26.07",
+    "changelog": "### 7-Zip 26.07\r\n- Improved support for ISO, CRAMFS and CPIO archives.\r\n- Some bugs and vulnerabilities were fixed.\r\n",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "7z2606-x64.exe",
-        "size": 1659704,
-        "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
-        "official": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+        "file": "7z2607-x64.exe",
+        "size": 1662272,
+        "sha256": "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
+        "official": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 企业部署 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "7z2606-x64.msi",
-        "size": 2003456,
-        "sha256": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
-        "official": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
+        "file": "7z2607-x64.msi",
+        "size": 2006528,
+        "sha256": "0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b",
+        "official": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi",
         "mirrors": []
       },
       {
@@ -4059,9 +4059,9 @@
         "platform": "Windows",
         "portable": true,
         "file": "7zr.exe",
-        "size": 600064,
-        "sha256": "e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc",
-        "official": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe",
+        "size": 601600,
+        "sha256": "62eaefc9b69b9e9946438f552ba465521988c10611ed5e703e6bbb15747f2beb",
+        "official": "https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe",
         "mirrors": []
       }
     ],
@@ -5499,20 +5499,20 @@
     "source": "winget"
   },
   "doubao-ime": {
-    "version": "1.2.2.15",
-    "released": "2026-12-29",
+    "version": "1.2.2.16",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.2.15",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/DoubaoInputMethod/1.2.2.16",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "DoubaoIME_Installer_1.2.2.15_release.exe",
+        "file": "DoubaoIME_Installer_1.2.2.16_release.exe",
         "size": null,
-        "sha256": "bd2bf2451985646145a4a286dfd138c33e997e0a1ed132e16428286797cb9592",
-        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.2.15_release.exe",
+        "sha256": "0d1d9c25ff21e3e0957ed4fa0d8f5d7fa085722a58f88f93a2f9dd0d1e35ae12",
+        "official": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/windows/DoubaoIME_Installer_1.2.2.16_release.exe",
         "mirrors": []
       }
     ],
