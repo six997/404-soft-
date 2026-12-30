@@ -704,20 +704,20 @@
     "source": "winget"
   },
   "feishu": {
-    "version": "8.13.8",
-    "released": "2026-12-28",
+    "version": "8.13.10",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.13.8",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Feishu/8.13.10",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Feishu-win32_x64-8.13.8-signed.exe",
+        "file": "Feishu-win32_x64-8.13.10-signed.exe",
         "size": null,
-        "sha256": "5838f35fc09b0f69864138fa3e6b9d252cebbaf6455056c9391e4466c496bdfe",
-        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/254fb2db/Feishu-win32_x64-8.13.8-signed.exe",
+        "sha256": "a5f694118d46b630005eeb166e0463365bafe1410127e5dbd4b2b0984848d558",
+        "official": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/4ab0f368/Feishu-win32_x64-8.13.10-signed.exe",
         "mirrors": []
       }
     ],
@@ -2585,20 +2585,20 @@
     "mirrored": false
   },
   "sogou-input": {
-    "version": "16.12.0.7313",
-    "released": "2026-12-29",
+    "version": "16.12.0.7354",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sogou/SogouInput/16.12.0.7313",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sogou/SogouInput/16.12.0.7354",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "_sogou_pinyin_16.12.0.7313_0.exe",
+        "file": "_sogou_pinyin_16.12.0.7354_0.exe",
         "size": null,
-        "sha256": "6c2004938d9eb0c52952c2e730e8b4c93ab94e9d93c3afcaafc32e94fbeb5437",
-        "official": "https://ime.gtimg.com/pc/build/_sogou_pinyin_16.12.0.7313_0.exe",
+        "sha256": "aa4e16ddea4d248002ab2ef3bbdaaa2b8d3eeb6cd4f59c96eaf29b289f69de09",
+        "official": "https://ime.gtimg.com/pc/build/_sogou_pinyin_16.12.0.7354_0.exe",
         "mirrors": []
       }
     ],
@@ -4663,30 +4663,30 @@
     "mirrored": false
   },
   "readest": {
-    "version": "0.12.26",
-    "released": "2026-11-26",
+    "version": "0.12.36",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/readest/readest/releases/tag/v0.12.26",
-    "changelog": "## Release Highlights\r\n* X-Ray: You can now build a spoiler-free X-Ray of the book you're reading, with its characters, places and terms up to your current page, and look names up in the dictionary popup\r\n* Reading: You can now read a PDF side by side with another book and drag the divider to resize them, share a passage as a QR code\r\n* Reading: Page turns are faster, Auto Scroll wipes in each new page with finer speed steps, two-page mode keeps spreads together\r\n* Library: You can now sort by several fields in priority order, drag books into your own order, search by field such as author or series\r\n* Statistics: Added a monthly reading calendar and your reading speed, and you can now merge or delete a book's statistics on all your devices\r\n* Text-to-Speech: You can now favorite voices and filter or search them by engine, and Read Aloud keeps playing more reliably in the background and with CarPlay\r\n* Dictionary: You can now dock the dictionary in the Notebook, and send richer Anki cards with the dictionary entry, audio and a deck per language\r\n* Sync: Custom fonts now sync through WebDAV, S3, Google Drive, OneDrive and iCloud, and you can see your devices and sign them out; the Free plan now syncs up to 3 devices\r\n* Account: You can now sign in by scanning a QR code, and give or receive a year of Readest Plus or Pro as a gift card\r\n* More: Android pens can turn pages with gestures, Copy can add a citation, and Apple devices can translate on device with Apple Intelligence\r\n\r\n## What's Changed\r\n<details>\r\n<summary>Click to expand</summary>\r\n\r\n* ci(release): retry transient GitHub and R2 failures by @chrox in https://github.com/readest/readest/pull/7378\r\n* fix(send): write converted EPUB chapters as well-formed XHTML by @chrox in https://github.com/readest/readest/pull/7379\r\n* fix(send): keep a leading newline inside <pre> in converted chapters by @chrox in https://github.com/readest/readest/pull/7380\r\n* test: cut the unit suite from 423 s to about 236 s by @chrox in https://github.com/readest/readest/pull/7414\r\n* perf(reader): subscribe reader components to the store fields they render by @chrox in https://github.com/readest/readest/pull/7423\r\n* chore(agent): track the release-flathub skill with the CEF build corrections by @chrox in https://github.com/readest/readest/pull/7431\r\n* chore(ios): declare background audio in the tracked Info-ios.plist by @sunnymodi21 in https://github.com/readest/readest/pull/7385\r\n* fix(reader): KOSync \"Always use latest\" syncs a book just added to this device by @NeilN1 in https://github.com/readest/readest/pull/7395\r\n* fix(koreader): skip firewall cleanup while BookDrop is idle by @kelvinalfaro in https://github.com/readest/readest/pull/7400\r\n* fix(library): keep list cover cells at a fixed width by @kelvinalfaro in https://github.com/readest/readest/pull/7401\r\n* fix(vocabulary): keep the word list from collapsing by @kelvinalfaro in https://github.com/readest/readest/pull/7402\r\n* perf(reader): relocate once per page turn, not again 250 ms later by @chrox in https://github.com/readest/readest/pull/7439\r\n* perf(reader): don't re-render the hidden header and footer on page turns by @chrox in https://github.com/readest/readest/pull/7444\r\n* fix(theme): color the book with the Contrast theme on e-ink until one is picked by @chrox in https://github.com/readest/readest/pull/7447\r\n* perf(reader): skip ink re-anchoring in a book with no ink and the pen off by @chrox in https://github.com/readest/readest/pull/7448\r\n* fix(backup): omit generated book search indexes by @kelvinalfaro in https://github.com/readest/readest/pull/7404\r\n* fix(dictionary): keep source context on explicit vocabulary marks by @kelvinalfaro in https://github.com/readest/readest/pull/7403\r\n* fix(library): load the library when the open-with intent check fails by @chrox in https://github.com/readest/readest/pull/7451\r\n* fix(translate): skip standalone ruby readings during source discovery by @kelvinalfaro in https://github.com/readest/readest/pull/7405\r\n* feat(vocabulary): add sort options by @kelvinalfaro in https://github.com/readest/readest/pull/7406\r\n* feat(metadata): refresh an individual book from its file by @kelvinalfaro in https://github.com/readest/readest/pull/7407\r\n* fix(reader): make fixed-layout PDF push swipes seamless by @sunnymodi21 in https://github.com/readest/readest/pull/7398\r\n* fix(reader): keep scanned PDF pages free of dark lines in a dark theme by @chrox in https://github.com/readest/readest/pull/7455\r\n* chore(github): fix typos in the issue templates by @chrox in https://github.com/readest/readest/pull/7458\r\n* fix(reader): keep a PDF page sharp when a touch starts the native curl by @chrox in https://github.com/readest/readest/pull/7463\r\n* fix(reader): keep a scanned strip's own edge pixels in a dark theme by @chrox in https://github.com/readest/readest/pull/7465\r\n* perf(reader): stop page turns re-rendering the viewer, annotator and book cell by @chrox in https://github.com/readest/readest/pull/7466\r\n* fix(reader): keep a fitted PDF page still when a finger lands by @chrox in https://github.com/readest/readest/pull/7469\r\n* perf(reader): clear Word Lens hints only in sections that have them by @chrox in https://github.com/readest/readest/pull/7477\r\n* fix(reader): show Word Lens hints in footnote popups by @kelvinalfaro in https://github.com/readest/readest/pull/7409\r\n* chore(deps): bump the github-actions group with 7 updates by @dependabot[bot] in https://github.com/readest/readest/pull/7485\r\n* fix(reader): keep vertical EPUB title credits inside page margins by @kelvinalfaro in https://github.com/readest/readest/pull/7410\r\n* fix(tts): bound Android native voice initialization by @kelvinalfaro in https://github.com/readest/readest/pull/7412\r\n* fix(ios): expose folder import in Apple distribution builds by @wan0net in https://github.com/readest/readest/pull/7418\r\n* feat(rsvp): multi-word chunks, warm-up, long-word delay and a 2000 WPM cap by @AntizinFiend in https://githu",
+    "release_url": "https://github.com/readest/readest/releases/tag/v0.12.36",
+    "changelog": "## Release Highlights\n* Text-to-Speech: You can now hear a book's characters in their own voices, and download natural voices that work without an internet connection\n* Comics: You can now read comics panel by panel, trim white margins, split wide pages, and go straight on to the next book in a series\n* PDF: You can now crop pages to the area you want to read, and zooming, scrolling and selecting text are smoother and more accurate\n* X-Ray: Names are now underlined in the text so you can tap to look them up, X-Ray syncs across your devices\n* Reading: You can now change the look of a book from a new Appearance menu, add fallback fonts for missing characters\n* Annotations: You can now edit several highlights at once, write margin notes with redesigned drawing tools, and erase highlights with your pen's eraser\n* Library: You can now merge EPUBs into one book, add new chapters to saved web novels, and show an online catalog as a bookshelf\n* Sync: You can now sync with Dropbox, keep AniList and NeoDB up to date as you read\n* Statistics: Every book now has its own statistics page, and you can share a reading session or your week as an image\n* More: Books open faster, the dictionary suggests similar words, and Readest app for Kindles, Kobo and reMarkable devices is available\n\n## New Contributors\n* @im28 made their first contribution in https://github.com/readest/readest/pull/8029\n* @bart1208 made their first contribution in https://github.com/readest/readest/pull/8088\n* @anant-unbound made their first contribution in https://github.com/readest/readest/pull/8105\n* @htsulait made their first contribution in https://github.com/readest/readest/pull/8144\n* @SarangVehale made their first contribution in https://github.com/readest/readest/pull/8165\n* @Agrova made their first contribution in https://github.com/readest/readest/pull/8180\n* @fadynakhla made their first contribution in https://github.com/readest/readest/pull/8197\n* @sanikaj4 made their first contribution in https://github.com/readest/readest/pull/8205\n* @steven-se made their first contribution in https://github.com/readest/readest/pull/8288\n* @daniaGit123 made their first contribution in https://github.com/readest/readest/pull/8292\n* @hmostafa-coder made their first contribution in https://github.com/readest/readest/pull/8291\n* @iibrohim-hash made their first contribution in https://github.com/readest/readest/pull/8308\n* @farisbasha made their first contribution in https://github.com/readest/readest/pull/8315\n* @mmirzata made their first contribution in https://github.com/readest/readest/pull/8325\n* @hkwongax made their first contribution in https://github.com/readest/readest/pull/8333\n* @NickyNoName made their first contribution in https://github.com/readest/readest/pull/8396\n* @lacioris made their first contribution in https://github.com/readest/readest/pull/8449\n* @rcorvus made their first contribution in https://github.com/readest/readest/pull/8526\n* @tanp21 made their first contribution in https://github.com/readest/readest/pull/8590\n* @quesrbt made their first contribution in https://github.com/readest/readest/pull/8605\n* @Alex-Xu-1 made their first contribution in https://github.com/readest/readest/pull/8648\n* @OnurrUgur made their first contribution in https://github.com/readest/readest/pull/8699\n* @Nina-17 made their first contribution in https://github.com/readest/readest/pull/8747\n* @xoelrdgz made their first contribution in https://github.com/readest/readest/pull/8752\n* @lumpen-mya made their first contribution in https://github.com/readest/readest/pull/8769\n* @MedLines made their first contribution in https://github.com/readest/readest/pull/8823\n* @junwen-lu made their first contribution in https://github.com/readest/readest/pull/8838\n* @shu-chen-dot-ca made their first contribution in https://github.com/readest/readest/pull/8834\n* @INnoVationv2 made their first contribution in https://github.com/readest/readest/pull/8849\n* @ukautz made their first contribution in https://github.com/readest/readest/pull/8819\n* @lumpenop made their first contribution in https://github.com/readest/readest/pull/8904\n* @MaximilianSchoenau made their first contribution in https://github.com/readest/readest/pull/8559\n* @4evour made their first contribution in https://github.com/readest/readest/pull/9105\n* @alialrikabi313 made their first contribution in https://github.com/readest/readest/pull/9167\n* @eyumboo made their first contribution in https://github.com/readest/readest/pull/9187\n* @monishpatalay made their first contribution in https://github.com/readest/readest/pull/9227\n* @mrdevip15 made their first contribution in https://github.com/readest/readest/pull/9340\n* @noegng made their first contribution in https://github.com/readest/readest/pull/9334\n* @AJolly made their first contribution in https://github.com/readest/readest/pull/9525\n* @Petersburg16 made their first contribution in https://github.com/readest/readest/pull/9625\n* @Radrahil made their first contribution in https://github.com/readest/readest/pull/9659\n* @broots144 made their first contribution in https://github.com/readest/readest/pull/9716\n* @aivoicedb-dev made their first contribution in https://github.com/readest/readest/pull/9756\n* @remtoec made their first contribution in https://github.com/readest/readest/pull/9751\n* @CleverWing made their first contribution in https://github.com/readest/readest/pull/9842\n* @tblanchard made their first contribution in https://github.com/readest/readest/pull/9820\n* @Elifanny made their first contribution in https://github.com/readest/readest/pull/9924\n* @MintedGreen made their first contribution in https://github.com/readest/readest/pull/9950\n* @kdbell4 made their first contribution in https://github.com/readest/readest/pull/10075\n* @nabekhan made their first contribution in https://github.com/readest/readest/pull/10147\n* @androbaza made their first contribution in https://github.com/readest/readest/pull/10126\n\n**Full Changelog**: https://git",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 EXE",
         "platform": "Windows",
         "portable": true,
-        "file": "Readest_0.12.26_x64-portable.exe",
-        "size": 98821632,
-        "sha256": "b8027d0f5bad087478f6839c4bf3fc82639b7ad5b101eaf219d396201f02c359",
-        "official": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-portable.exe",
+        "file": "Readest_0.12.36_x64-portable.exe",
+        "size": 112303104,
+        "sha256": "7992daf3c6142bdce2047a894f94e18fe045047a0ad80b51cab48a92054f70a4",
+        "official": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_x64-portable.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Readest_0.12.26_x64-setup.exe",
-        "size": 63027807,
-        "sha256": "589808032b97b8fac7107adbf69d02476d361df220baabd410d530b854aebdb8",
-        "official": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-setup.exe",
+        "file": "Readest_0.12.36_x64-setup.exe",
+        "size": 72183853,
+        "sha256": "5358fb7fe1d50de9c44ae4f1a3eacf4e60745abf2de1915bf02890608ed22de2",
+        "official": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_x64-setup.exe",
         "mirrors": []
       }
     ],
@@ -5651,20 +5651,20 @@
     "mirrored": false
   },
   "newpipe": {
-    "version": "0.29.3",
-    "released": "2026-11-10",
+    "version": "0.29.4",
+    "released": "2026-12-30",
     "verified": "2026-12-30",
-    "release_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
-    "changelog": "This is a hotfix update which resolves recent problems with Bandcamp and SoundCloud.\r\n\r\n[SoundCloud] Fixed not being able to extract streams by adding support for aac_96k audio streams\r\n[Bandcamp] Bypass client verification\r\n[Bandcamp] Fixed search when using a non-English content language\r\n",
+    "release_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.4",
+    "changelog": "> [!IMPORTANT]\r\n>  This release is **NOT** going to fix the playback issues with YouTube. We are working on a fix and will deliver it as soon as possible.\r\n\r\n\r\n### Improved\r\n- updated translations #14002 #14079 #14100 #14133 #14147 #14157 #14160 #14165 \r\n\r\n### Fixed\r\n- Open the database before checkpointing on export - #14048⁠ \r\n- Do not bring NewPipe to foreground when responding to panic intent - #14070⁠\r\n\r\n#### Player fixes\r\n- Save playback progress every second - #14066⁠\r\n- Return to portrait after video finish in fullscreen - #13543⁠ 5326bbaf67c2034bffc60b8cfa88c2c380830b9a\r\n- Do not clip timestamps in chapter rows - #13979 \r\n- Do not show duplicate auto-generated label on subtitles - #14101⁠\r\n\r\n### Development\r\n- Configure ktlint for files in shared module - #14110⁠\r\n\r\n#### Compose migration\r\n- Migrate update settings screen to compose multiplatform - #14021⁠\r\n- Migrate backup and restore settings to compose multiplatform - #14026⁠\r\n- Missing player notifcations settings to compose multiplatform - #14031⁠\r\n- Migrate channel notification settings to compose multiplatform - #14042⁠\r\n- Migrate popup permissions, peertube instances and refactor android platform actions - #14081⁠\r\n- Fix back button in compose navigation - #14111⁠\r\n- Migrate Main content settings to compose multiplatform - #14106⁠\r\n- Add compose settings search - #14135⁠",
     "downloads": [
       {
         "label": "Android · APK",
         "platform": "Android",
         "portable": false,
-        "file": "NewPipe_v0.29.3.apk",
-        "size": 16980865,
-        "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
-        "official": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+        "file": "NewPipe_v0.29.4.apk",
+        "size": 17554749,
+        "sha256": "def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
+        "official": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk",
         "mirrors": []
       }
     ],
