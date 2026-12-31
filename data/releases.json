@@ -654,7 +654,7 @@
   "telegram": {
     "version": "7.6.0",
     "released": "2026-12-29",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop/7.6.0",
     "changelog": "",
     "downloads": [
@@ -769,7 +769,7 @@
   "firefox": {
     "version": "162.0.2",
     "released": "2026-12-21",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/162.0.2",
     "changelog": "",
     "downloads": [
@@ -1212,7 +1212,7 @@
   "crystaldiskmark": {
     "version": "9.0.4",
     "released": "2026-12-24",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskMark/9.0.4",
     "changelog": "",
     "downloads": [
@@ -1428,7 +1428,7 @@
   "process-explorer": {
     "version": "17.21",
     "released": "2026-11-05",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Sysinternals/ProcessExplorer/17.21",
     "changelog": "",
     "downloads": [
@@ -1449,7 +1449,7 @@
   "autoruns": {
     "version": "14.31",
     "released": "2026-12-09",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Sysinternals/Autoruns/14.31",
     "changelog": "",
     "downloads": [
@@ -1540,7 +1540,7 @@
   "veracrypt": {
     "version": "1.26.31",
     "released": "2026-11-02",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IDRIX/VeraCrypt/1.26.31",
     "changelog": "",
     "downloads": [
@@ -1777,7 +1777,7 @@
   "gimp": {
     "version": "3.2.8.0",
     "released": "2026-11-03",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/3/3.2.8.0",
     "changelog": "",
     "downloads": [
@@ -1798,7 +1798,7 @@
   "inkscape": {
     "version": "1.4.4",
     "released": "",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Inkscape/Inkscape/1.4.4",
     "changelog": "",
     "downloads": [
@@ -1819,7 +1819,7 @@
   "krita": {
     "version": "5.3.5.0",
     "released": "2026-11-18",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Krita/5.3.5.0",
     "changelog": "",
     "downloads": [
@@ -1861,7 +1861,7 @@
   "xnviewmp": {
     "version": "1.12.4.0",
     "released": "2026-12-14",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/XnSoft/XnViewMP/1.12.4.0",
     "changelog": "",
     "downloads": [
@@ -2033,20 +2033,20 @@
     "mirrored": false
   },
   "zotero": {
-    "version": "11.0",
-    "released": "2026-12-21",
-    "verified": "2026-12-30",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigitalScholar/Zotero/11.0",
+    "version": "11.0.1",
+    "released": "2026-12-30",
+    "verified": "2026-12-31",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigitalScholar/Zotero/11.0.1",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Zotero-11.0_x64_setup.exe",
+        "file": "Zotero-11.0.1_x64_setup.exe",
         "size": null,
-        "sha256": "76d3fffa1f9442a8919b0075504f78d3e53d355e2a9cd090abf472a533edba0b",
-        "official": "https://download.zotero.org/client/release/11.0/Zotero-11.0_x64_setup.exe",
+        "sha256": "da886326395cf6e96fc5a70f79c5807d68cec7efa301dd36fa77a55ab6ad8ca1",
+        "official": "https://download.zotero.org/client/release/11.0.1/Zotero-11.0.1_x64_setup.exe",
         "mirrors": []
       }
     ],
@@ -2148,7 +2148,7 @@
   "nodejs": {
     "version": "26.15.1",
     "released": "2026-12-17",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS/26.15.1",
     "changelog": "",
     "downloads": [
@@ -4250,7 +4250,7 @@
   "hwmonitor": {
     "version": "1.69",
     "released": "2026-12-29",
-    "verified": "2026-12-30",
+    "verified": "2026-12-31",
     "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CPUID/HWMonitor/1.69",
     "changelog": "",
     "downloads": [
@@ -6151,50 +6151,50 @@
     "mirrored": false
   },
   "sing-box": {
-    "version": "1.14.12",
-    "released": "2026-12-28",
+    "version": "1.14.13",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.12",
+    "release_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.13",
     "changelog": "## :memo: Release Notes\n\n* Fixes and improvements\n",
     "downloads": [
       {
         "label": "Windows x64 · 图形客户端 SFW",
         "platform": "Windows",
         "portable": false,
-        "file": "SFW-1.14.12-x64.exe",
-        "size": 132423080,
-        "sha256": "815a82d61e2bbf190203854c95036c508c36d7223bed5d0d44172096d5973620",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFW-1.14.12-x64.exe",
+        "file": "SFW-1.14.13-x64.exe",
+        "size": 132426160,
+        "sha256": "226fc821a47fd7ff17aa1992af9420117110d1d672f0a6038e9617ce15106a6e",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFW-1.14.13-x64.exe",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 命令行 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "sing-box-1.14.12-windows-amd64.zip",
-        "size": 31405525,
-        "sha256": "9ac21f14aa2b5e7c9f93109959403fcdbce16932af774e134c34f0ee0da89a47",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/sing-box-1.14.12-windows-amd64.zip",
+        "file": "sing-box-1.14.13-windows-amd64.zip",
+        "size": 31412280,
+        "sha256": "1f26cda2c91e9b295ca9d19d593bfa31cc42265638c36df7c0d24400d22eab11",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-amd64.zip",
         "mirrors": []
       },
       {
         "label": "Android · SFA 通用 APK",
         "platform": "Android",
         "portable": false,
-        "file": "SFA-1.14.12-universal.apk",
-        "size": 130554985,
-        "sha256": "58f69f0ee8bc638b5fea0e480f24a4c1da12016781b8a6f64079b334bd90e635",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFA-1.14.12-universal.apk",
+        "file": "SFA-1.14.13-universal.apk",
+        "size": 130581753,
+        "sha256": "192eab7b6378b6c7ae1872c732772f731f439393e9a86a50b71caf2accb66d37",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-universal.apk",
         "mirrors": []
       },
       {
         "label": "macOS · 图形客户端 SFM（通用 PKG）",
         "platform": "macOS",
         "portable": false,
-        "file": "SFM-1.14.12-Universal.pkg",
-        "size": 104586556,
-        "sha256": "4c5d2ee37104ddc9f7927db04fce4c18240904a8d49c00f85b839d720378e4a1",
-        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/SFM-1.14.12-Universal.pkg",
+        "file": "SFM-1.14.13-Universal.pkg",
+        "size": 104575667,
+        "sha256": "7f42fdab765157ec2196b534a1a075295027df5a7b9981c4c91106266f3ce316",
+        "official": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Universal.pkg",
         "mirrors": []
       }
     ],
@@ -6421,50 +6421,50 @@
     "mirrored": false
   },
   "sparkle": {
-    "version": "1.26.11",
-    "released": "2026-11-30",
+    "version": "1.26.12",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/xishang0128/sparkle/releases/tag/1.26.11",
-    "changelog": "# 更新日志\n\n- 避免轻量级唤醒过程发生阻塞。\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-setup.exe) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-arm64-setup.exe)\n\n\n#### macOS 13+:\n\n- PKG：[Intel](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-x64.pkg) | [Apple Silicon](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-arm64.pkg)\n\n\n#### Linux:\n\n- DEB：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-amd64.deb) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-arm64.deb) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.deb)\n\n- RPM：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x86_64.rpm) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.rpm) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loongarch64.rpm)\n\n- PACMAN：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x64.pkg.tar.zst) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.pkg.tar.zst) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.pkg.tar.zst)",
+    "release_url": "https://github.com/xishang0128/sparkle/releases/tag/1.26.12",
+    "changelog": "# 更新日志\n\n- 优化自动连接重排，使调整过程更平滑。\n- 修复 Twemoji 字体下载问题。\n- 修复 WebDAV 备份列表中路径末尾斜杠的问题。\n\n### 下载地址：\n\n#### Windows10/11：\n\n- 安装版：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-setup.exe) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-arm64-setup.exe)\n\n\n#### macOS 13+:\n\n- PKG：[Intel](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-x64.pkg) | [Apple Silicon](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-arm64.pkg)\n\n\n#### Linux:\n\n- DEB：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-amd64.deb) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-arm64.deb) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loong64.deb)\n\n- RPM：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-x86_64.rpm) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-aarch64.rpm) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loongarch64.rpm)\n\n- PACMAN：[64 位](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-x64.pkg.tar.zst) | [ARM64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-aarch64.pkg.tar.zst) | [loong64](https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-loong64.pkg.tar.zst)",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 7z",
         "platform": "Windows",
         "portable": true,
-        "file": "sparkle-windows-1.26.11-x64-portable.7z",
-        "size": 151919896,
-        "sha256": "bdd0dc2b96dde5ac311808ae0a7b1ba0b5ee70593d2e3c8b6a1e7bbd2671c2f9",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-portable.7z",
+        "file": "sparkle-windows-1.26.12-x64-portable.7z",
+        "size": 156197890,
+        "sha256": "8dfa68ed57eac1073fd8bc0cd255a7d9c8bd92093faa1ea155d621a30940df98",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-portable.7z",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "sparkle-windows-1.26.11-x64-setup.exe",
-        "size": 191087719,
-        "sha256": "b354771290724c99854b5ce66b0cc6e20b0d41602616cc4d407aa44e7c9458fa",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-setup.exe",
+        "file": "sparkle-windows-1.26.12-x64-setup.exe",
+        "size": 195993308,
+        "sha256": "19846decc09a67aa2afa836ef5885c17be0c78bc45903958101632f3f26b430c",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-setup.exe",
         "mirrors": []
       },
       {
         "label": "macOS Apple 芯片 · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "sparkle-macos-1.26.11-arm64.pkg",
-        "size": 207989228,
-        "sha256": "ac1278aedacc706bb1ec3b79440762ff74c7f6b2a11814d3691e0e873a980f8c",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-arm64.pkg",
+        "file": "sparkle-macos-1.26.12-arm64.pkg",
+        "size": 213816773,
+        "sha256": "b82a3a1800d388964aa5a3fb9f75493408297e0e08fb9eb05dd42d03fc08f2a1",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-arm64.pkg",
         "mirrors": []
       },
       {
         "label": "macOS Intel · PKG",
         "platform": "macOS",
         "portable": false,
-        "file": "sparkle-macos-1.26.11-x64.pkg",
-        "size": 215602029,
-        "sha256": "81c03c435d95705f30029121edcc8e51fc439f4956415fd442d29727e0952e04",
-        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-x64.pkg",
+        "file": "sparkle-macos-1.26.12-x64.pkg",
+        "size": 221825950,
+        "sha256": "eea2733e60696d5f2bc01c1e53bd0caa2b261bf6fcfd026a1d6e328fe06b6a8c",
+        "official": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-macos-1.26.12-x64.pkg",
         "mirrors": []
       }
     ],
