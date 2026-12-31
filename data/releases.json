@@ -1672,20 +1672,20 @@
     "mirrored": false
   },
   "foobar2000": {
-    "version": "2.26.5",
-    "released": "2026-12-22",
+    "version": "2.26.6",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.5",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PeterPawlowski/foobar2000/2.26.6",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 官方安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "foobar2000-x64_v2.26.5.exe",
+        "file": "foobar2000-x64_v2.26.6.exe",
         "size": null,
-        "sha256": "96a88d75997dc5649e5396d14c314c2462d9df518c00334ba8b39aaaf2bd7d7d",
-        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.5.exe",
+        "sha256": "28c49bcb26dd4ade3d25252837fe1cb8e91a47dc765fa4465df9a89382adcd31",
+        "official": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.6.exe",
         "mirrors": []
       }
     ],
@@ -3606,30 +3606,30 @@
     "mirrored": false
   },
   "trilium": {
-    "version": "0.109.0",
-    "released": "2026-12-25",
+    "version": "0.109.1",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0",
-    "changelog": "# v0.109.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\n> [!WARNING]\n> **Docker users: check your volume path before pulling this image.** If your volume is mounted at `/home/node/.local/share/trilium-data` and you have run v0.106 to v0.108, those versions did not use your volume: they stored the notes you wrote since that upgrade inside the container, and pulling a new image deletes them. Before pulling, stop the container (without removing it) and copy its whole data directory out with `docker stop <container>` and `docker cp <container>:/home/node/trilium-data ./trilium-data-recent`, then change the path after the colon in your volume mount to `/home/node/trilium-data`. Since v0.108.1, Trilium refuses to start when your notes are at the old path and there are none at the new one, instead of opening an empty document.\n\nYou can now manage tasks in Trilium, set reminders on your notes and get notifications. The new Task List collection, in beta, groups tasks by due date or by priority, and tasks can repeat. Trilium shows a notification for a reminder or a task that is due, and can also forward it by email or to your phone.\n\nCode blocks in text notes have the color schemes and code folding of code notes, and syntax highlighting for 48 more languages. Canvas notes have a new toolbar, which also fits on phones, and large note maps are much faster.\n\nFor e-paper screens, a new E-ink mode shows a plain white theme without animations. On Onyx Boox tablets, writing by hand has as little delay as in the tablet's own notes app. You can also import your notes from Samsung Notes, including the handwritten ones, and link to a note from other applications on the desktop.\n\nThis release also has many security fixes, in sync, sign-in, shared pages and the display of notes that come from others. Updating is recommended for everyone.\n\n## 💡 Key highlights\n\n### Notifications\n\nTrilium now has [notifications](https://docs.triliumnotes.org/user-guide/concepts/notifications), listed under a bell in the tab bar, or in the launch bar on a phone. They come from Trilium and from your scripts, and sync between your devices. Clicking one opens its note.\n\nImportant notifications can be forwarded by email, to a webhook (such as a push service for your phone) or to a script. Forwarding is set up on the new _Notifications_ page of the settings.\n\n### Reminders\n\nYou can now set [reminders](https://docs.triliumnotes.org/user-guide/concepts/notifications/reminders) on any note, with _Set reminder..._ in the note menu. Calendar events can have reminders before they start or when they end. Reminders can repeat.\n\nA reminder shows a notification that you can snooze or dismiss, and that can be forwarded to your phone. _Reminders_ in the global menu lists the reminders of all your notes.\n\nReminders also work offline. Dismissing or snoozing one on a device does the same on the others after a sync.\n\n### Import from Samsung Notes\n\nNotes saved from Samsung Notes as `.sdocx` files can now be [imported](https://docs.triliumnotes.org/user-guide/concepts/import-export/import-from-apps/samsung-notes), one at a time or many at once. Typed notes become text notes with their formatting, images and voice recordings. Notes with handwriting become handwriting notes, with their strokes and the PDF pages they were written on.\n\n### E-ink screens and Boox tablets\n\nThe [Appearance settings](https://docs.triliumnotes.org/user-guide/concepts/themes) have a new _E-ink mode_, with a plain white theme, black edges, and no animations or shadows. The setting applies only to the current device.\n\nOn Onyx Boox tablets, the mobile app turns this mode on by default. Writing in a [handwriting note](https://docs.triliumnotes.org/user-guide/note-types/handwriting) has as little delay as in the tablet's own notes app, and the page-turn buttons change the page of the note.\n\n### Links to notes from other applications\n\nThe desktop application now opens [`trilium://` links](https://docs.triliumnotes.org/user-guide/advanced-usage/app-links), so you can link to a note from other applications, such as a task manager or an email. To get a link, select _Copy link to note_ in the note menu, in a tab's menu or in the note tree.\n\nLinks can also open a search, today's journal note, or a place inside a note, such as a heading or a PDF page.\n\n### Task List (beta)\n\n[Task List](https://docs.triliumnotes.org/user-guide/collections/task-list) is a new collection that shows its notes as a list of tasks, grouped by due date or by priority. Each task is a note, so it can contain text, links and attachments. You can edit it in a pane beside the list.\n\nTasks can repeat, for example every Tuesday and Friday. Trilium shows a notification when a task is due. You can also switch an existing collection or a saved search to a task list.\n\n### New code blocks\n\n[Code blocks](https://docs.triliumnotes.org/user-guide/note-types/text/developer-formatting/code-blocks) in text notes now use the same editor as code notes, with its color schemes and code folding. They support syntax highlighting for 48 more languages, and editing large blocks is faster.\n\n![A JavaScript code block with line numbers, a fold arrow and the name of its language](https://raw.githubusercontent.com/TriliumNext/Trilium/37a65b59d5e2e6f8f1c2353895fc8dd8bad43311/docs/User%20Guide/User%20Guide/Note%20Types/Text/Developer-specific%20formatting/Code%20blocks_image.png)\n\nWord wrap, line numbers and tab width can be set for each block. A block can also be made read-only, or shown in a resizable box beside the text.\n\nThis was previously an experimental feature called _Extended code blocks_.\n\n#",
+    "release_url": "https://github.com/TriliumNext/Trilium/releases/tag/v0.109.1",
+    "changelog": "# v0.109.1\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\nThis is a hotfix of 0.109.0, addressing two sync issues.\n\nIf you use the Android app with a server on your local network, sync did not work at all on Android 17. After updating, the app will ask for access to nearby devices, which you need to allow.\n\nThe other one is the \"Content hash mismatch in note_embeddings\" error, for those who used the old AI features.\n\n## 📱 Mobile improvements\n\n1.  [On Android 17, syncing with a server on the local network failed with a timeout. The app now asks for the permission that Android requires, and says so when it is missing.](https://github.com/TriliumNext/Trilium/issues/13374) by @mizuikki\n\n## 🐞 Bugfixes\n\n1.  Sync failed with a \"Content hash mismatch in note_embeddings\" error on databases that had used the old AI features.\n2.  Interface: On a phone, an error during setup ran under the status bar, with its close button hidden there.\n\n## ✨ Improvements\n\n1.  Sync: When setting up sync from a server, the button shows a spinner while Trilium connects.",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "TriliumNotes-v0.109.0-windows-x64.zip",
-        "size": 230373840,
-        "sha256": "e50645e7cbe94db4976f5cefd9582ab43a9d6490686b1766f314763be9517b10",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.zip",
+        "file": "TriliumNotes-v0.109.1-windows-x64.zip",
+        "size": 230370790,
+        "sha256": "d6ec993671c1d1709923031f543de023c700de35216ef9c18d339594dde42ac0",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-v0.109.1-windows-x64.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "TriliumNotes-v0.109.0-windows-x64.exe",
-        "size": 225989280,
-        "sha256": "ee69133a8072791bb41ac3b44432acc1a9aaf141b8758ab6c0c90dbdb43c233c",
-        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-windows-x64.exe",
+        "file": "TriliumNotes-v0.109.1-windows-x64.exe",
+        "size": 225990304,
+        "sha256": "f47c0f02b339781ae22a4f85373ef57a50f0aece1c66daaca08100ec02556391",
+        "official": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-v0.109.1-windows-x64.exe",
         "mirrors": []
       }
     ],
@@ -4188,20 +4188,20 @@
     "mirrored": false
   },
   "rainmeter": {
-    "version": "5.0.3.5430",
-    "released": "2026-12-28",
+    "version": "5.0.4.5450",
+    "released": "2026-12-31",
     "verified": "2026-12-31",
-    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.3.5430",
-    "changelog": "December 28, 2026 release of Rainmeter 5.0.3\r\n\r\n[Release Notes](https://www.rainmeter.net/changes-5.0/) · [Version History](https://docs.rainmeter.net/history/) · [Manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
+    "release_url": "https://github.com/rainmeter/rainmeter/releases/tag/v5.0.4.5450",
+    "changelog": "[Version History](https://docs.rainmeter.net/history/) · [Release Notes](https://www.rainmeter.net/changes-5.0/) · [Manual](https://docs.rainmeter.net/manual/)\r\n\r\n**Rainmeter 5.0 requires Windows 11 or 64-bit Windows 10 version 1903+.** For older versions of Windows or 32-bit Windows, [download Rainmeter 4.5.28](https://www.rainmeter.net/legacy/).",
     "downloads": [
       {
         "label": "Windows · 安装包",
         "platform": "Windows",
         "portable": false,
-        "file": "Rainmeter-5.0.3.exe",
-        "size": 1595664,
-        "sha256": "345e43af764ce81d743894d0e9f6e618810cf4cd4b3879ec44f77268e7b42a5f",
-        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.3.5430/Rainmeter-5.0.3.exe",
+        "file": "Rainmeter-5.0.4.exe",
+        "size": 1597704,
+        "sha256": "6dcc250db7574573df73db71b90a003868b0ea9ece03cb70d803e1d7be19b012",
+        "official": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.4.5450/Rainmeter-5.0.4.exe",
         "mirrors": []
       }
     ],
