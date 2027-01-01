@@ -1993,20 +1993,20 @@
     "mirrored": false
   },
   "joplin": {
-    "version": "3.7.27",
-    "released": "2026-12-20",
+    "version": "3.7.28",
+    "released": "2027-01-01",
     "verified": "2027-01-01",
-    "release_url": "https://github.com/laurent22/joplin/releases/tag/v3.7.27",
-    "changelog": "- Fixed: E2EE: Fix \"master key not loaded\" errors for share keys after changing the E2EE password (#17356 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))\r\n- Fixed: Fix \"re-encrypt everything\" creates conflicts for read-only items and can re-show the unencrypted upload banner (#17339 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))\r\n- Fixed: Sync: Fix leaving a share deletes some items for all share members when leaving a share (#17359 by [@personalizedrefrigerator](https://github.com/personalizedrefrigerator))",
+    "release_url": "https://github.com/laurent22/joplin/releases/tag/v3.7.28",
+    "changelog": "- Improved: MCP: add related_notes tool (#16948) (#16788 by [@Rygaa](https://github.com/Rygaa))\r\n- Improved: Only import linked files from the selected directory when importing a Markdown directory or Obsidian vault (b702f23)\r\n- Security: Do not allow notes to set the options of the table of contents plugin (6aea433)\r\n- Security: Do not import resources linked from outside the directory when importing a RAW directory (9fe2dc0)\r\n- Security: Ignore links when extracting JEX archives, and skip imported items without an ID (19b2302)\r\n- Security: Ignore unknown resource elements when importing ENEX files (98490b1)",
     "downloads": [
       {
         "label": "Windows · 便携版 EXE",
         "platform": "Windows",
         "portable": true,
         "file": "JoplinPortable.exe",
-        "size": 368708224,
-        "sha256": "33e12c66d728849d61d2d5a240db824bb8d3a9b61b646d6440b7e80fd81b6596",
-        "official": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe",
+        "size": 368731416,
+        "sha256": "7c223010bff1d6a8b1f806ae48e3bba155a27686f510b8a661bf1076f386c7da",
+        "official": "https://github.com/laurent22/joplin/releases/download/v3.7.28/JoplinPortable.exe",
         "mirrors": []
       }
     ],
@@ -2726,30 +2726,30 @@
     "mirrored": false
   },
   "windirstat": {
-    "version": "2.9.3",
-    "released": "2026-10-11",
+    "version": "2.10.9",
+    "released": "2027-01-01",
     "verified": "2027-01-01",
-    "release_url": "https://github.com/windirstat/windirstat/releases/tag/release/v2.9.3",
-    "changelog": "See the [CHANGELOG for WinDirStat 2.9.3](https://github.com/windirstat/windirstat/blob/release/v2.9.3/CHANGELOG.md#windirstat-2.9.3) for release details.\r\n\r\n## Downloads\r\n\r\n| Description | Direct Link | Versioned Download |\r\n| --- | --- | --- |\r\n| Windows x64 installer | [WinDirStat-x64.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi) | [WinDirStat-2.9.3-x64.msi](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3-x64.msi) |\r\n| Windows x86 installer | [WinDirStat-x86.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x86.msi) | [WinDirStat-2.9.3-x86.msi](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3-x86.msi) |\r\n| Windows ARM64 installer | [WinDirStat-arm64.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-arm64.msi) | [WinDirStat-2.9.3-arm64.msi](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3-arm64.msi) |\r\n| Portable ZIP archive | [WinDirStat.zip](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat.zip) | [WinDirStat-2.9.3.zip](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3.zip) |\r\n| Portable 7z archive | [WinDirStat.7z](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat.7z) | [WinDirStat-2.9.3.7z](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3.7z) |\r\n| File checksums | [WinDirStat-Hashes.txt](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-Hashes.txt) | [WinDirStat-2.9.3-Hashes.txt](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3-Hashes.txt) |\r\n| Windows MSIX bundle (x86, x64, and ARM64) | [WinDirStat_x86_x64_arm64.msixbundle](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat_x86_x64_arm64.msixbundle) | [WinDirStat-2.9.3_x86_x64_arm64.msixbundle](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3_x86_x64_arm64.msixbundle) |\r\n| Windows x64 MSIX package | [WinDirStat_x64.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat_x64.msix) | [WinDirStat-2.9.3_x64.msix](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3_x64.msix) |\r\n| Windows x86 MSIX package | [WinDirStat_x86.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat_x86.msix) | [WinDirStat-2.9.3_x86.msix](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3_x86.msix) |\r\n| Windows ARM64 MSIX package | [WinDirStat_arm64.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat_arm64.msix) | [WinDirStat-2.9.3_arm64.msix](https://windirstat.net/downloads/#/v2.9.3/WinDirStat-2.9.3_arm64.msix) |\r\n<!-- END WINDIRSTAT GENERATED RELEASE DOWNLOADS -->\r\n",
+    "release_url": "https://github.com/windirstat/windirstat/releases/tag/release/v2.10.9",
+    "changelog": "<!-- BEGIN WINDIRSTAT GENERATED RELEASE DOWNLOADS -->\r\nSee the [CHANGELOG for WinDirStat 2.10.9](https://github.com/windirstat/windirstat/blob/release/v2.10.9/CHANGELOG.md#windirstat-2.10.9) for release details.\r\n\r\n## Downloads\r\n\r\n| Description | Direct Link | Versioned Download |\r\n| --- | --- | --- |\r\n| Windows x64 installer | [WinDirStat-x64.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-x64.msi) | [WinDirStat-2.10.9-x64.msi](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9-x64.msi) |\r\n| Windows x86 installer | [WinDirStat-x86.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-x86.msi) | [WinDirStat-2.10.9-x86.msi](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9-x86.msi) |\r\n| Windows ARM64 installer | [WinDirStat-arm64.msi](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-arm64.msi) | [WinDirStat-2.10.9-arm64.msi](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9-arm64.msi) |\r\n| Portable ZIP archive | [WinDirStat.zip](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.zip) | [WinDirStat-2.10.9.zip](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9.zip) |\r\n| Portable 7z archive | [WinDirStat.7z](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.7z) | [WinDirStat-2.10.9.7z](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9.7z) |\r\n| File checksums | [WinDirStat-Hashes.txt](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-Hashes.txt) | [WinDirStat-2.10.9-Hashes.txt](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9-Hashes.txt) |\r\n| Windows MSIX bundle (x86, x64, and ARM64) | [WinDirStat_x86_x64_arm64.msixbundle](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_x86_x64_arm64.msixbundle) | [WinDirStat-2.10.9_x86_x64_arm64.msixbundle](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9_x86_x64_arm64.msixbundle) |\r\n| Windows x64 MSIX package | [WinDirStat_x64.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_x64.msix) | [WinDirStat-2.10.9_x64.msix](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9_x64.msix) |\r\n| Windows x86 MSIX package | [WinDirStat_x86.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_x86.msix) | [WinDirStat-2.10.9_x86.msix](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9_x86.msix) |\r\n| Windows ARM64 MSIX package | [WinDirStat_arm64.msix](https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat_arm64.msix) | [WinDirStat-2.10.9_arm64.msix](https://windirstat.net/downloads/#/v2.10.9/WinDirStat-2.10.9_arm64.msix) |\r\n<!-- END WINDIRSTAT GENERATED RELEASE DOWNLOADS -->\r\n",
     "downloads": [
       {
         "label": "Windows · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "WinDirStat.zip",
-        "size": 3784535,
-        "sha256": "c980fee14389eb3a160415b0a07361900f3630f232501884863fec40f369a4a4",
-        "official": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat.zip",
+        "size": 3590291,
+        "sha256": "c656d53b2cd60109621213ffa39d498717eea2c814eacb638112144a4d2a0901",
+        "official": "https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat.zip",
         "mirrors": []
       },
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "WinDirStat-x64.msi",
-        "size": 2486272,
-        "sha256": "96c4c4beb63c7c5ad6b1a206f96560d7a9a2b6063f3cd175a82f392977a9af5d",
-        "official": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
+        "file": "WinDirStat-2.10.9-x64.msi",
+        "size": 2469888,
+        "sha256": "52f74cc55178ed5c0934aebc9e4304c1cb1532b07d63f0ab455d250d6bc03a10",
+        "official": "https://github.com/windirstat/windirstat/releases/download/release/v2.10.9/WinDirStat-2.10.9-x64.msi",
         "mirrors": []
       }
     ],
