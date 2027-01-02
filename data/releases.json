@@ -340,20 +340,20 @@
     "mirrored": false
   },
   "peazip": {
-    "version": "11.5.0",
-    "released": "2026-12-05",
+    "version": "11.6.0",
+    "released": "2027-01-02",
     "verified": "2027-01-02",
-    "release_url": "https://github.com/peazip/PeaZip/releases/tag/11.5.0",
-    "changelog": "PeaZip 11.5.0 introduces customizable navigation side bar where each one of Bookmarks, Filesystem, and History link groups can be hidden, to help focusing on the preferred group(s) of items and reduce visual clutter.\r\n\r\nAmongst other refinements and fixes, handling of passwords and advanced filters for archives is improved, and PeaUtils file utilities tool now supports more functions and is better integrated with the file browser.\r\n\r\nOn the security side, range checking is now fully enabled, and optional check of metacharacters is available as additional security layer and to enhance cross-platform interoperability.\r\n\r\nBackend are updated with 7z/p7zip 26.06, 7z-ZS 26.05, Brotli 1.2.1 and Pea 1.35.\r\n\r\nSources are compiled with Lazarus 4.x, and are still compatible with Lazarus 3.x and 2.x.\r\n\r\nA total of 244 file extensions are now supported as archives by PeaZip.\r\n\r\n<img width=\"1025\" height=\"629\" alt=\"11 5mac\" src=\"https://github.com/user-attachments/assets/64b51885-58fa-4796-be2d-356acc41ab7c\" />\r\n\r\nPeaZip on macOS, dark mode, with the navigation side bar set to display only History links",
+    "release_url": "https://github.com/peazip/PeaZip/releases/tag/11.6.0",
+    "changelog": "PeaZip 11.6.0 introduces the Details pane which can be optionally displayed on the right side to show detailed information and previews, and 7z / p7zip special browsing modes are now available from the file manager's context menu > More submenu.\r\n\r\nOn Windows systems Address Space Layout Randomization and Data Execution Prevention are now enabled for improved security, and improved Dark Mode support and better exe file icons rendering are now implemented.\r\n\r\nFreeArc, BCM, and LPAQ backends are now available through the Additional Format Plugin (which can be installed separately if needed) reducing the attack surface of the main package with the removal of backends which are no longer actively updated, or have been superseded.\r\n\r\nBackends are updated with 7z 26.07 and Pea 1.36.\r\n\r\nSources are compiled with Lazarus 4.x, and are still compatible with Lazarus 3.x and 2.x.\r\n\r\nA total of 245 file extensions can now be opened as archives by PeaZip, added .asif Apple Sparse Image Format.\r\n\r\n<img width=\"1046\" height=\"650\" alt=\"Image2\" src=\"https://github.com/user-attachments/assets/ce238c5d-3c81-4d4b-beda-90fbd270fd70\" />\r\n\r\nPeaZip on Windows in dark mode, file browser is set to Postmodern style and details pane is displayed",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
-        "file": "peazip_portable-11.5.0.WIN64.zip",
-        "size": 16808637,
-        "sha256": "b9e438e3c1b252a57407fce4abc08d3b398b25c4ad8825fd09867ba9967d5c20",
-        "official": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_portable-11.5.0.WIN64.zip",
+        "file": "peazip_portable-11.6.0.WIN64.zip",
+        "size": 14804406,
+        "sha256": "733b3de6cde3d1abccae5d35693550caaf0d5f9ff599c765ff0f9aef9147149c",
+        "official": "https://github.com/peazip/PeaZip/releases/download/11.6.0/peazip_portable-11.6.0.WIN64.zip",
         "mirrors": []
       }
     ],
@@ -2054,20 +2054,20 @@
     "source": "winget"
   },
   "calibre": {
-    "version": "9.21.0",
-    "released": "2026-12-18",
+    "version": "9.22.0",
+    "released": "2027-01-01",
     "verified": "2027-01-02",
-    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/calibre/calibre/9.21.0",
+    "release_url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/calibre/calibre/9.22.0",
     "changelog": "",
     "downloads": [
       {
         "label": "Windows x64 · 安装包 MSI",
         "platform": "Windows",
         "portable": false,
-        "file": "calibre-64bit-9.21.0.msi",
+        "file": "calibre-64bit-9.22.0.msi",
         "size": null,
-        "sha256": "7cf0b104dc427adebd89284b6d3324da687be29a14a956ec734c14557d9d682c",
-        "official": "https://download.calibre-ebook.com/9.21.0/calibre-64bit-9.21.0.msi",
+        "sha256": "1775dda3d82d04f4280cc71d8b40cc4a1904ed879d6bb654c88d896e7e55bdf6",
+        "official": "https://download.calibre-ebook.com/9.22.0/calibre-64bit-9.22.0.msi",
         "mirrors": []
       }
     ],
@@ -2986,20 +2986,20 @@
     "mirrored": false
   },
   "xpipe": {
-    "version": "25.5",
-    "released": "2026-12-29",
+    "version": "25.6",
+    "released": "2027-01-02",
     "verified": "2027-01-02",
-    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.5",
-    "changelog": "## Security\n\n- Fix opening external ssh:// URLs from a website in XPipe via the quick connect functionality being able to inject ssh ProxyCommands into the effective connection config when passed in the username field. The effective severity of this vulnerability for users is low unless you tend to click and confirm opening suspiciously looking ssh:// URLs from untrusted websites (Thanks to @euriconicacio for the report)\n- Explicitly set xpipe data dir permissions on Linux to 0700 in case the user home ~ was not 0700 (Thanks to @PanagiotisDrakatos for the report)\n\n## Agents\n\n- Add support for the Warp Agent CLI as an agent\n- Add support for Pi as an agent\n- The Hermes and Codex agent integrations now have an option to choose which profile to use for agent sessions\n- The agent integrations now have an option to relax the isolation of agent sessions, which gives them access to the agent memories and skills\n- Fix Grok agent sessions still being able to use built-in tools on the local system\n\n## Other\n\n- This release implements a lot of rendering performance improvements with the hope of not breaking anything while doing so\n- Add support in the key generator for post-quantum SSH keys with ML-DSA-44 + ED25519 (requires OpenSSH 10.6) and ML-DSA-87 + ECDSA P-384 (requires OpenSSH 10.7)\n- Add support for generating ECDSA P-384 and ECDSA P-384-SK SSH keys. The latter requires OpenSSH 10.7\n- Add support for Ratspace as a terminal on Linux, including tabs and split view\n- Add a new display setting to reduce color accents, which shows connection colors only as a stripe on the left side instead of coloring the entire box\n- The sidebar now indicates when a connection or file browser tab in another view is busy\n- Identities now have a password option for systems that expect the password and an MFA code to be entered together. It asks for the code on login and appends it to the password\n- SSH prompts for MFA codes are now always shown to you instead of being answered with the configured password\n- The SSH key file selection now suggests the private keys from your local .ssh directory and automatically selects the passphrase prompt for encrypted keys\n- The dialog to apply an identity to a host now shows a warning when the OpenSSH version on the system likely doesn't support the SSH key type\n- The integrated Windows RDP client now respects a configured desktop resolution when smart sizing is enabled or dynamic resolution is disabled\n- The selfh.st icons repository now only downloads the required icon files, which reduces the download size and disk usage\n- It now shows an error on Windows when GPG commit signing for the git vault interferes with the used SSH agent\n\n## Fixes\n\n- Fix one invalid host entry in an SSH config file breaking the refresh for all of its hosts\n- Fix CLI and MCP connections to XPipe failing after a few days when a temporary file cleaner removed the authentication file\n- Fix Rex terminal sessions not properly working in some cases\n- Fix Tailscale asking for the sudo password on macOS. On Linux, it is now only asked when your user is not set as the Tailscale operator\n- Fix docker asking for the sudo password when the daemon was not running\n- Fix libvirt asking for the sudo password for remote URIs and for members of the libvirtd group on NixOS\n- Fix docker containers not being listed with newer docker versions when the compose plugin was not installed\n- Fix the zip option in the file browser being available when zip was not installed on the system\n- Fix connection entries not updating correctly when their configuration could no longer be loaded\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
+    "release_url": "https://github.com/xpipe-io/xpipe/releases/tag/25.6",
+    "changelog": "- Docked sessions of the integrated Windows RDP client can now be moved into their own window with a new detach button\n- Fix keyboard input no longer working in XPipe after a docked RDP session was closed\n- Fix docked RDP sessions taking the focus from other windows when connecting or closing\n- Improve accessibility handling and idle performance for the UI\n- Context menus can now be opened with the menu key and Shift+F10 on all platforms\n- The system settings for reduced motion and high contrast are now respected\n- Show custom active workspace name in application title\n- Add a test button for the selected RDP and VNC client in the settings\n- Improve idle performance and reduce memory usage when XPipe is idle for a while\n\n\n## Downloads\n\nYou can find all downloadable artifacts below attached to this release. For installation instructions, see the [installation guide](https://docs.xpipe.io/guide/installation).\n\nAll artifacts are signed by [Christopher Schnick (BBDA 885A DD3E 0AD0)](https://xpipe.io/signatures/0xDD3E0AD0.asc)\n",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "xpipe-portable-windows-x86_64.zip",
-        "size": 174596606,
-        "sha256": "6cc971fba5b7c4cac9dd4769e84aa2bb0ee0096a53f39ca36c551db44230230d",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-portable-windows-x86_64.zip",
+        "size": 176404826,
+        "sha256": "4daa4998694c343943a59e2931d0402d62fd13554ff9549b394d64c0bb36c09e",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.6/xpipe-portable-windows-x86_64.zip",
         "mirrors": []
       },
       {
@@ -3007,9 +3007,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "xpipe-installer-windows-arm64.msi",
-        "size": 128565248,
-        "sha256": "9a52f6c96d24888682904b373f527da17d2a502ebd8931742c6d74f5e3530aba",
-        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-installer-windows-arm64.msi",
+        "size": 130732032,
+        "sha256": "f2f9d4eecfd4457c3e231365c8358e45cbca884db401cd7cc1fed8cc574afeaf",
+        "official": "https://github.com/xpipe-io/xpipe/releases/download/25.6/xpipe-installer-windows-arm64.msi",
         "mirrors": []
       }
     ],
@@ -4269,20 +4269,20 @@
     "source": "winget"
   },
   "starship": {
-    "version": "1.28.1",
-    "released": "2026-12-19",
+    "version": "1.28.2",
+    "released": "2027-01-02",
     "verified": "2027-01-02",
-    "release_url": "https://github.com/starship/starship/releases/tag/v1.28.1",
-    "changelog": "**Security**: This release contains fixes for GHSA-m9f3-8c77-j6v5 and GHSA-2jjw-h2m9-gg6v.\n\n### Fixed\n\n- *(security)* isolate erlang/elixir probes and harden nimble parsing\n- *(status)* treat $symbol as content in conditional groups ([#7960](https://github.com/starship/starship/pull/7960))\n- *(windows)* clear HANDLE_FLAG_INHERIT on starship stdio handles ([#7973](https://github.com/starship/starship/pull/7973))\n- *(hostname)* treat $ssh_symbol as content in conditional groups ([#7982](https://github.com/starship/starship/pull/7982))\n- replace yaml-rust2 with serde-saphyr ([#7945](https://github.com/starship/starship/pull/7945))\n\n### Other\n\n- *(deps)* lock file maintenance ([#7989](https://github.com/starship/starship/pull/7989))\n- *(deps)* update rust crate serde to 1.0.230\n- *(deps)* update rust crate indexmap to 2.15.0\n- *(deps)* lock file maintenance (v1-main) ([#7979](https://github.com/starship/starship/pull/7979))\n- *(deps)* update rust crate which to 8.0.7 ([#7956](https://github.com/starship/starship/pull/7956))\n- *(deps)* update rust crate rand to 0.10.5 (v1-main) ([#7968](https://github.com/starship/starship/pull/7968))\n- *(deps)* update rust crate unicode-segmentation to 1.14.0 (v1-main) ([#7966](https://github.com/starship/starship/pull/7966))\n- *(deps)* update rust crate jiff to 1.1.1\n- *(deps)* update rust crate serde_json to 1.0.157\n- *(deps)* update rust crate jsonc-parser to 0.34.2 ([#7953](https://github.com/starship/starship/pull/7953))\n- *(deps)* update rust crate anstream to 1.0.1 ([#7952](https://github.com/starship/starship/pull/7952))",
+    "release_url": "https://github.com/starship/starship/releases/tag/v1.28.2",
+    "changelog": "**Security**: This release contains fixes for GHSA-jj8w-859x-3rf3, GHSA-mg3p-g5v8-7h22, GHSA-6r83-wv2x-v8mw, GHSA-8vjr-h343-xhwj, GHSA-5p63-fp7g-7x3m, and GHSA-h7w8-gx2v-g947.\n\n### Bug Fixes\n\n* **git:** preserve line counts and require exact ahead and behind counts ([f496894](https://github.com/starship/starship/commit/f49689454862b0c053dd3505a8a7db6cbb4c4c79))\n* **security:** isolate Jujutsu prompt probe and disable signing ([56597ee](https://github.com/starship/starship/commit/56597ee5212a4343bb17dcc0fbb482d672d7d2fb))\n* **security:** isolate dotnet probe and deprecate heuristic option ([f4dd178](https://github.com/starship/starship/commit/f4dd17812a7795d25592253f282baf904f4c1b75))\n* **security:** inject safe.bareRepository=explicit git setting ([82a7c77](https://github.com/starship/starship/commit/82a7c771647064fd289c09702b9d39f8585b6e53))\n* **security:** avoid code execution via fossil ([bc250ca](https://github.com/starship/starship/commit/bc250ca89f469dff625700cc42779e8f77c0145c))\n* **security:** isolate xmake version probes ([b09aeba](https://github.com/starship/starship/commit/b09aeba597fbdd8c6a335c2fb8e12be16455bc08))\n* isolate nim/scala version probes and only allow local go toolchains ([f5ad673](https://github.com/starship/starship/commit/f5ad673dcdddffd5dd25b6abd837ce40184b3e76))\n* **ocaml/security:** remove esy support ([8b0597f](https://github.com/starship/starship/commit/8b0597f17d7ded9aeb9c514dc740a6a2e2a4731f))\n* **config:** guard UTF-8 hex colors, missing tables, and stale prev_fg/prev_bg (#8020) ([d71e62f](https://github.com/starship/starship/commit/d71e62f3e8a555f4922d7727ef1ede85481a0450))\n* **maven:** keep searching past a .mvn directory without wrapper properties ([54e0ae5](https://github.com/starship/starship/commit/54e0ae53c361bf721cfaa96863dd0220ce168479))\n* **dotnet:** apply global.json rollForward in heuristic (#7916) ([94d34a9](https://github.com/starship/starship/commit/94d34a9185eb47a6c5a5d1243de869a562a20135))\n* **package:** read Gradle version from build files with CRLF line endings (#7959) ([2b1f742](https://github.com/starship/starship/commit/2b1f74260a7e267a0f295486219e69c45cc6a194))\n\n### Performance Improvements\n\n* **modules:** search parent directories through the ancestor scan ([752ad5c](https://github.com/starship/starship/commit/752ad5cac6cb45687998a3048a90c226dc95ad71))\n* **context:** reuse directory contents in ancestor scans ([84defe8](https://github.com/starship/starship/commit/84defe83ddf4e24553d883d5ffef7dba8e0a443d))\n* **logger:** create the log file only once a record is logged ([eb9f74b](https://github.com/starship/starship/commit/eb9f74b859d5a7b5b6af5b81f70b28f4d2c001ee))\n* **time:** resolve the local time zone without the tz database ([5efd078](https://github.com/starship/starship/commit/5efd078ad6890a62ae69c9137f8b37c61db0c35b))\n* improve scandir performance ([125862a](https://github.com/starship/starship/commit/125862af6681ef6c0b61aa5a3709da875e51901a))\n* port non-breaking parts of init and pwsh prompt rendering (#8016) ([71199e4](https://github.com/starship/starship/commit/71199e4b77969bcc060e3a035bd67bb08c8000f8))\n\n### Miscellaneous\n\n* **utils:** extract open_bounded_file from read_file ([2179b39](https://github.com/starship/starship/commit/2179b391550aa63aa002ba39259c7c814148271a))\n* add builder api for command launches (#8014) ([90d4023](https://github.com/starship/starship/commit/90d4023e3707d689e1000816e4cb52ca31a99795))\n* various documentation fixes (#8022) ([f6c21d9](https://github.com/starship/starship/commit/f6c21d94c778d7c2ff8d73395208aab45be6ede8))",
     "downloads": [
       {
         "label": "Windows x64 · 绿色版 ZIP",
         "platform": "Windows",
         "portable": true,
         "file": "starship-x86_64-pc-windows-msvc.zip",
-        "size": 5464282,
-        "sha256": "902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601",
-        "official": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip",
+        "size": 5557757,
+        "sha256": "485248c6d45ce5f5ecf05bac783bfadfd2f86dc65d3b9b393d99843eb1c869d3",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.2/starship-x86_64-pc-windows-msvc.zip",
         "mirrors": []
       },
       {
@@ -4290,9 +4290,9 @@
         "platform": "Windows",
         "portable": false,
         "file": "starship-x86_64-pc-windows-msvc.msi",
-        "size": 6692864,
-        "sha256": "32ac4690fceee61cb7d8e66232d6f8d8cc11fde13e26443fc291729cff371bc9",
-        "official": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.msi",
+        "size": 6791168,
+        "sha256": "b3dd361ff440aeb288f32b5a8feb8bb8b0e97290acdb322f7992e25608934b54",
+        "official": "https://github.com/starship/starship/releases/download/v1.28.2/starship-x86_64-pc-windows-msvc.msi",
         "mirrors": []
       }
     ],
